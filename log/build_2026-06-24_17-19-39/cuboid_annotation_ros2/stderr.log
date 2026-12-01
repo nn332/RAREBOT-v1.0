@@ -1,6 +1,0 @@
-[31mCMake Error at cmake_install.cmake:407 (file):
-  file INSTALL cannot find
-  "/home/rarebot/ros2_ws/src/cuboid_annotation_ros2/cuboid_annotation_ros2/cuboid_annotation_ros2/annotation_node.py":
-  No such file or directory.
-
-[0m

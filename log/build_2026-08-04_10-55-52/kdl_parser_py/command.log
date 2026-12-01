@@ -1,6 +1,0 @@
-Invoking command in '/home/rarebot/ros2_ws/build/kdl_parser_py': /usr/bin/cmake /home/rarebot/ros2_ws/src/kdl_parser/kdl_parser_py -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/rarebot/ros2_ws/install/kdl_parser_py
-Invoked command in '/home/rarebot/ros2_ws/build/kdl_parser_py' returned '0': /usr/bin/cmake /home/rarebot/ros2_ws/src/kdl_parser/kdl_parser_py -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/rarebot/ros2_ws/install/kdl_parser_py
-Invoking command in '/home/rarebot/ros2_ws/build/kdl_parser_py': /usr/bin/cmake --build /home/rarebot/ros2_ws/build/kdl_parser_py -- -j8 -l8
-Invoked command in '/home/rarebot/ros2_ws/build/kdl_parser_py' returned '0': /usr/bin/cmake --build /home/rarebot/ros2_ws/build/kdl_parser_py -- -j8 -l8
-Invoking command in '/home/rarebot/ros2_ws/build/kdl_parser_py': /usr/bin/cmake --install /home/rarebot/ros2_ws/build/kdl_parser_py
-Invoked command in '/home/rarebot/ros2_ws/build/kdl_parser_py' returned '0': /usr/bin/cmake --install /home/rarebot/ros2_ws/build/kdl_parser_py

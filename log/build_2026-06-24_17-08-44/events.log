@@ -1,9 +1,0 @@
-[0.000000] (-) TimerEvent: {}
-[0.000133] (-) JobUnselected: {'identifier': 'kdl_parser_py'}
-[0.000180] (-) JobUnselected: {'identifier': 'ks100e_drive_description'}
-[0.000198] (-) JobUnselected: {'identifier': 'ks100e_hardware'}
-[0.000214] (-) JobUnselected: {'identifier': 'moveit_config_new'}
-[0.000229] (-) JobUnselected: {'identifier': 'moveit_kinematics_plugin'}
-[0.000243] (-) JobUnselected: {'identifier': 'my_robot'}
-[0.000257] (-) JobUnselected: {'identifier': 'robot_kinematics'}
-[0.000272] (-) EventReactorShutdown: {}
