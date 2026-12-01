@@ -1,0 +1,18 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o[0m
+[01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type ks100e_hardware::KS100ESystem::read(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:260:48:[m[K [01;31m[Kerror: [m[K‘[01m[Kprev_j2_cmd_[m[K’ was not declared in this scope; did you mean ‘[01m[Kprev_j2_enc_[m[K’?
+  260 |         double cmd_diff = std::abs(j2_target - [01;31m[Kprev_j2_cmd_[m[K);
+      |                                                [01;31m[K^~~~~~~~~~~~[m[K
+      |                                                [32m[Kprev_j2_enc_[m[K
+[01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:268:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kj2_stationary_counter_[m[K’ was not declared in this scope
+  268 |             [01;31m[Kj2_stationary_counter_[m[K++;
+      |             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:270:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kj2_stationary_counter_[m[K’ was not declared in this scope
+  270 |             [01;31m[Kj2_stationary_counter_[m[K = 0; // 只要动了一下，计数器清零
+      |             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:282:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kj2_stationary_counter_[m[K’ was not declared in this scope
+  282 |         if ([01;31m[Kj2_stationary_counter_[m[K > 500) {
+      |             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/ks100e_hardware.dir/build.make:79：CMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:153：CMakeFiles/ks100e_hardware.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

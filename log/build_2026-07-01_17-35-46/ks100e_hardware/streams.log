@@ -1,0 +1,229 @@
+[0.020s] Invoking command in '/home/rarebot/ros2_ws/build/ks100e_hardware': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake --build /home/rarebot/ros2_ws/build/ks100e_hardware -- -j8 -l8
+[0.074s] [ 50%] [32mBuilding CXX object CMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o[0m
+[3.488s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type ks100e_hardware::KS100ESystem::read(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[3.488s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:175:5:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+[3.488s]   175 |     [01;35m[K}[m[K
+[3.489s]       |     [01;35m[K^[m[K
+[3.489s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K At global scope:
+[3.489s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:178:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kreturn[m[K’
+[3.489s]   178 |     [01;31m[Kreturn[m[K hardware_interface::return_type::OK;
+[3.489s]       |     [01;31m[K^~~~~~[m[K
+[3.489s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:181:33:[m[K [01;31m[Kerror: [m[K‘[01m[KKS100ESystem[m[K’ has not been declared
+[3.489s]   181 | hardware_interface::return_type [01;31m[KKS100ESystem[m[K::write(const rclcpp::Time &, const rclcpp::Duration &)
+[3.489s]       |                                 [01;31m[K^~~~~~~~~~~~[m[K
+[3.495s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K In function ‘[01m[Khardware_interface::return_type write(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[3.496s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:183:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kdata_mutex_[m[K’ was not declared in this scope
+[3.496s]   183 |     std::lock_guard<std::mutex> lock([01;31m[Kdata_mutex_[m[K);
+[3.496s]       |                                      [01;31m[K^~~~~~~~~~~[m[K
+[3.510s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:195:15:[m[K [01;31m[Kerror: [m[K‘[01m[Ktarget_positions_[m[K’ was not declared in this scope
+[3.510s]   195 |     std::fill([01;31m[Ktarget_positions_[m[K.begin(), target_positions_.end(), 0);
+[3.510s]       |               [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[3.515s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:201:54:[m[K [01;31m[Kerror: [m[K‘[01m[Khw_commands_[m[K’ was not declared in this scope
+[3.515s]   201 |         urdf_target_pulses[i] = static_cast<int32_t>([01;31m[Khw_commands_[m[K[i] * gear_ratios_phys[i]);
+[3.515s]       |                                                      [01;31m[K^~~~~~~~~~~~[m[K
+[3.520s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:213:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kslave_count_[m[K’ was not declared in this scope
+[3.520s]   213 |     for (size_t i = 0; i < [01;31m[Kslave_count_[m[K; ++i) {
+[3.520s]       |                            [01;31m[K^~~~~~~~~~~~[m[K
+[3.520s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K At global scope:
+[3.520s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:235:6:[m[K [01;31m[Kerror: [m[K‘[01m[KKS100ESystem[m[K’ has not been declared
+[3.520s]   235 | bool [01;31m[KKS100ESystem[m[K::init_ethercat(const std::string & ifname)
+[3.520s]       |      [01;31m[K^~~~~~~~~~~~[m[K
+[3.525s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K In function ‘[01m[Kbool init_ethercat(const string&)[m[K’:
+[3.525s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:239:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kctx_[m[K’ was not declared in this scope
+[3.525s]   239 |     if (!ecx_init(&[01;31m[Kctx_[m[K, ifname.c_str())) {
+[3.525s]       |                    [01;31m[K^~~~[m[K
+[3.535s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:244:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kctx_[m[K’ was not declared in this scope
+[3.535s]   244 |     if (ecx_config_init(&[01;31m[Kctx_[m[K) <= 0) {
+[3.535s]       |                          [01;31m[K^~~~[m[K
+[3.547s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:248:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kslave_count_[m[K’ was not declared in this scope
+[3.547s]   248 |     [01;31m[Kslave_count_[m[K = ctx_.slavecount;
+[3.547s]       |     [01;31m[K^~~~~~~~~~~~[m[K
+[3.549s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:248:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kctx_[m[K’ was not declared in this scope
+[3.549s]   248 |     slave_count_ = [01;31m[Kctx_[m[K.slavecount;
+[3.549s]       |                    [01;31m[K^~~~[m[K
+[3.550s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:251:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kprint_slave_state[m[K’ was not declared in this scope; did you mean ‘[01m[Kks100e_hardware::print_slave_state[m[K’?
+[3.550s]   251 |         [01;31m[Kprint_slave_state[m[K(&ctx_, i);
+[3.550s]       |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[3.550s]       |         [32m[Kks100e_hardware::print_slave_state[m[K
+[3.550s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:11:13:[m[K [01;36m[Knote: [m[K‘[01m[Kks100e_hardware::print_slave_state[m[K’ declared here
+[3.550s]    11 | static void [01;36m[Kprint_slave_state[m[K(ecx_contextt *ctx, int slave)
+[3.550s]       |             [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[3.555s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:269:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kio_map_[m[K’ was not declared in this scope
+[3.555s]   269 |     ecx_config_map_group(&ctx_, [01;31m[Kio_map_[m[K, 0);
+[3.555s]       |                                 [01;31m[K^~~~~~~[m[K
+[3.564s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:331:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kprint_slave_state[m[K’ was not declared in this scope; did you mean ‘[01m[Kks100e_hardware::print_slave_state[m[K’?
+[3.564s]   331 |         [01;31m[Kprint_slave_state[m[K(&ctx_, i);
+[3.564s]       |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[3.564s]       |         [32m[Kks100e_hardware::print_slave_state[m[K
+[3.564s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:11:13:[m[K [01;36m[Knote: [m[K‘[01m[Kks100e_hardware::print_slave_state[m[K’ declared here
+[3.564s]    11 | static void [01;36m[Kprint_slave_state[m[K(ecx_contextt *ctx, int slave)
+[3.564s]       |             [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[3.569s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K At global scope:
+[3.569s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:348:6:[m[K [01;31m[Kerror: [m[K‘[01m[KKS100ESystem[m[K’ has not been declared
+[3.569s]   348 | bool [01;31m[KKS100ESystem[m[K::enable_drives()
+[3.569s]       |      [01;31m[K^~~~~~~~~~~~[m[K
+[3.578s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K In function ‘[01m[Kbool enable_drives()[m[K’:
+[3.578s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:356:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kslave_count_[m[K’ was not declared in this scope
+[3.578s]   356 |     for (int i = 1; i <= [01;31m[Kslave_count_[m[K; i++) {
+[3.578s]       |                          [01;31m[K^~~~~~~~~~~~[m[K
+[3.581s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:357:16:[m[K [01;31m[Kerror: [m[K‘[01m[Kctx_[m[K’ was not declared in this scope
+[3.581s]   357 |         memset([01;31m[Kctx_[m[K.slavelist[i].outputs, 0, ctx_.slavelist[i].Obytes);
+[3.581s]       |                [01;31m[K^~~~[m[K
+[3.585s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:358:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_target[m[K’ was not declared in this scope; did you mean ‘[01m[Ksetstate[m[K’?
+[3.585s]   358 |         [01;31m[Kset_target[m[K(i, 0);
+[3.585s]       |         [01;31m[K^~~~~~~~~~[m[K
+[3.585s]       |         [32m[Ksetstate[m[K
+[3.591s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:360:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kctx_[m[K’ was not declared in this scope
+[3.591s]   360 |     ecx_send_processdata(&[01;31m[Kctx_[m[K);
+[3.591s]       |                           [01;31m[K^~~~[m[K
+[3.600s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:366:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kslave_count_[m[K’ was not declared in this scope
+[3.601s]   366 |         for (int i = 1; i <= [01;31m[Kslave_count_[m[K; i++) set_ctrl(i, 0x80);
+[3.601s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[3.604s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:366:49:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_ctrl[m[K’ was not declared in this scope
+[3.604s]   366 |         for (int i = 1; i <= slave_count_; i++) [01;31m[Kset_ctrl[m[K(i, 0x80);
+[3.604s]       |                                                 [01;31m[K^~~~~~~~[m[K
+[3.609s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:370:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kslave_count_[m[K’ was not declared in this scope
+[3.609s]   370 |         for (int i = 1; i <= [01;31m[Kslave_count_[m[K; i++) set_ctrl(i, 0x00);
+[3.609s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[3.612s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:370:49:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_ctrl[m[K’ was not declared in this scope
+[3.612s]   370 |         for (int i = 1; i <= slave_count_; i++) [01;31m[Kset_ctrl[m[K(i, 0x00);
+[3.612s]       |                                                 [01;31m[K^~~~~~~~[m[K
+[3.617s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:381:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kslave_count_[m[K’ was not declared in this scope
+[3.617s]   381 |         for (int i = 1; i <= [01;31m[Kslave_count_[m[K; i++) set_ctrl(i, cmds[step]);
+[3.617s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[3.622s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:381:49:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_ctrl[m[K’ was not declared in this scope
+[3.622s]   381 |         for (int i = 1; i <= slave_count_; i++) [01;31m[Kset_ctrl[m[K(i, cmds[step]);
+[3.622s]       |                                                 [01;31m[K^~~~~~~~[m[K
+[3.633s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:389:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kslave_count_[m[K’ was not declared in this scope
+[3.633s]   389 |     for (int i = 1; i <= [01;31m[Kslave_count_[m[K; i++) {
+[3.633s]       |                          [01;31m[K^~~~~~~~~~~~[m[K
+[3.641s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:390:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_status[m[K’ was not declared in this scope; did you mean ‘[01m[Ksi_status[m[K’?
+[3.641s]   390 |         uint16_t status = [01;31m[Kget_status[m[K(i);
+[3.641s]       |                           [01;31m[K^~~~~~~~~~[m[K
+[3.641s]       |                           [32m[Ksi_status[m[K
+[3.643s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K At global scope:
+[3.643s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:413:6:[m[K [01;31m[Kerror: [m[K‘[01m[KKS100ESystem[m[K’ has not been declared
+[3.643s]   413 | void [01;31m[KKS100ESystem[m[K::ethercat_thread_func()
+[3.643s]       |      [01;31m[K^~~~~~~~~~~~[m[K
+[3.648s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K In function ‘[01m[Kvoid ethercat_thread_func()[m[K’:
+[3.648s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:415:55:[m[K [01;31m[Kerror: [m[K‘[01m[KCYCLE_TIME_US[m[K’ was not declared in this scope
+[3.648s]   415 |     const auto cycle_time = std::chrono::microseconds([01;31m[KCYCLE_TIME_US[m[K);
+[3.648s]       |                                                       [01;31m[K^~~~~~~~~~~~~[m[K
+[3.653s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:416:28:[m[K [01;31m[Kerror: [m[K‘[01m[Krunning_[m[K’ was not declared in this scope
+[3.654s]   416 |     while (rclcpp::ok() && [01;31m[Krunning_[m[K) {
+[3.654s]       |                            [01;31m[K^~~~~~~~[m[K
+[3.665s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:419:46:[m[K [01;31m[Kerror: [m[K‘[01m[Kdata_mutex_[m[K’ was not declared in this scope
+[3.666s]   419 |             std::lock_guard<std::mutex> lock([01;31m[Kdata_mutex_[m[K);
+[3.666s]       |                                              [01;31m[K^~~~~~~~~~~[m[K
+[3.675s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:420:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kslave_count_[m[K’ was not declared in this scope
+[3.675s]   420 |             for (int i = 1; i <= [01;31m[Kslave_count_[m[K; i++) {
+[3.675s]       |                                  [01;31m[K^~~~~~~~~~~~[m[K
+[3.678s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:421:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_ctrl[m[K’ was not declared in this scope
+[3.678s]   421 |                 [01;31m[Kset_ctrl[m[K(i, 0x0F);
+[3.678s]       |                 [01;31m[K^~~~~~~~[m[K
+[3.687s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:422:31:[m[K [01;31m[Kerror: [m[K‘[01m[Ktarget_positions_[m[K’ was not declared in this scope
+[3.687s]   422 |                 if (i <= (int)[01;31m[Ktarget_positions_[m[K.size())
+[3.687s]       |                               [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[3.696s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:423:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kset_target[m[K’ was not declared in this scope; did you mean ‘[01m[Ksetstate[m[K’?
+[3.696s]   423 |                     [01;31m[Kset_target[m[K(i, target_positions_[i-1]);
+[3.696s]       |                     [01;31m[K^~~~~~~~~~[m[K
+[3.697s]       |                     [32m[Ksetstate[m[K
+[3.704s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:426:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kctx_[m[K’ was not declared in this scope
+[3.704s]   426 |         ecx_send_processdata(&[01;31m[Kctx_[m[K);
+[3.704s]       |                               [01;31m[K^~~~[m[K
+[3.708s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:429:46:[m[K [01;31m[Kerror: [m[K‘[01m[Kdata_mutex_[m[K’ was not declared in this scope
+[3.708s]   429 |             std::lock_guard<std::mutex> lock([01;31m[Kdata_mutex_[m[K);
+[3.708s]       |                                              [01;31m[K^~~~~~~~~~~[m[K
+[3.713s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:430:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kslave_count_[m[K’ was not declared in this scope
+[3.713s]   430 |             for (int i = 1; i <= [01;31m[Kslave_count_[m[K; i++) {
+[3.713s]       |                                  [01;31m[K^~~~~~~~~~~~[m[K
+[3.722s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:431:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kactual_positions_[m[K’ was not declared in this scope
+[3.722s]   431 |                 if (i <= (int)[01;31m[Kactual_positions_[m[K.size())
+[3.722s]       |                               [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[3.733s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:432:46:[m[K [01;31m[Kerror: [m[K‘[01m[Kget_position_pdo[m[K’ was not declared in this scope
+[3.733s]   432 |                     actual_positions_[i-1] = [01;31m[Kget_position_pdo[m[K(i);
+[3.734s]       |                                              [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[3.737s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K At global scope:
+[3.737s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:442:6:[m[K [01;31m[Kerror: [m[K‘[01m[KKS100ESystem[m[K’ has not been declared
+[3.737s]   442 | void [01;31m[KKS100ESystem[m[K::set_ctrl(int slave, uint16_t val)
+[3.737s]       |      [01;31m[K^~~~~~~~~~~~[m[K
+[3.741s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K In function ‘[01m[Kvoid set_ctrl(int, uint16_t)[m[K’:
+[3.741s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:444:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kslave_count_[m[K’ was not declared in this scope
+[3.741s]   444 |     if (slave < 1 || slave > [01;31m[Kslave_count_[m[K || offsets_[slave].ctrl_off < 0) return;
+[3.741s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[3.746s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:444:46:[m[K [01;31m[Kerror: [m[K‘[01m[Koffsets_[m[K’ was not declared in this scope; did you mean ‘[01m[Koffsetof[m[K’?
+[3.746s]   444 |     if (slave < 1 || slave > slave_count_ || [01;31m[Koffsets_[m[K[slave].ctrl_off < 0) return;
+[3.746s]       |                                              [01;31m[K^~~~~~~~[m[K
+[3.746s]       |                                              [32m[Koffsetof[m[K
+[3.749s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:445:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kctx_[m[K’ was not declared in this scope
+[3.750s]   445 |     uint8_t * out = [01;31m[Kctx_[m[K.slavelist[slave].outputs;
+[3.750s]       |                     [01;31m[K^~~~[m[K
+[3.761s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:450:24:[m[K [01;31m[Kerror: [m[K‘[01m[Koffsets_[m[K’ was not declared in this scope; did you mean ‘[01m[Koffsetof[m[K’?
+[3.762s]   450 |     *(uint16_t*)(out + [01;31m[Koffsets_[m[K[slave].ctrl_off) = val;
+[3.762s]       |                        [01;31m[K^~~~~~~~[m[K
+[3.763s]       |                        [32m[Koffsetof[m[K
+[3.763s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K At global scope:
+[3.763s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:453:6:[m[K [01;31m[Kerror: [m[K‘[01m[KKS100ESystem[m[K’ has not been declared
+[3.763s]   453 | void [01;31m[KKS100ESystem[m[K::set_target(int slave, int32_t val)
+[3.763s]       |      [01;31m[K^~~~~~~~~~~~[m[K
+[3.772s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K In function ‘[01m[Kvoid set_target(int, int32_t)[m[K’:
+[3.772s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:455:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kslave_count_[m[K’ was not declared in this scope
+[3.772s]   455 |     if (slave < 1 || slave > [01;31m[Kslave_count_[m[K || offsets_[slave].target_off < 0) return;
+[3.772s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[3.775s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:455:46:[m[K [01;31m[Kerror: [m[K‘[01m[Koffsets_[m[K’ was not declared in this scope; did you mean ‘[01m[Koffsetof[m[K’?
+[3.776s]   455 |     if (slave < 1 || slave > slave_count_ || [01;31m[Koffsets_[m[K[slave].target_off < 0) return;
+[3.776s]       |                                              [01;31m[K^~~~~~~~[m[K
+[3.776s]       |                                              [32m[Koffsetof[m[K
+[3.779s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:456:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kctx_[m[K’ was not declared in this scope
+[3.779s]   456 |     uint8_t * out = [01;31m[Kctx_[m[K.slavelist[slave].outputs;
+[3.779s]       |                     [01;31m[K^~~~[m[K
+[3.790s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:461:23:[m[K [01;31m[Kerror: [m[K‘[01m[Koffsets_[m[K’ was not declared in this scope; did you mean ‘[01m[Koffsetof[m[K’?
+[3.790s]   461 |     *(int32_t*)(out + [01;31m[Koffsets_[m[K[slave].target_off) = val;
+[3.790s]       |                       [01;31m[K^~~~~~~~[m[K
+[3.791s]       |                       [32m[Koffsetof[m[K
+[3.791s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K At global scope:
+[3.791s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:464:10:[m[K [01;31m[Kerror: [m[K‘[01m[KKS100ESystem[m[K’ has not been declared
+[3.791s]   464 | uint16_t [01;31m[KKS100ESystem[m[K::get_status(int slave)
+[3.791s]       |          [01;31m[K^~~~~~~~~~~~[m[K
+[3.801s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K In function ‘[01m[Kuint16_t get_status(int)[m[K’:
+[3.801s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:466:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kslave_count_[m[K’ was not declared in this scope
+[3.801s]   466 |     if (slave < 1 || slave > [01;31m[Kslave_count_[m[K || offsets_[slave].status_off < 0) return 0;
+[3.801s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[3.804s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:466:46:[m[K [01;31m[Kerror: [m[K‘[01m[Koffsets_[m[K’ was not declared in this scope; did you mean ‘[01m[Koffsetof[m[K’?
+[3.804s]   466 |     if (slave < 1 || slave > slave_count_ || [01;31m[Koffsets_[m[K[slave].status_off < 0) return 0;
+[3.804s]       |                                              [01;31m[K^~~~~~~~[m[K
+[3.804s]       |                                              [32m[Koffsetof[m[K
+[3.807s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:467:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kctx_[m[K’ was not declared in this scope
+[3.808s]   467 |     uint8_t * in = [01;31m[Kctx_[m[K.slavelist[slave].inputs;
+[3.808s]       |                    [01;31m[K^~~~[m[K
+[3.813s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:472:30:[m[K [01;31m[Kerror: [m[K‘[01m[Koffsets_[m[K’ was not declared in this scope; did you mean ‘[01m[Koffsetof[m[K’?
+[3.814s]   472 |     return *(uint16_t*)(in + [01;31m[Koffsets_[m[K[slave].status_off);
+[3.814s]       |                              [01;31m[K^~~~~~~~[m[K
+[3.814s]       |                              [32m[Koffsetof[m[K
+[3.814s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K At global scope:
+[3.814s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:475:9:[m[K [01;31m[Kerror: [m[K‘[01m[KKS100ESystem[m[K’ has not been declared
+[3.814s]   475 | int32_t [01;31m[KKS100ESystem[m[K::get_position_pdo(int slave)
+[3.814s]       |         [01;31m[K^~~~~~~~~~~~[m[K
+[3.821s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K In function ‘[01m[Kint32_t get_position_pdo(int)[m[K’:
+[3.821s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:477:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kslave_count_[m[K’ was not declared in this scope
+[3.822s]   477 |     if (slave < 1 || slave > [01;31m[Kslave_count_[m[K || offsets_[slave].pos_off < 0) return 0;
+[3.822s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[3.831s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:477:46:[m[K [01;31m[Kerror: [m[K‘[01m[Koffsets_[m[K’ was not declared in this scope; did you mean ‘[01m[Koffsetof[m[K’?
+[3.831s]   477 |     if (slave < 1 || slave > slave_count_ || [01;31m[Koffsets_[m[K[slave].pos_off < 0) return 0;
+[3.831s]       |                                              [01;31m[K^~~~~~~~[m[K
+[3.832s]       |                                              [32m[Koffsetof[m[K
+[3.835s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:478:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kctx_[m[K’ was not declared in this scope
+[3.835s]   478 |     uint8_t * in = [01;31m[Kctx_[m[K.slavelist[slave].inputs;
+[3.835s]       |                    [01;31m[K^~~~[m[K
+[3.839s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:483:29:[m[K [01;31m[Kerror: [m[K‘[01m[Koffsets_[m[K’ was not declared in this scope; did you mean ‘[01m[Koffsetof[m[K’?
+[3.839s]   483 |     return *(int32_t*)(in + [01;31m[Koffsets_[m[K[slave].pos_off);
+[3.839s]       |                             [01;31m[K^~~~~~~~[m[K
+[3.839s]       |                             [32m[Koffsetof[m[K
+[3.839s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K At global scope:
+[3.839s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:486:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+[3.839s]   486 | [01;31m[K}[m[K  // namespace ks100e_hardware
+[3.839s]       | [01;31m[K^[m[K
+[4.722s] gmake[2]: *** [CMakeFiles/ks100e_hardware.dir/build.make:79：CMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o] 错误 1
+[4.723s] gmake[1]: *** [CMakeFiles/Makefile2:153：CMakeFiles/ks100e_hardware.dir/all] 错误 2
+[4.723s] gmake: *** [Makefile:146：all] 错误 2
+[4.726s] Invoked command in '/home/rarebot/ros2_ws/build/ks100e_hardware' returned '2': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake --build /home/rarebot/ros2_ws/build/ks100e_hardware -- -j8 -l8

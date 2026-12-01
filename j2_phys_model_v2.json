@@ -1,0 +1,61 @@
+{
+  "version": "v2",
+  "model_type": "j2_j3_separated + load",
+  "n_samples": 87,
+  "rmse": 0.16756044104875403,
+  "resid_std": 0.167560441048754,
+  "resid_max": 0.7129361949946436,
+  "loo_mean": 0.14273955983147893,
+  "loo_max": 0.8150176945789553,
+  "feature_names": [
+    "c0 (常数)",
+    "c1 sin(j1)",
+    "c2 cos(j1)",
+    "c3 sin(j2)",
+    "c4 cos(j2)",
+    "c5 sin(j3)",
+    "c6 cos(j3)",
+    "c7  sin(j1)sin(j2)",
+    "c8  sin(j1)cos(j2)",
+    "c9  cos(j1)sin(j2)",
+    "c10 cos(j1)cos(j2)"
+  ],
+  "coef_main": [
+    -17.125488877332455,
+    3.066641829861773,
+    15.595757266614232,
+    7.194889778250192,
+    16.815297731256436,
+    -0.3321480838493911,
+    1.9106161065172476,
+    -1.3375817162947166,
+    -2.224044432107623,
+    -1.4794747933917458,
+    -14.421525989923655
+  ],
+  "use_load": false,
+  "coef_load": [],
+  "feature_load": [],
+  "equation": "Δj2 = c0 + c1*sin(j1) + c2*cos(j1) + c3*sin(j2) + c4*cos(j2) + c5*sin(j3) + c6*cos(j3) + c7*sin(j1)*sin(j2) + c8*sin(j1)*cos(j2) + c9*cos(j1)*sin(j2) + c10*cos(j1)*cos(j2) + (c_load*sin(j2) if load else 0)",
+  "j2_phys_formula": "j2_phys = j2_enc + Δj2 [正常]；偏差 > 0.2° 时用 IMU 迭代修正",
+  "coverage": {
+    "phase_A": 26,
+    "phase_B": 25,
+    "phase_C": 0,
+    "j1_range": [
+      -40.30494407305588,
+      40.4225844487292
+    ],
+    "j2_range": [
+      9.50868231930726,
+      50.44003461267731
+    ],
+    "j3_range": [
+      -40.37322657922535,
+      0.5671897636362176
+    ]
+  },
+  "data_file": "/home/rarebot/ros2_ws/offline_table_data_v2.json",
+  "fit_timestamp": 1794453826.9027455,
+  "fit_timestamp_str": "2026-11-12 11:23:46"
+}

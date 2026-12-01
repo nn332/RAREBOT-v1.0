@@ -1,0 +1,10 @@
+# Request
+geometry_msgs/Pose target_pose  # 目标位姿
+string[] joint_names            # 关节名称列表
+float64[] seed_state            # 初始关节状态
+
+---
+# Response
+float64[] solution              # 求解结果
+int32 error_code                # 错误码 (0=成功)
+string error_msg                # 错误信息

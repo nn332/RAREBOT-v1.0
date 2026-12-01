@@ -1,0 +1,190 @@
+[0.011s] Invoking command in '/home/rarebot/ros2_ws/src/build/robot_kinematics': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/src/install/kdl_parser_py:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/cuboid_annotator /usr/bin/cmake --build /home/rarebot/ros2_ws/src/build/robot_kinematics -- -j8 -l8
+[0.073s] [ 12%] Built target robot_kinematics__rosidl_generator_c
+[0.073s] [ 12%] Built target robot_kinematics__cpp
+[0.087s] [ 12%] Built target ament_cmake_python_copy_robot_kinematics
+[0.104s] [ 22%] Built target robot_kinematics__rosidl_typesupport_c
+[0.109s] [ 32%] Built target robot_kinematics__rosidl_typesupport_introspection_c
+[0.112s] [ 41%] Built target robot_kinematics__rosidl_typesupport_introspection_cpp
+[0.112s] [ 51%] Built target robot_kinematics__rosidl_typesupport_fastrtps_c
+[0.124s] [ 61%] Built target robot_kinematics__rosidl_typesupport_cpp
+[0.132s] [ 70%] Built target robot_kinematics__rosidl_typesupport_fastrtps_cpp
+[0.155s] [ 70%] Built target robot_kinematics
+[0.178s] [ 74%] Built target robot_kinematics__py
+[0.206s] [ 80%] Built target robot_kinematics__rosidl_generator_py
+[0.235s] [ 93%] Built target robot_kinematics__rosidl_typesupport_introspection_c__pyext
+[0.235s] [ 93%] Built target robot_kinematics__rosidl_typesupport_c__pyext
+[0.237s] [100%] Built target robot_kinematics__rosidl_typesupport_fastrtps_c__pyext
+[0.422s] running egg_info
+[0.423s] writing robot_kinematics.egg-info/PKG-INFO
+[0.423s] writing dependency_links to robot_kinematics.egg-info/dependency_links.txt
+[0.423s] writing top-level names to robot_kinematics.egg-info/top_level.txt
+[0.425s] reading manifest file 'robot_kinematics.egg-info/SOURCES.txt'
+[0.426s] writing manifest file 'robot_kinematics.egg-info/SOURCES.txt'
+[0.459s] [100%] Built target ament_cmake_python_build_robot_kinematics_egg
+[0.474s] Invoked command in '/home/rarebot/ros2_ws/src/build/robot_kinematics' returned '0': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/src/install/kdl_parser_py:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/cuboid_annotator /usr/bin/cmake --build /home/rarebot/ros2_ws/src/build/robot_kinematics -- -j8 -l8
+[0.484s] Invoking command in '/home/rarebot/ros2_ws/src/build/robot_kinematics': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/src/install/kdl_parser_py:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/cuboid_annotator /usr/bin/cmake --install /home/rarebot/ros2_ws/src/build/robot_kinematics
+[0.490s] -- Install configuration: ""
+[0.490s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/ament_index/resource_index/rosidl_interfaces/robot_kinematics
+[0.491s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics
+[0.491s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv
+[0.491s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/solve_ik.h
+[0.491s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail
+[0.491s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__functions.h
+[0.491s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__type_support.h
+[0.491s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__struct.h
+[0.491s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__functions.c
+[0.491s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg
+[0.491s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/rosidl_generator_c__visibility_control.h
+[0.491s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/environment/library_path.sh
+[0.492s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/environment/library_path.dsv
+[0.492s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/librobot_kinematics__rosidl_generator_c.so
+[0.492s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics
+[0.492s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv
+[0.492s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail
+[0.492s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__rosidl_typesupport_fastrtps_c.h
+[0.492s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg
+[0.492s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.492s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_fastrtps_c.so
+[0.492s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics
+[0.492s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv
+[0.493s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail
+[0.493s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__traits.hpp
+[0.493s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__struct.hpp
+[0.493s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__type_support.hpp
+[0.493s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__builder.hpp
+[0.493s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/solve_ik.hpp
+[0.493s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg
+[0.493s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.493s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics
+[0.493s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv
+[0.493s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail
+[0.493s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__rosidl_typesupport_fastrtps_cpp.hpp
+[0.493s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/dds_fastrtps
+[0.493s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg
+[0.494s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.494s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_fastrtps_cpp.so
+[0.494s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics
+[0.494s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv
+[0.494s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail
+[0.494s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__type_support.c
+[0.494s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__rosidl_typesupport_introspection_c.h
+[0.494s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg
+[0.494s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.494s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_introspection_c.so
+[0.494s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_c.so
+[0.494s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics
+[0.495s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv
+[0.495s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail
+[0.495s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__rosidl_typesupport_introspection_cpp.hpp
+[0.495s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__type_support.cpp
+[0.495s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_introspection_cpp.so
+[0.495s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_cpp.so
+[0.495s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/environment/pythonpath.sh
+[0.495s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/environment/pythonpath.dsv
+[0.495s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics-1.0.0-py3.10.egg-info
+[0.495s] -- Installing: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics-1.0.0-py3.10.egg-info/dependency_links.txt
+[0.495s] -- Installing: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics-1.0.0-py3.10.egg-info/top_level.txt
+[0.496s] -- Installing: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics-1.0.0-py3.10.egg-info/PKG-INFO
+[0.496s] -- Installing: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics-1.0.0-py3.10.egg-info/SOURCES.txt
+[0.496s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics
+[0.496s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.496s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.496s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/librobot_kinematics__rosidl_generator_py.so
+[0.496s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.496s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_introspection_c.c
+[0.496s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_c.c
+[0.496s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/__init__.py
+[0.496s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/srv
+[0.496s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/srv/__init__.py
+[0.496s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/srv/_solve_ik.py
+[0.497s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/srv/_solve_ik_s.c
+[0.497s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.534s] Listing '/home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics'...
+[0.534s] Listing '/home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/srv'...
+[0.545s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.545s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.546s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.546s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/librobot_kinematics__rosidl_generator_py.so
+[0.546s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/srv/SolveIK.idl
+[0.546s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/srv/SolveIK.srv
+[0.546s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/srv/SolveIK_Request.msg
+[0.546s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/srv/SolveIK_Response.msg
+[0.546s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics
+[0.547s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.547s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.547s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/librobot_kinematics__rosidl_generator_py.so
+[0.547s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.547s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_introspection_c.c
+[0.547s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_c.c
+[0.547s] -- Installing: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/__init__.py
+[0.547s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/srv
+[0.547s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/srv/__init__.py
+[0.547s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/srv/_solve_ik.py
+[0.548s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/srv/_solve_ik_s.c
+[0.548s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.548s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics
+[0.548s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/ik_node.py
+[0.548s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/forward_kinematics.py
+[0.548s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/moveit_solver_service.py
+[0.548s] -- Installing: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/__init__.py
+[0.548s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/ik_new.py
+[0.548s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/inverse_kinematics.py
+[0.549s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/ik_moveit_adapter.py
+[0.549s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/test_node.py
+[0.549s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/test_ik_publisher.py
+[0.549s] -- Installing: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/fk_node.py
+[0.549s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/robot_kinematics/moveit_solver_service.py
+[0.549s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/robot_kinematics/ik_moveit_adapter.py
+[0.549s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/robot_kinematics/test_ik_publisher.py
+[0.549s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/robot_kinematics/ik_new.py
+[0.549s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/robot_kinematics/forward_kinematics.py
+[0.549s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/robot_kinematics/test_node.py
+[0.549s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/robot_kinematics/ik_node.py
+[0.549s] -- Installing: /home/rarebot/ros2_ws/src/install/robot_kinematics/lib/robot_kinematics/fk_node.py
+[0.550s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/srv
+[0.550s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/srv/SolveIK.srv
+[0.550s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/srv/ComputeIK.srv
+[0.550s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/srv/ComputeFK.srv
+[0.550s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/config
+[0.550s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/config/kinematics_plugin.xml
+[0.550s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/package.xml
+[0.550s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/ament_index/resource_index/package_run_dependencies/robot_kinematics
+[0.550s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/ament_index/resource_index/parent_prefix_path/robot_kinematics
+[0.550s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/environment/ament_prefix_path.sh
+[0.550s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/environment/ament_prefix_path.dsv
+[0.550s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/environment/path.sh
+[0.550s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/environment/path.dsv
+[0.550s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/local_setup.bash
+[0.551s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/local_setup.sh
+[0.551s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/local_setup.zsh
+[0.551s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/local_setup.dsv
+[0.551s] -- Installing: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/package.dsv
+[0.551s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/ament_index/resource_index/packages/robot_kinematics
+[0.551s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_generator_cExport.cmake
+[0.551s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_generator_cExport-noconfig.cmake
+[0.551s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_typesupport_fastrtps_cExport.cmake
+[0.551s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.551s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_generator_cppExport.cmake
+[0.551s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.551s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.551s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_introspection_cExport.cmake
+[0.551s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.552s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_cExport.cmake
+[0.552s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_cExport-noconfig.cmake
+[0.552s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_introspection_cppExport.cmake
+[0.552s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.552s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_cppExport.cmake
+[0.552s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_cppExport-noconfig.cmake
+[0.552s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_generator_pyExport.cmake
+[0.552s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_generator_pyExport-noconfig.cmake
+[0.552s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/rosidl_cmake-extras.cmake
+[0.552s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.552s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.552s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/ament_cmake_export_libraries-extras.cmake
+[0.552s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/ament_cmake_export_targets-extras.cmake
+[0.552s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.553s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.553s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematicsConfig.cmake
+[0.553s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematicsConfig-version.cmake
+[0.553s] -- Up-to-date: /home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/package.xml
+[0.554s] Invoked command in '/home/rarebot/ros2_ws/src/build/robot_kinematics' returned '0': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/src/install/kdl_parser_py:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/cuboid_annotator /usr/bin/cmake --install /home/rarebot/ros2_ws/src/build/robot_kinematics

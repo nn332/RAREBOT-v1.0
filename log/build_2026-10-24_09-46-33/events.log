@@ -1,0 +1,161 @@
+[0.000000] (-) TimerEvent: {}
+[0.000196] (-) JobUnselected: {'identifier': 'cuboid_annotator'}
+[0.000234] (-) JobUnselected: {'identifier': 'handeye_calibration'}
+[0.000254] (-) JobUnselected: {'identifier': 'imu_im948'}
+[0.000271] (-) JobUnselected: {'identifier': 'kdl_parser_py'}
+[0.000287] (-) JobUnselected: {'identifier': 'ks100e_drive_description'}
+[0.000316] (-) JobUnselected: {'identifier': 'moveit_config_new'}
+[0.000330] (-) JobUnselected: {'identifier': 'my_robot'}
+[0.000345] (-) JobUnselected: {'identifier': 'robot_kinematics'}
+[0.000359] (-) JobUnselected: {'identifier': 'serial'}
+[0.000375] (ks100e_hardware) JobQueued: {'identifier': 'ks100e_hardware', 'dependencies': OrderedDict()}
+[0.000393] (ks100e_hardware) JobStarted: {'identifier': 'ks100e_hardware'}
+[0.011243] (ks100e_hardware) JobProgress: {'identifier': 'ks100e_hardware', 'progress': 'cmake'}
+[0.012905] (ks100e_hardware) JobProgress: {'identifier': 'ks100e_hardware', 'progress': 'build'}
+[0.012964] (ks100e_hardware) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rarebot/ros2_ws/build/ks100e_hardware', '--', '-j8', '-l8'], 'cwd': '/home/rarebot/ros2_ws/build/ks100e_hardware', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'rarebot'), ('LC_TIME', 'zh_CN.UTF-8'), ('ROS_PACKAGE_PATH', '/home/rarebot/ros2_ws/install/kdl_parser_py/share'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('HOME', '/home/rarebot'), ('OLDPWD', '/home/rarebot/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '993'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0b2d6086350e9a18f3921f686adc0856'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/rarebot/rviz2_ws/install:/home/rarebot/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'rarebot'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/rarebot/ros2_ws/install/kdl_parser_py/lib/x86_64-linux-gnu/pkgconfig:/home/rarebot/ros2_ws/install/kdl_parser_py/lib/pkgconfig:/home/rarebot/rviz2_ws/install/OGRE/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rarebot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/rarebot/ros2_ws/install/cuboid_annotator/bin:/home/rarebot/rviz2_ws/install/rviz2/bin:/home/rarebot/rviz2_ws/install/OGRE/bin:/opt/ros/humble/bin:/home/rarebot/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rarebot-brain:@/tmp/.ICE-unix/993,unix/rarebot-brain:/tmp/.ICE-unix/993'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/3bcfe227_61db_490f_96fc_b877e6fbfc21'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.GZ27W3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.120'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/rarebot/ros2_ws/install/imu_im948:/home/rarebot/ros2_ws/install/serial:/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/moveit_ros_occupancy_map_monitor:/home/rarebot/ros2_ws/install/moveit_configs_utils:/home/rarebot/ros2_ws/install/moveit_common:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_MODULE_PATH', '/home/rarebot/rviz2_ws/install/OGRE/lib/OGRE/cmake'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/rarebot/ros2_ws/build/ks100e_hardware'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'xim'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0b2d6086350e9a18f3921f686adc0856'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/home/rarebot/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages:/home/rarebot/ros2_ws/build/moveit_configs_utils:/home/rarebot/ros2_ws/install/moveit_configs_utils/lib/python3.10/site-packages:/home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages:/home/rarebot/ros2_ws/install/handeye_calibration/lib/python3.10/site-packages:/home/rarebot/ros2_ws/build/cuboid_annotator:/home/rarebot/ros2_ws/install/cuboid_annotator/lib/python3.10/site-packages:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/rarebot/ros2_ws/install/imu_im948:/home/rarebot/ros2_ws/install/serial:/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/moveit_ros_occupancy_map_monitor:/home/rarebot/ros2_ws/install/moveit_common:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/moveit_configs_utils:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE')]), 'shell': False}
+[0.098969] (-) TimerEvent: {}
+[0.158895] (ks100e_hardware) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o\x1b[0m\n'}
+[0.199235] (-) TimerEvent: {}
+[0.299589] (-) TimerEvent: {}
+[0.400035] (-) TimerEvent: {}
+[0.500389] (-) TimerEvent: {}
+[0.600708] (-) TimerEvent: {}
+[0.701114] (-) TimerEvent: {}
+[0.801434] (-) TimerEvent: {}
+[0.901797] (-) TimerEvent: {}
+[1.002126] (-) TimerEvent: {}
+[1.102444] (-) TimerEvent: {}
+[1.202807] (-) TimerEvent: {}
+[1.303144] (-) TimerEvent: {}
+[1.403492] (-) TimerEvent: {}
+[1.503885] (-) TimerEvent: {}
+[1.604227] (-) TimerEvent: {}
+[1.704544] (-) TimerEvent: {}
+[1.804838] (-) TimerEvent: {}
+[1.905170] (-) TimerEvent: {}
+[2.005452] (-) TimerEvent: {}
+[2.105809] (-) TimerEvent: {}
+[2.206194] (-) TimerEvent: {}
+[2.306586] (-) TimerEvent: {}
+[2.406886] (-) TimerEvent: {}
+[2.507302] (-) TimerEvent: {}
+[2.607646] (-) TimerEvent: {}
+[2.707988] (-) TimerEvent: {}
+[2.808295] (-) TimerEvent: {}
+[2.908580] (-) TimerEvent: {}
+[3.008897] (-) TimerEvent: {}
+[3.109190] (-) TimerEvent: {}
+[3.209497] (-) TimerEvent: {}
+[3.309840] (-) TimerEvent: {}
+[3.410141] (-) TimerEvent: {}
+[3.510436] (-) TimerEvent: {}
+[3.610720] (-) TimerEvent: {}
+[3.711056] (-) TimerEvent: {}
+[3.811347] (-) TimerEvent: {}
+[3.911634] (-) TimerEvent: {}
+[4.011976] (-) TimerEvent: {}
+[4.112360] (-) TimerEvent: {}
+[4.212659] (-) TimerEvent: {}
+[4.312956] (-) TimerEvent: {}
+[4.413239] (-) TimerEvent: {}
+[4.513570] (-) TimerEvent: {}
+[4.613924] (-) TimerEvent: {}
+[4.714251] (-) TimerEvent: {}
+[4.814536] (-) TimerEvent: {}
+[4.914851] (-) TimerEvent: {}
+[5.015180] (-) TimerEvent: {}
+[5.115506] (-) TimerEvent: {}
+[5.215871] (-) TimerEvent: {}
+[5.316166] (-) TimerEvent: {}
+[5.416683] (-) TimerEvent: {}
+[5.517046] (-) TimerEvent: {}
+[5.617396] (-) TimerEvent: {}
+[5.717686] (-) TimerEvent: {}
+[5.818030] (-) TimerEvent: {}
+[5.918342] (-) TimerEvent: {}
+[6.018709] (-) TimerEvent: {}
+[6.119066] (-) TimerEvent: {}
+[6.219362] (-) TimerEvent: {}
+[6.319785] (-) TimerEvent: {}
+[6.420282] (-) TimerEvent: {}
+[6.520577] (-) TimerEvent: {}
+[6.620932] (-) TimerEvent: {}
+[6.721252] (-) TimerEvent: {}
+[6.821565] (-) TimerEvent: {}
+[6.921933] (-) TimerEvent: {}
+[7.022240] (-) TimerEvent: {}
+[7.122574] (-) TimerEvent: {}
+[7.222943] (-) TimerEvent: {}
+[7.323283] (-) TimerEvent: {}
+[7.423664] (-) TimerEvent: {}
+[7.524079] (-) TimerEvent: {}
+[7.624401] (-) TimerEvent: {}
+[7.724695] (-) TimerEvent: {}
+[7.825078] (-) TimerEvent: {}
+[7.925385] (-) TimerEvent: {}
+[8.025674] (-) TimerEvent: {}
+[8.126032] (-) TimerEvent: {}
+[8.226367] (-) TimerEvent: {}
+[8.326673] (-) TimerEvent: {}
+[8.426999] (-) TimerEvent: {}
+[8.527340] (-) TimerEvent: {}
+[8.627617] (-) TimerEvent: {}
+[8.727954] (-) TimerEvent: {}
+[8.828279] (-) TimerEvent: {}
+[8.928608] (-) TimerEvent: {}
+[9.029094] (-) TimerEvent: {}
+[9.129619] (-) TimerEvent: {}
+[9.230208] (-) TimerEvent: {}
+[9.330573] (-) TimerEvent: {}
+[9.430873] (-) TimerEvent: {}
+[9.531174] (-) TimerEvent: {}
+[9.631515] (-) TimerEvent: {}
+[9.731861] (-) TimerEvent: {}
+[9.832197] (-) TimerEvent: {}
+[9.932531] (-) TimerEvent: {}
+[10.032877] (-) TimerEvent: {}
+[10.133214] (-) TimerEvent: {}
+[10.233558] (-) TimerEvent: {}
+[10.333875] (-) TimerEvent: {}
+[10.434178] (-) TimerEvent: {}
+[10.534474] (-) TimerEvent: {}
+[10.634826] (-) TimerEvent: {}
+[10.735171] (-) TimerEvent: {}
+[10.783678] (ks100e_hardware) StdoutLine: {'line': b'[100%] \x1b[1m\x1b[32mLinking CXX shared library libks100e_hardware.so\x1b[0m\n'}
+[10.835302] (-) TimerEvent: {}
+[10.935631] (-) TimerEvent: {}
+[11.035952] (-) TimerEvent: {}
+[11.057708] (ks100e_hardware) StdoutLine: {'line': b'[100%] Built target ks100e_hardware\n'}
+[11.062510] (ks100e_hardware) CommandEnded: {'returncode': 0}
+[11.066615] (ks100e_hardware) JobProgress: {'identifier': 'ks100e_hardware', 'progress': 'install'}
+[11.071208] (ks100e_hardware) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rarebot/ros2_ws/build/ks100e_hardware'], 'cwd': '/home/rarebot/ros2_ws/build/ks100e_hardware', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'rarebot'), ('LC_TIME', 'zh_CN.UTF-8'), ('ROS_PACKAGE_PATH', '/home/rarebot/ros2_ws/install/kdl_parser_py/share'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('HOME', '/home/rarebot'), ('OLDPWD', '/home/rarebot/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '993'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0b2d6086350e9a18f3921f686adc0856'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/rarebot/rviz2_ws/install:/home/rarebot/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'rarebot'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/rarebot/ros2_ws/install/kdl_parser_py/lib/x86_64-linux-gnu/pkgconfig:/home/rarebot/ros2_ws/install/kdl_parser_py/lib/pkgconfig:/home/rarebot/rviz2_ws/install/OGRE/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rarebot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/rarebot/ros2_ws/install/cuboid_annotator/bin:/home/rarebot/rviz2_ws/install/rviz2/bin:/home/rarebot/rviz2_ws/install/OGRE/bin:/opt/ros/humble/bin:/home/rarebot/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rarebot-brain:@/tmp/.ICE-unix/993,unix/rarebot-brain:/tmp/.ICE-unix/993'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/3bcfe227_61db_490f_96fc_b877e6fbfc21'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.GZ27W3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.120'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/rarebot/ros2_ws/install/imu_im948:/home/rarebot/ros2_ws/install/serial:/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/moveit_ros_occupancy_map_monitor:/home/rarebot/ros2_ws/install/moveit_configs_utils:/home/rarebot/ros2_ws/install/moveit_common:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_MODULE_PATH', '/home/rarebot/rviz2_ws/install/OGRE/lib/OGRE/cmake'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/rarebot/ros2_ws/build/ks100e_hardware'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'xim'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=0b2d6086350e9a18f3921f686adc0856'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/home/rarebot/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages:/home/rarebot/ros2_ws/build/moveit_configs_utils:/home/rarebot/ros2_ws/install/moveit_configs_utils/lib/python3.10/site-packages:/home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages:/home/rarebot/ros2_ws/install/handeye_calibration/lib/python3.10/site-packages:/home/rarebot/ros2_ws/build/cuboid_annotator:/home/rarebot/ros2_ws/install/cuboid_annotator/lib/python3.10/site-packages:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/rarebot/ros2_ws/install/imu_im948:/home/rarebot/ros2_ws/install/serial:/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/moveit_ros_occupancy_map_monitor:/home/rarebot/ros2_ws/install/moveit_common:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/moveit_configs_utils:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE')]), 'shell': False}
+[11.076582] (ks100e_hardware) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[11.078567] (ks100e_hardware) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[11.079382] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware//ks100e_hardware.xml\n'}
+[11.080290] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/lib/ks100e_hardware/libks100e_hardware.so\n'}
+[11.082797] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/include/ks100e_hardware/ks100e_system.hpp\n'}
+[11.083080] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/include/ks100e_hardware/ks100e_system\xef\xbc\x88yuan\xe4\xbb\xb6\xef\xbc\x89.hpp\n'}
+[11.083666] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/config/ks100e_controllers.yaml\n'}
+[11.083933] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/config/ks100e_controllers\xef\xbc\x88yuan\xe4\xbb\xb6\xef\xbc\x89.yaml\n'}
+[11.084618] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/launch/ks100e_bringup.launch.py\n'}
+[11.084889] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/launch/ks100e_bringup.launch\xef\xbc\x880805\xef\xbc\x89.py\n'}
+[11.085140] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/launch/ks100e_bringup.launch\xef\xbc\x88\xe5\xa4\x8d\xe4\xbb\xb6\xef\xbc\x89.py\n'}
+[11.085366] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ament_index/resource_index/package_run_dependencies/ks100e_hardware\n'}
+[11.085856] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ament_index/resource_index/parent_prefix_path/ks100e_hardware\n'}
+[11.086301] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/environment/ament_prefix_path.sh\n'}
+[11.086599] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/environment/ament_prefix_path.dsv\n'}
+[11.086889] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/environment/path.sh\n'}
+[11.087118] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/environment/path.dsv\n'}
+[11.087389] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/local_setup.bash\n'}
+[11.087614] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/local_setup.sh\n'}
+[11.087873] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/local_setup.zsh\n'}
+[11.088040] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/local_setup.dsv\n'}
+[11.088185] (ks100e_hardware) StdoutLine: {'line': b'-- Symlinking: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/package.dsv\n'}
+[11.091945] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ament_index/resource_index/packages/ks100e_hardware\n'}
+[11.092377] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/ks100e_hardware\n'}
+[11.092713] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/cmake/ks100e_hardwareConfig.cmake\n'}
+[11.092943] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/cmake/ks100e_hardwareConfig-version.cmake\n'}
+[11.093100] (ks100e_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/package.xml\n'}
+[11.094660] (ks100e_hardware) CommandEnded: {'returncode': 0}
+[11.115388] (ks100e_hardware) JobEnded: {'identifier': 'ks100e_hardware', 'rc': 0}
+[11.116187] (-) EventReactorShutdown: {}

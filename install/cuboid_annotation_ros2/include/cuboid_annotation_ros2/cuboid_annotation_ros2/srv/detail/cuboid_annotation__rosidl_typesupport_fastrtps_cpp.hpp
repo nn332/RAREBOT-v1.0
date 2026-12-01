@@ -1,0 +1,1 @@
+/home/rarebot/ros2_ws/build/cuboid_annotation_ros2/rosidl_typesupport_fastrtps_cpp/cuboid_annotation_ros2/srv/detail/cuboid_annotation__rosidl_typesupport_fastrtps_cpp.hpp

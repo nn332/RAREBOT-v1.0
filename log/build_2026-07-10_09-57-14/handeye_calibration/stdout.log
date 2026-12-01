@@ -1,0 +1,27 @@
+running develop
+running egg_info
+creating handeye_calibration.egg-info
+writing handeye_calibration.egg-info/PKG-INFO
+writing dependency_links to handeye_calibration.egg-info/dependency_links.txt
+writing entry points to handeye_calibration.egg-info/entry_points.txt
+writing requirements to handeye_calibration.egg-info/requires.txt
+writing top-level names to handeye_calibration.egg-info/top_level.txt
+writing manifest file 'handeye_calibration.egg-info/SOURCES.txt'
+reading manifest file 'handeye_calibration.egg-info/SOURCES.txt'
+writing manifest file 'handeye_calibration.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/rarebot/ros2_ws/install/handeye_calibration/lib/python3.10/site-packages/handeye-calibration.egg-link (link to .)
+Installing collect_data script to /home/rarebot/ros2_ws/install/handeye_calibration/lib/handeye_calibration
+Installing compute_calib script to /home/rarebot/ros2_ws/install/handeye_calibration/lib/handeye_calibration
+
+Installed /home/rarebot/ros2_ws/build/handeye_calibration
+running symlink_data
+creating /home/rarebot/ros2_ws/install/handeye_calibration/share/ament_index
+creating /home/rarebot/ros2_ws/install/handeye_calibration/share/ament_index/resource_index
+creating /home/rarebot/ros2_ws/install/handeye_calibration/share/ament_index/resource_index/packages
+symbolically linking /home/rarebot/ros2_ws/build/handeye_calibration/resource/handeye_calibration -> /home/rarebot/ros2_ws/install/handeye_calibration/share/ament_index/resource_index/packages
+symbolically linking /home/rarebot/ros2_ws/build/handeye_calibration/package.xml -> /home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration
+creating /home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/launch
+symbolically linking /home/rarebot/ros2_ws/build/handeye_calibration/launch/collect.launch.py -> /home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/launch
+creating /home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/config
+symbolically linking /home/rarebot/ros2_ws/build/handeye_calibration/config/camera_params.yaml -> /home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/config

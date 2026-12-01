@@ -1,0 +1,325 @@
+[  2%] [1m[34mGenerating C code for ROS interfaces[0m
+[  6%] [1m[34mGenerating C++ code for ROS interfaces[0m
+[  6%] [1m[34mGenerating Rust code for ROS interfaces[0m
+[  6%] Built target ament_cmake_python_copy_robot_kinematics
+running egg_info
+creating robot_kinematics.egg-info
+writing robot_kinematics.egg-info/PKG-INFO
+writing dependency_links to robot_kinematics.egg-info/dependency_links.txt
+writing top-level names to robot_kinematics.egg-info/top_level.txt
+writing manifest file 'robot_kinematics.egg-info/SOURCES.txt'
+reading manifest file 'robot_kinematics.egg-info/SOURCES.txt'
+writing manifest file 'robot_kinematics.egg-info/SOURCES.txt'
+[  6%] Built target robot_kinematics__rs
+[  6%] Built target ament_cmake_python_build_robot_kinematics_egg
+[  6%] Built target robot_kinematics__cpp
+[  8%] [1m[34mGenerating C++ type support dispatch for ROS interfaces[0m
+[ 10%] [1m[34mGenerating C++ type support for eProsima Fast-RTPS[0m
+[ 12%] [1m[34mGenerating C++ introspection for ROS interfaces[0m
+[ 14%] [32mBuilding C object CMakeFiles/robot_kinematics__rosidl_generator_c.dir/rosidl_generator_c/robot_kinematics/msg/detail/fk_solution__functions.c.o[0m
+[ 16%] [32mBuilding C object CMakeFiles/robot_kinematics__rosidl_generator_c.dir/rosidl_generator_c/robot_kinematics/srv/detail/solve_ik__functions.c.o[0m
+[ 18%] [32mBuilding C object CMakeFiles/robot_kinematics__rosidl_generator_c.dir/rosidl_generator_c/robot_kinematics/msg/detail/fk_solution_array__functions.c.o[0m
+[ 20%] [1m[32mLinking C shared library librobot_kinematics__rosidl_generator_c.so[0m
+[ 20%] Built target robot_kinematics__rosidl_generator_c
+[ 22%] [1m[34mGenerating C type support for eProsima Fast-RTPS[0m
+[ 25%] [1m[34mGenerating C introspection for ROS interfaces[0m
+[ 27%] [1m[34mGenerating C type support dispatch for ROS interfaces[0m
+[ 29%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_kinematics/srv/solve_ik__type_support.cpp.o[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_kinematics/msg/fk_solution__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_kinematics/msg/fk_solution_array__type_support.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_kinematics/srv/detail/dds_fastrtps/solve_ik__type_support.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_kinematics/srv/detail/solve_ik__type_support.cpp.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_kinematics/msg/detail/fk_solution__type_support.cpp.o[0m
+[ 41%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_kinematics/msg/detail/fk_solution_array__type_support.cpp.o[0m
+[ 43%] [1m[32mLinking CXX shared library librobot_kinematics__rosidl_typesupport_cpp.so[0m
+[ 43%] Built target robot_kinematics__rosidl_typesupport_cpp
+[ 45%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_kinematics/msg/detail/dds_fastrtps/fk_solution__type_support.cpp.o[0m
+[ 47%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_kinematics/srv/solve_ik__type_support.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_kinematics/srv/detail/solve_ik__type_support_c.cpp.o[0m
+[ 52%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_kinematics/msg/fk_solution__type_support.cpp.o[0m
+[ 54%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_kinematics/msg/fk_solution_array__type_support.cpp.o[0m
+[ 56%] [1m[32mLinking CXX shared library librobot_kinematics__rosidl_typesupport_c.so[0m
+[ 56%] Built target robot_kinematics__rosidl_typesupport_c
+[ 58%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_kinematics/msg/detail/fk_solution__type_support_c.cpp.o[0m
+[ 60%] [32mBuilding C object CMakeFiles/robot_kinematics__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_kinematics/srv/detail/solve_ik__type_support.c.o[0m
+[ 62%] [32mBuilding C object CMakeFiles/robot_kinematics__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_kinematics/msg/detail/fk_solution__type_support.c.o[0m
+[ 64%] [32mBuilding C object CMakeFiles/robot_kinematics__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_kinematics/msg/detail/fk_solution_array__type_support.c.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_kinematics/msg/detail/fk_solution_array__type_support_c.cpp.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/robot_kinematics__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_kinematics/msg/detail/dds_fastrtps/fk_solution_array__type_support.cpp.o[0m
+[ 70%] [1m[32mLinking C shared library librobot_kinematics__rosidl_typesupport_introspection_c.so[0m
+[ 70%] Built target robot_kinematics__rosidl_typesupport_introspection_c
+[ 72%] [1m[32mLinking CXX shared library librobot_kinematics__rosidl_typesupport_introspection_cpp.so[0m
+[ 72%] Built target robot_kinematics__rosidl_typesupport_introspection_cpp
+[ 75%] [1m[32mLinking CXX shared library librobot_kinematics__rosidl_typesupport_fastrtps_c.so[0m
+[ 75%] Built target robot_kinematics__rosidl_typesupport_fastrtps_c
+[ 77%] [1m[32mLinking CXX shared library librobot_kinematics__rosidl_typesupport_fastrtps_cpp.so[0m
+[ 77%] Built target robot_kinematics__rosidl_typesupport_fastrtps_cpp
+[ 77%] Built target robot_kinematics
+[ 79%] [1m[34mGenerating Python code for ROS interfaces[0m
+[ 79%] Built target robot_kinematics__py
+[ 81%] [32mBuilding C object CMakeFiles/robot_kinematics__rosidl_generator_py.dir/rosidl_generator_py/robot_kinematics/msg/_fk_solution_s.c.o[0m
+[ 83%] [32mBuilding C object CMakeFiles/robot_kinematics__rosidl_generator_py.dir/rosidl_generator_py/robot_kinematics/srv/_solve_ik_s.c.o[0m
+[ 85%] [32mBuilding C object CMakeFiles/robot_kinematics__rosidl_generator_py.dir/rosidl_generator_py/robot_kinematics/msg/_fk_solution_array_s.c.o[0m
+[ 87%] [1m[32mLinking C shared library rosidl_generator_py/robot_kinematics/librobot_kinematics__rosidl_generator_py.so[0m
+[ 87%] Built target robot_kinematics__rosidl_generator_py
+[ 89%] [32mBuilding C object CMakeFiles/robot_kinematics__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[ 91%] [32mBuilding C object CMakeFiles/robot_kinematics__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_c.c.o[0m
+[ 93%] [32mBuilding C object CMakeFiles/robot_kinematics__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 95%] [1m[32mLinking C shared library rosidl_generator_py/robot_kinematics/robot_kinematics_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[ 97%] [1m[32mLinking C shared library rosidl_generator_py/robot_kinematics/robot_kinematics_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[ 97%] Built target robot_kinematics__rosidl_typesupport_introspection_c__pyext
+[ 97%] Built target robot_kinematics__rosidl_typesupport_fastrtps_c__pyext
+[100%] [1m[32mLinking C shared library rosidl_generator_py/robot_kinematics/robot_kinematics_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[100%] Built target robot_kinematics__rosidl_typesupport_c__pyext
+-- Install configuration: ""
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/ament_index/resource_index/rosidl_interfaces/robot_kinematics
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/solve_ik.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__functions.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__type_support.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__struct.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__functions.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution__type_support.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution_array__type_support.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution__functions.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution_array__functions.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution_array__struct.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution__struct.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution__functions.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution_array__functions.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/fk_solution.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/fk_solution_array.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/environment/library_path.sh
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/environment/library_path.dsv
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_generator_c.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_generator_c.so" to ""
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution_array__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__traits.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__struct.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__type_support.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__builder.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/solve_ik.hpp
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/fk_solution_array.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/fk_solution.hpp
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution__builder.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution__traits.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution__type_support.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution_array__traits.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution_array__type_support.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution__struct.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution_array__struct.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution_array__builder.hpp
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/dds_fastrtps
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/dds_fastrtps
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution_array__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_fastrtps_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__type_support.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__rosidl_typesupport_introspection_c.h
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution_array__rosidl_typesupport_introspection_c.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution_array__type_support.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution__rosidl_typesupport_introspection_c.h
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution__type_support.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/srv/detail/solve_ik__type_support.cpp
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution_array__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution__type_support.cpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/include/robot_kinematics/robot_kinematics/msg/detail/fk_solution_array__type_support.cpp
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_introspection_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_typesupport_cpp.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/environment/pythonpath.sh
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/environment/pythonpath.dsv
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics-1.0.0-py3.10.egg-info
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics-1.0.0-py3.10.egg-info/dependency_links.txt
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics-1.0.0-py3.10.egg-info/top_level.txt
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics-1.0.0-py3.10.egg-info/PKG-INFO
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics-1.0.0-py3.10.egg-info/SOURCES.txt
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/librobot_kinematics__rosidl_generator_py.so
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_introspection_c.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_c.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/__init__.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/srv
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/srv/__init__.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/srv/_solve_ik.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/srv/_solve_ik_s.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/msg
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/msg/_fk_solution_s.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/msg/_fk_solution.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/msg/__init__.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/msg/_fk_solution_array.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/msg/_fk_solution_array_s.c
+Listing '/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics'...
+Compiling '/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/__init__.py'...
+Listing '/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/msg'...
+Compiling '/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/msg/__init__.py'...
+Compiling '/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/msg/_fk_solution.py'...
+Compiling '/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/msg/_fk_solution_array.py'...
+Listing '/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/srv'...
+Compiling '/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/srv/__init__.py'...
+Compiling '/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/srv/_solve_ik.py'...
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_generator_py.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/robot_kinematics/lib/librobot_kinematics__rosidl_generator_py.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/ament_index/resource_index/rust_packages/robot_kinematics
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/rust
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/rust/src
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/rust/src/msg.rs
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/rust/src/srv.rs
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/rust/src/lib.rs
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/rust/src/srv
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/rust/src/srv/rmw.rs
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/rust/src/msg
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/rust/src/msg/rmw.rs
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/rust/build.rs
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/rust/Cargo.toml
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/srv/SolveIK.idl
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/msg/FKSolution.idl
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/msg/FKSolutionArray.idl
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/srv/SolveIK.srv
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/srv/SolveIK_Request.msg
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/srv/SolveIK_Response.msg
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/msg/FKSolution.msg
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/msg/FKSolutionArray.msg
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/librobot_kinematics__rosidl_generator_py.so
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_introspection_c.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/_robot_kinematics_s.ep.rosidl_typesupport_c.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/__init__.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/srv
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/srv/__init__.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/srv/_solve_ik.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/srv/_solve_ik_s.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/robot_kinematics_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/msg
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/msg/_fk_solution_s.c
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/msg/_fk_solution.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/msg/__init__.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/msg/_fk_solution_array.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/msg/_fk_solution_array_s.c
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/ik_node.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/forward_kinematics.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/moveit_solver_service.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/__init__.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/ik_new.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/inverse_kinematics.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/ik_moveit_adapter.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/test_node.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/test_ik_publisher.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/local/lib/python3.10/dist-packages/robot_kinematics/fk_node.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/robot_kinematics/moveit_solver_service.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/robot_kinematics/ik_moveit_adapter.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/robot_kinematics/test_ik_publisher.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/robot_kinematics/ik_new.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/robot_kinematics/forward_kinematics.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/robot_kinematics/test_node.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/robot_kinematics/fk_node.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/lib/robot_kinematics/ik_node.py
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/srv
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/srv/SolveIK.srv
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/srv/ComputeIK.srv
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/srv/ComputeFK.srv
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/launch
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/launch/kinematics.launch.py
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/config
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/config/kinematics_plugin.xml
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/package.xml
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/ament_index/resource_index/package_run_dependencies/robot_kinematics
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/ament_index/resource_index/parent_prefix_path/robot_kinematics
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/environment/ament_prefix_path.sh
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/environment/ament_prefix_path.dsv
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/environment/path.sh
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/environment/path.dsv
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/local_setup.bash
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/local_setup.sh
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/local_setup.zsh
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/local_setup.dsv
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/package.dsv
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/ament_index/resource_index/packages/robot_kinematics
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_generator_cExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_generator_cppExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_cExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematics__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_generator_pyExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/export_robot_kinematics__rosidl_generator_pyExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/rosidl_cmake-extras.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematicsConfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/cmake/robot_kinematicsConfig-version.cmake
+-- Up-to-date: /home/rarebot/ros2_ws/install/robot_kinematics/share/robot_kinematics/package.xml

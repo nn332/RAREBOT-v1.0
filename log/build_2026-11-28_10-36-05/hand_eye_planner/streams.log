@@ -1,0 +1,107 @@
+[1.163s] Invoking command in '/home/rarebot/ros2_ws/src/hand_eye_planner': PYTHONPATH=/home/rarebot/ros2_ws/build/hand_eye_planner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hand_eye_planner build --build-base /home/rarebot/ros2_ws/build/hand_eye_planner/build install --record /home/rarebot/ros2_ws/build/hand_eye_planner/install.log --single-version-externally-managed install_data
+[1.609s] running egg_info
+[1.609s] creating ../../build/hand_eye_planner/hand_eye_planner.egg-info
+[1.610s] writing ../../build/hand_eye_planner/hand_eye_planner.egg-info/PKG-INFO
+[1.610s] writing dependency_links to ../../build/hand_eye_planner/hand_eye_planner.egg-info/dependency_links.txt
+[1.610s] writing entry points to ../../build/hand_eye_planner/hand_eye_planner.egg-info/entry_points.txt
+[1.610s] writing requirements to ../../build/hand_eye_planner/hand_eye_planner.egg-info/requires.txt
+[1.611s] writing top-level names to ../../build/hand_eye_planner/hand_eye_planner.egg-info/top_level.txt
+[1.611s] writing manifest file '../../build/hand_eye_planner/hand_eye_planner.egg-info/SOURCES.txt'
+[1.613s] reading manifest file '../../build/hand_eye_planner/hand_eye_planner.egg-info/SOURCES.txt'
+[1.616s] writing manifest file '../../build/hand_eye_planner/hand_eye_planner.egg-info/SOURCES.txt'
+[1.617s] running build
+[1.618s] running build_py
+[1.618s] creating /home/rarebot/ros2_ws/build/hand_eye_planner/build
+[1.619s] creating /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib
+[1.619s] creating /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/gui
+[1.620s] copying gui/__init__.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/gui
+[1.620s] copying gui/main_window.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/gui
+[1.620s] copying gui/camera_widget.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/gui
+[1.620s] copying gui/calibration.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/gui
+[1.620s] copying gui/panels.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/gui
+[1.621s] copying gui/sequence_runner.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/gui
+[1.621s] creating /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/offline
+[1.621s] copying offline/__init__.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/offline
+[1.621s] copying offline/reachability.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/offline
+[1.621s] creating /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/vision
+[1.621s] copying vision/__init__.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/vision
+[1.622s] copying vision/pnp.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/vision
+[1.622s] creating /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner
+[1.622s] copying hand_eye_planner/model.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner
+[1.622s] copying hand_eye_planner/__init__.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner
+[1.623s] copying hand_eye_planner/app.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner
+[1.623s] copying hand_eye_planner/math_utils.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner
+[1.623s] copying hand_eye_planner/config.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner
+[1.624s] creating /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/resource
+[1.624s] copying resource/__init__.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/resource
+[1.625s] creating /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros
+[1.625s] copying hand_eye_planner/ros/planar.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros
+[1.626s] copying hand_eye_planner/ros/bridge.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros
+[1.626s] copying hand_eye_planner/ros/__init__.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros
+[1.626s] copying hand_eye_planner/ros/trajectory_io.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros
+[1.627s] copying hand_eye_planner/ros/motion.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros
+[1.627s] copying hand_eye_planner/ros/lay_down.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros
+[1.627s] copying hand_eye_planner/ros/kin.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros
+[1.628s] copying hand_eye_planner/ros/core.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros
+[1.629s] running install
+[1.631s] running install_lib
+[1.634s] creating /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/gui
+[1.635s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/gui/__init__.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/gui
+[1.635s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/gui/main_window.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/gui
+[1.635s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/gui/camera_widget.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/gui
+[1.636s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/gui/calibration.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/gui
+[1.636s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/gui/panels.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/gui
+[1.636s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/gui/sequence_runner.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/gui
+[1.636s] creating /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/offline
+[1.636s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/offline/__init__.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/offline
+[1.636s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/offline/reachability.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/offline
+[1.636s] creating /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/vision
+[1.637s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/vision/__init__.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/vision
+[1.637s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/vision/pnp.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/vision
+[1.637s] creating /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner
+[1.637s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/model.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner
+[1.637s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/__init__.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner
+[1.637s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/app.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner
+[1.637s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/math_utils.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner
+[1.637s] creating /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros
+[1.638s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros/planar.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros
+[1.638s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros/bridge.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros
+[1.638s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros/__init__.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros
+[1.638s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros/trajectory_io.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros
+[1.638s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros/motion.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros
+[1.638s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros/lay_down.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros
+[1.638s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros/kin.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros
+[1.638s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/ros/core.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros
+[1.638s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/config.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner
+[1.639s] creating /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/resource
+[1.639s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/resource/__init__.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/resource
+[1.639s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/gui/__init__.py to __init__.cpython-310.pyc
+[1.639s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/gui/main_window.py to main_window.cpython-310.pyc
+[1.648s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/gui/camera_widget.py to camera_widget.cpython-310.pyc
+[1.650s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/gui/calibration.py to calibration.cpython-310.pyc
+[1.651s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/gui/panels.py to panels.cpython-310.pyc
+[1.654s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/gui/sequence_runner.py to sequence_runner.cpython-310.pyc
+[1.658s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/offline/__init__.py to __init__.cpython-310.pyc
+[1.658s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/offline/reachability.py to reachability.cpython-310.pyc
+[1.664s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/vision/__init__.py to __init__.cpython-310.pyc
+[1.664s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/vision/pnp.py to pnp.cpython-310.pyc
+[1.665s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/model.py to model.cpython-310.pyc
+[1.667s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/__init__.py to __init__.cpython-310.pyc
+[1.667s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/app.py to app.cpython-310.pyc
+[1.667s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/math_utils.py to math_utils.cpython-310.pyc
+[1.669s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros/planar.py to planar.cpython-310.pyc
+[1.669s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros/bridge.py to bridge.cpython-310.pyc
+[1.670s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros/__init__.py to __init__.cpython-310.pyc
+[1.670s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros/trajectory_io.py to trajectory_io.cpython-310.pyc
+[1.671s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros/motion.py to motion.cpython-310.pyc
+[1.683s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros/lay_down.py to lay_down.cpython-310.pyc
+[1.696s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros/kin.py to kin.cpython-310.pyc
+[1.701s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/ros/core.py to core.cpython-310.pyc
+[1.703s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/config.py to config.cpython-310.pyc
+[1.703s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/resource/__init__.py to __init__.cpython-310.pyc
+[1.703s] running install_data
+[1.704s] creating /home/rarebot/ros2_ws/install/hand_eye_planner/share/ament_index
+[1.704s] creating /home/rarebot/ros2_ws/install/hand_eye_planner/share/ament_index/resource_index
+[1.704s] creating /home/rarebot/ros2_ws/install/hand_eye_planner/share/ament_index/resource_index/packages
+[1.704s] error: can't copy 'resource/hand_eye_planner': doesn't exist or not a regular file
+[1.756s] Invoked command in '/home/rarebot/ros2_ws/src/hand_eye_planner' returned '1': PYTHONPATH=/home/rarebot/ros2_ws/build/hand_eye_planner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hand_eye_planner build --build-base /home/rarebot/ros2_ws/build/hand_eye_planner/build install --record /home/rarebot/ros2_ws/build/hand_eye_planner/install.log --single-version-externally-managed install_data

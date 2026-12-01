@@ -1,0 +1,7 @@
+<library path="ks100e_hardware">
+  <class name="ks100e_hardware/KS100ESystem"
+         type="ks100e_hardware::KS100ESystem"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>Hardware interface for KS100E using SOEM with dynamic PDO detection.</description>
+  </class>
+</library>

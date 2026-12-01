@@ -1,0 +1,1 @@
+/home/rarebot/ros2_ws/src/moveit_config_new/launch/setup_assistant.launch.py

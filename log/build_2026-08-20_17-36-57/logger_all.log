@@ -1,0 +1,233 @@
+[0.158s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'handeye_calibration']
+[0.158s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['handeye_calibration'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7cc35ad6d1e0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7cc35ad6c3a0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7cc35ad6c3a0>>)
+[0.381s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.381s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.381s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.381s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.381s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.381s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.381s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/rarebot/ros2_ws'
+[0.381s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.381s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.381s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.393s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.394s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.395s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/cuboid_annotator) by extensions ['ignore', 'ignore_ament_install']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/cuboid_annotator) by extension 'ignore'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/cuboid_annotator) by extension 'ignore_ament_install'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/cuboid_annotator) by extensions ['colcon_pkg']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/cuboid_annotator) by extension 'colcon_pkg'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/cuboid_annotator) by extensions ['colcon_meta']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/cuboid_annotator) by extension 'colcon_meta'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/cuboid_annotator) by extensions ['ros']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/cuboid_annotator) by extension 'ros'
+[0.402s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cuboid_annotator' with type 'ros.ament_python' and name 'cuboid_annotator'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/handeye_calibration) by extensions ['ignore', 'ignore_ament_install']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/handeye_calibration) by extension 'ignore'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/handeye_calibration) by extension 'ignore_ament_install'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/handeye_calibration) by extensions ['colcon_pkg']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/handeye_calibration) by extension 'colcon_pkg'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/handeye_calibration) by extensions ['colcon_meta']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/handeye_calibration) by extension 'colcon_meta'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/handeye_calibration) by extensions ['ros']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/handeye_calibration) by extension 'ros'
+[0.406s] DEBUG:colcon.colcon_core.package_identification:Package 'src/handeye_calibration' with type 'ros.ament_python' and name 'handeye_calibration'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser) by extensions ['ignore', 'ignore_ament_install']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser) by extension 'ignore'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser) by extension 'ignore_ament_install'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser) by extensions ['colcon_pkg']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser) by extension 'colcon_pkg'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser) by extensions ['colcon_meta']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser) by extension 'colcon_meta'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser) by extensions ['ros']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser) by extension 'ros'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser) by extensions ['cmake', 'python']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser) by extension 'cmake'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser) by extension 'python'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser) by extensions ['python_setup_py']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser) by extension 'python_setup_py'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser/kdl_parser_py) by extensions ['ignore', 'ignore_ament_install']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser/kdl_parser_py) by extension 'ignore'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser/kdl_parser_py) by extension 'ignore_ament_install'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser/kdl_parser_py) by extensions ['colcon_pkg']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser/kdl_parser_py) by extension 'colcon_pkg'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser/kdl_parser_py) by extensions ['colcon_meta']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser/kdl_parser_py) by extension 'colcon_meta'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser/kdl_parser_py) by extensions ['ros']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/kdl_parser/kdl_parser_py) by extension 'ros'
+[0.409s] DEBUG:colcon.colcon_core.package_identification:Package 'src/kdl_parser/kdl_parser_py' with type 'ros.catkin' and name 'kdl_parser_py'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_drive_description) by extensions ['ignore', 'ignore_ament_install']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_drive_description) by extension 'ignore'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_drive_description) by extension 'ignore_ament_install'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_drive_description) by extensions ['colcon_pkg']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_drive_description) by extension 'colcon_pkg'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_drive_description) by extensions ['colcon_meta']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_drive_description) by extension 'colcon_meta'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_drive_description) by extensions ['ros']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_drive_description) by extension 'ros'
+[0.409s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ks100e_drive_description' with type 'ros.ament_cmake' and name 'ks100e_drive_description'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_hardware) by extensions ['ignore', 'ignore_ament_install']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_hardware) by extension 'ignore'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_hardware) by extension 'ignore_ament_install'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_hardware) by extensions ['colcon_pkg']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_hardware) by extension 'colcon_pkg'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_hardware) by extensions ['colcon_meta']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_hardware) by extension 'colcon_meta'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_hardware) by extensions ['ros']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/ks100e_hardware) by extension 'ros'
+[0.411s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ks100e_hardware' with type 'ros.ament_cmake' and name 'ks100e_hardware'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config_new) by extensions ['ignore', 'ignore_ament_install']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config_new) by extension 'ignore'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config_new) by extension 'ignore_ament_install'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config_new) by extensions ['colcon_pkg']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config_new) by extension 'colcon_pkg'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config_new) by extensions ['colcon_meta']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config_new) by extension 'colcon_meta'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config_new) by extensions ['ros']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config_new) by extension 'ros'
+[0.412s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveit_config_new' with type 'ros.ament_cmake' and name 'moveit_config_new'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_kinematcis_plugin) by extensions ['ignore', 'ignore_ament_install']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_kinematcis_plugin) by extension 'ignore'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_kinematcis_plugin) by extension 'ignore_ament_install'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_kinematcis_plugin) by extensions ['colcon_pkg']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_kinematcis_plugin) by extension 'colcon_pkg'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_kinematcis_plugin) by extensions ['colcon_meta']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_kinematcis_plugin) by extension 'colcon_meta'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_kinematcis_plugin) by extensions ['ros']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_kinematcis_plugin) by extension 'ros'
+[0.413s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveit_kinematcis_plugin' with type 'ros.ament_cmake' and name 'moveit_kinematics_plugin'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot) by extensions ['ignore', 'ignore_ament_install']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot) by extension 'ignore'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot) by extension 'ignore_ament_install'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot) by extensions ['colcon_pkg']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot) by extension 'colcon_pkg'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot) by extensions ['colcon_meta']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot) by extension 'colcon_meta'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot) by extensions ['ros']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot) by extension 'ros'
+[0.414s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot' with type 'ros.ament_cmake' and name 'my_robot'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extensions ['ignore', 'ignore_ament_install']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extension 'ignore'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extension 'ignore_ament_install'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extensions ['colcon_pkg']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extension 'colcon_pkg'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extensions ['colcon_meta']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extension 'colcon_meta'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extensions ['ros']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_kinematics) by extension 'ros'
+[0.415s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_kinematics' with type 'ros.ament_cmake' and name 'robot_kinematics'
+[0.415s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.415s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.415s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.415s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.415s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.460s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'cuboid_annotator' in 'src/cuboid_annotator'
+[0.460s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'kdl_parser_py' in 'src/kdl_parser/kdl_parser_py'
+[0.460s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'ks100e_drive_description' in 'src/ks100e_drive_description'
+[0.460s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'ks100e_hardware' in 'src/ks100e_hardware'
+[0.460s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'my_robot' in 'src/my_robot'
+[0.460s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robot_kinematics' in 'src/robot_kinematics'
+[0.460s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'moveit_config_new' in 'src/moveit_config_new'
+[0.460s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'moveit_kinematics_plugin' in 'src/moveit_kinematcis_plugin'
+[0.461s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.461s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.466s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 9 installed packages in /home/rarebot/rviz2_ws/install
+[0.468s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 10 installed packages in /home/rarebot/ros2_ws/install
+[0.471s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 294 installed packages in /opt/ros/humble
+[0.472s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.515s] Level 5:colcon.colcon_core.verb:set package 'handeye_calibration' build argument 'cmake_args' from command line to 'None'
+[0.515s] Level 5:colcon.colcon_core.verb:set package 'handeye_calibration' build argument 'cmake_target' from command line to 'None'
+[0.515s] Level 5:colcon.colcon_core.verb:set package 'handeye_calibration' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.515s] Level 5:colcon.colcon_core.verb:set package 'handeye_calibration' build argument 'cmake_clean_cache' from command line to 'False'
+[0.515s] Level 5:colcon.colcon_core.verb:set package 'handeye_calibration' build argument 'cmake_clean_first' from command line to 'False'
+[0.516s] Level 5:colcon.colcon_core.verb:set package 'handeye_calibration' build argument 'cmake_force_configure' from command line to 'False'
+[0.516s] Level 5:colcon.colcon_core.verb:set package 'handeye_calibration' build argument 'ament_cmake_args' from command line to 'None'
+[0.516s] Level 5:colcon.colcon_core.verb:set package 'handeye_calibration' build argument 'catkin_cmake_args' from command line to 'None'
+[0.516s] Level 5:colcon.colcon_core.verb:set package 'handeye_calibration' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.516s] DEBUG:colcon.colcon_core.verb:Building package 'handeye_calibration' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rarebot/ros2_ws/build/handeye_calibration', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rarebot/ros2_ws/install/handeye_calibration', 'merge_install': False, 'path': '/home/rarebot/ros2_ws/src/handeye_calibration', 'symlink_install': False, 'test_result_base': None}
+[0.516s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.517s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.517s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/rarebot/ros2_ws/src/handeye_calibration' with build type 'ament_python'
+[0.518s] Level 1:colcon.colcon_core.shell:create_environment_hook('handeye_calibration', 'ament_prefix_path')
+[0.520s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.521s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/hook/ament_prefix_path.ps1'
+[0.522s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/hook/ament_prefix_path.dsv'
+[0.522s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/hook/ament_prefix_path.sh'
+[0.523s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.523s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.878s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/rarebot/ros2_ws/src/handeye_calibration'
+[0.879s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.879s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.352s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rarebot/ros2_ws/src/handeye_calibration': PYTHONPATH=/home/rarebot/ros2_ws/build/handeye_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rarebot/ros2_ws/install/handeye_calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/handeye_calibration build --build-base /home/rarebot/ros2_ws/build/handeye_calibration/build install --record /home/rarebot/ros2_ws/build/handeye_calibration/install.log --single-version-externally-managed install_data
+[1.756s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rarebot/ros2_ws/src/handeye_calibration' returned '0': PYTHONPATH=/home/rarebot/ros2_ws/build/handeye_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rarebot/ros2_ws/install/handeye_calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/handeye_calibration build --build-base /home/rarebot/ros2_ws/build/handeye_calibration/build install --record /home/rarebot/ros2_ws/build/handeye_calibration/install.log --single-version-externally-managed install_data
+[1.758s] Level 1:colcon.colcon_core.environment:checking '/home/rarebot/ros2_ws/install/handeye_calibration' for CMake module files
+[1.759s] Level 1:colcon.colcon_core.environment:checking '/home/rarebot/ros2_ws/install/handeye_calibration' for CMake config files
+[1.759s] Level 1:colcon.colcon_core.environment:checking '/home/rarebot/ros2_ws/install/handeye_calibration/lib'
+[1.759s] Level 1:colcon.colcon_core.environment:checking '/home/rarebot/ros2_ws/install/handeye_calibration/bin'
+[1.760s] Level 1:colcon.colcon_core.environment:checking '/home/rarebot/ros2_ws/install/handeye_calibration/lib/pkgconfig/handeye_calibration.pc'
+[1.760s] Level 1:colcon.colcon_core.environment:checking '/home/rarebot/ros2_ws/install/handeye_calibration/lib/python3.10/site-packages'
+[1.760s] Level 1:colcon.colcon_core.shell:create_environment_hook('handeye_calibration', 'pythonpath')
+[1.760s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/hook/pythonpath.ps1'
+[1.760s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/hook/pythonpath.dsv'
+[1.761s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/hook/pythonpath.sh'
+[1.762s] Level 1:colcon.colcon_core.environment:checking '/home/rarebot/ros2_ws/install/handeye_calibration/bin'
+[1.762s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(handeye_calibration)
+[1.762s] INFO:colcon.colcon_core.shell:Creating package script '/home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/package.ps1'
+[1.763s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/package.dsv'
+[1.764s] INFO:colcon.colcon_core.shell:Creating package script '/home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/package.sh'
+[1.765s] INFO:colcon.colcon_core.shell:Creating package script '/home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/package.bash'
+[1.765s] INFO:colcon.colcon_core.shell:Creating package script '/home/rarebot/ros2_ws/install/handeye_calibration/share/handeye_calibration/package.zsh'
+[1.768s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rarebot/ros2_ws/install/handeye_calibration/share/colcon-core/packages/handeye_calibration)
+[1.769s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.770s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.771s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.771s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.781s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.781s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.782s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.792s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.793s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rarebot/ros2_ws/install/local_setup.ps1'
+[1.794s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rarebot/ros2_ws/install/_local_setup_util_ps1.py'
+[1.796s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rarebot/ros2_ws/install/setup.ps1'
+[1.798s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rarebot/ros2_ws/install/local_setup.sh'
+[1.799s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rarebot/ros2_ws/install/_local_setup_util_sh.py'
+[1.800s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rarebot/ros2_ws/install/setup.sh'
+[1.802s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rarebot/ros2_ws/install/local_setup.bash'
+[1.802s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rarebot/ros2_ws/install/setup.bash'
+[1.804s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rarebot/ros2_ws/install/local_setup.zsh'
+[1.805s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rarebot/ros2_ws/install/setup.zsh'

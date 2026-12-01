@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/rarebot/ros2_ws/build/serial/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

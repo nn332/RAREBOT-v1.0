@@ -1,0 +1,10 @@
+<library path="robot_kinematics_solver">
+  <class 
+    name="robot_kinematics/MySolver" 
+    type="robot_kinematics::KinematicsSolver" 
+    base_class_type="kinematics::KinematicsBase">
+    <description>
+      Custom kinematics solver for MoveIt integration
+    </description>
+  </class>
+</library>

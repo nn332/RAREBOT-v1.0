@@ -1,0 +1,13 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/cuboid_annotation_ros2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/cuboid_annotation_ros2/srv/detail/cuboid_annotation__type_support.c.o"
+  "CMakeFiles/cuboid_annotation_ros2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/cuboid_annotation_ros2/srv/detail/cuboid_annotation__type_support.c.o.d"
+  "libcuboid_annotation_ros2__rosidl_typesupport_introspection_c.pdb"
+  "libcuboid_annotation_ros2__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/cuboid_annotation_ros2/srv/detail/cuboid_annotation__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/cuboid_annotation_ros2/srv/detail/cuboid_annotation__type_support.c"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/cuboid_annotation_ros2__rosidl_typesupport_introspection_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

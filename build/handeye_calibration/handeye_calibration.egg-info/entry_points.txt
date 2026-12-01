@@ -1,0 +1,4 @@
+[console_scripts]
+collect_data = handeye_calibration.collect_data:main
+compute_calib = handeye_calibration.compute_calib:main
+

@@ -1,0 +1,2 @@
+source;share/imu_im948/environment/ament_prefix_path.sh
+source;share/imu_im948/environment/path.sh

@@ -1,0 +1,112 @@
+[0.011s] Invoking command in '/home/rarebot/ros2_ws/src/build/moveit_kinematics_plugin': AMENT_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotator:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE LD_LIBRARY_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics/lib PYTHONPATH=/home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rarebot/ros2_ws/src/moveit_kinematcis_plugin -DCMAKE_INSTALL_PREFIX=/home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin
+[0.057s] -- The C compiler identification is GNU 11.4.0
+[0.120s] -- The CXX compiler identification is GNU 11.4.0
+[0.128s] -- Detecting C compiler ABI info
+[0.180s] -- Detecting C compiler ABI info - done
+[0.196s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.197s] -- Detecting C compile features
+[0.197s] -- Detecting C compile features - done
+[0.208s] -- Detecting CXX compiler ABI info
+[0.269s] -- Detecting CXX compiler ABI info - done
+[0.286s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.286s] -- Detecting CXX compile features
+[0.287s] -- Detecting CXX compile features - done
+[0.295s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.433s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.534s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.584s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.590s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.601s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.617s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.639s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.698s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.702s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.790s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+[0.824s] -- Found FastRTPS: /opt/ros/humble/include
+[0.871s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.882s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.940s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.941s] -- Found Threads: TRUE
+[1.015s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.037s] -- Found moveit_core: 2.5.9 (/opt/ros/humble/share/moveit_core/cmake)
+[1.037s] [33mCMake Warning (dev) at /opt/ros/humble/share/moveit_core/cmake/ConfigExtras.cmake:3 (find_package):
+[1.037s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[1.037s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[1.037s]   set the policy and suppress this warning.
+[1.037s] 
+[1.037s] Call Stack (most recent call first):
+[1.037s]   /opt/ros/humble/share/moveit_core/cmake/moveit_coreConfig.cmake:41 (include)
+[1.037s]   CMakeLists.txt:11 (find_package)
+[1.037s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.037s] [0m
+[1.096s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread
+[1.167s] -- Found parameter_traits: 0.7.1 (/opt/ros/humble/share/parameter_traits/cmake)
+[1.185s] -- Found rclcpp_lifecycle: 16.0.19 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[1.213s] [33mCMake Warning (dev) at /opt/ros/humble/share/geometric_shapes/cmake/ConfigExtras.cmake:31 (find_package):
+[1.213s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[1.213s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[1.213s]   set the policy and suppress this warning.
+[1.213s] 
+[1.213s] Call Stack (most recent call first):
+[1.213s]   /opt/ros/humble/share/geometric_shapes/cmake/geometric_shapesConfig.cmake:41 (include)
+[1.213s]   /opt/ros/humble/share/moveit_core/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[1.213s]   /opt/ros/humble/share/moveit_core/cmake/moveit_coreConfig.cmake:41 (include)
+[1.213s]   CMakeLists.txt:11 (find_package)
+[1.213s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.213s] [0m
+[1.217s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem
+[1.301s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[1.401s] -- Found Eigen3: TRUE (found version "3.4.0")
+[1.401s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.756s] -- Found robot_kinematics: 1.0.0 (/home/rarebot/ros2_ws/src/install/robot_kinematics/share/robot_kinematics/cmake)
+[1.784s] -- Found moveit_ros_planning: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning/cmake)
+[1.784s] [33mCMake Warning (dev) at /opt/ros/humble/share/moveit_ros_planning/cmake/ConfigExtras.cmake:3 (find_package):
+[1.784s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[1.784s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[1.784s]   set the policy and suppress this warning.
+[1.784s] 
+[1.784s] Call Stack (most recent call first):
+[1.785s]   /opt/ros/humble/share/moveit_ros_planning/cmake/moveit_ros_planningConfig.cmake:41 (include)
+[1.785s]   CMakeLists.txt:15 (find_package)
+[1.785s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.785s] [0m
+[1.790s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono
+[1.910s] -- Configuring done (1.9s)
+[2.324s] -- Generating done (0.4s)
+[2.491s] -- Build files have been written to: /home/rarebot/ros2_ws/src/build/moveit_kinematics_plugin
+[2.507s] Invoked command in '/home/rarebot/ros2_ws/src/build/moveit_kinematics_plugin' returned '0': AMENT_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotator:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE LD_LIBRARY_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics/lib PYTHONPATH=/home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rarebot/ros2_ws/src/moveit_kinematcis_plugin -DCMAKE_INSTALL_PREFIX=/home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin
+[2.509s] Invoking command in '/home/rarebot/ros2_ws/src/build/moveit_kinematics_plugin': AMENT_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotator:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE LD_LIBRARY_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics/lib PYTHONPATH=/home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rarebot/ros2_ws/src/build/moveit_kinematics_plugin -- -j8 -l8
+[2.570s] [ 50%] [32mBuilding CXX object CMakeFiles/moveit_kinematics_plugin.dir/src/ik_solver_plugin.cpp.o[0m
+[5.118s] [100%] [1m[32mLinking CXX shared library libmoveit_kinematics_plugin.so[0m
+[6.862s] [100%] Built target moveit_kinematics_plugin
+[6.866s] Invoked command in '/home/rarebot/ros2_ws/src/build/moveit_kinematics_plugin' returned '0': AMENT_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotator:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE LD_LIBRARY_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics/lib PYTHONPATH=/home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rarebot/ros2_ws/src/build/moveit_kinematics_plugin -- -j8 -l8
+[6.868s] Invoking command in '/home/rarebot/ros2_ws/src/build/moveit_kinematics_plugin': AMENT_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotator:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE LD_LIBRARY_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics/lib PYTHONPATH=/home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rarebot/ros2_ws/src/build/moveit_kinematics_plugin
+[6.870s] -- Install configuration: ""
+[6.871s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/lib/libmoveit_kinematics_plugin.so
+[6.871s] -- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/lib/libmoveit_kinematics_plugin.so" to ""
+[6.871s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/include
+[6.872s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/include/moveit_kinematics_plugin
+[6.872s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/include/moveit_kinematics_plugin/ik_solver_interface.hpp
+[6.872s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/environment/library_path.sh
+[6.872s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/environment/library_path.dsv
+[6.872s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/ament_index/resource_index/package_run_dependencies/moveit_kinematics_plugin
+[6.872s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/ament_index/resource_index/parent_prefix_path/moveit_kinematics_plugin
+[6.872s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/environment/ament_prefix_path.sh
+[6.873s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/environment/ament_prefix_path.dsv
+[6.873s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/environment/path.sh
+[6.873s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/environment/path.dsv
+[6.873s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/local_setup.bash
+[6.873s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/local_setup.sh
+[6.873s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/local_setup.zsh
+[6.873s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/local_setup.dsv
+[6.873s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/package.dsv
+[6.874s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/ament_index/resource_index/packages/moveit_kinematics_plugin
+[6.874s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/cmake/export_moveit_kinematics_pluginExport.cmake
+[6.874s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/cmake/export_moveit_kinematics_pluginExport-noconfig.cmake
+[6.874s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.874s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/cmake/ament_cmake_export_libraries-extras.cmake
+[6.875s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/cmake/ament_cmake_export_targets-extras.cmake
+[6.875s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/cmake/moveit_kinematics_pluginConfig.cmake
+[6.875s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/cmake/moveit_kinematics_pluginConfig-version.cmake
+[6.875s] -- Installing: /home/rarebot/ros2_ws/src/install/moveit_kinematics_plugin/share/moveit_kinematics_plugin/package.xml
+[6.877s] Invoked command in '/home/rarebot/ros2_ws/src/build/moveit_kinematics_plugin' returned '0': AMENT_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotator:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE LD_LIBRARY_PATH=/home/rarebot/ros2_ws/src/install/robot_kinematics/lib PYTHONPATH=/home/rarebot/ros2_ws/src/install/robot_kinematics/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rarebot/ros2_ws/src/build/moveit_kinematics_plugin

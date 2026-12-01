@@ -1,0 +1,1 @@
+/home/rarebot/ros2_ws/build/cuboid_annotation_ros2/rosidl_generator_rs/cuboid_annotation_ros2/rust/src/srv.rs

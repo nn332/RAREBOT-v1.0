@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/rarebot/ros2_ws/build/kdl_parser_py/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

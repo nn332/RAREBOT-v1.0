@@ -1,0 +1,75 @@
+# 顶部平铺（不要嵌套 lay_down:）
+lay_down_total_duration_sec: 30.0
+lay_down_reverse_total_duration_sec: 30.0
+lay_down_j5_success_threshold_deg: -90.0
+lay_down_step_b_target_j5_deg: -92.0
+
+
+# ===== 相机 =====
+K: [736.071693, 0.0, 621.892771,
+    0.0, 739.307270, 369.468977,
+    0.0, 0.0, 1.0]
+DIST: [0.13402329, -0.26260393, -0.00192636, -0.00291790, 0.11255204]
+TOOL_T: [-0.011790, -0.011140, -0.955610]
+hand_eye:
+  x: 120.89
+  y: 200.0
+  z: -190.0
+  pitch: 31.57
+  yaw: 3.8
+  roll: 4.0
+obj_w_mm: 900.0
+obj_l_mm: 450.0
+
+# ===== 机器人 =====
+joint_names: ['j1','j2','j3','j4','j5']
+group_name: arm
+base_frame: base_link
+ee_link: tool_tip
+
+# ===== 手眼/离线表 =====
+imu_sign: -1.0
+imu_filter_alpha: 0.15
+imu_timeout_sec: 3.0
+offline_model_file: "~/ros2_ws/j2_phys_model_v3.json"
+imu_cal_file: "~/ros2_ws/imu_cal_rt.json"
+save_dir: "~/ros2_ws/saved_sequences"
+offline_step_vel: 0.12
+offline_predict_iters: 3
+
+# ===== 动作参数 =====
+drop_depth_m: 0.2
+tilt_angle_deg: -10.0
+lay_down_angle_deg: 90.0
+lay_down_yaw_deg: -45.0
+lay_down_num_waypoints: 18
+lay_down_seg_duration: 2.5
+step_j4_tol: 0.5
+cart_j4_tol: 0.15
+
+# ===== 躺平分段 =====
+lay_down:
+  segment_a_target_j5_deg: -88.0
+  segment_b_target_j5_deg: -92.0
+  segment_c_target_j5_deg: -210.0
+  j1_lock_tol_deg: 1.5
+  j4_tol_a_deg: 12.0
+  j4_tol_b_deg: 15.0
+  j5_success_threshold_deg: -90.0
+  tool_down_threshold_z: -0.85
+  total_duration_sec: 15.0
+  reverse_total_duration_sec: 30.0
+
+# ===== 可达性 =====
+reachability:
+  z_levels: [-0.9, -0.81, -0.72, -0.63, -0.54, -0.45,
+             -0.36, -0.27, -0.18, -0.09, 0.0]
+  r_scan: [0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2,
+           1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0]
+  reach_tolerance_mm: 5.0
+  reach_j2_range: [0.0, 90.0]
+  reach_j3_range: [-89.0, 89.0]
+  main_reach_j5_deg: -90.0
+  full_reach_j5_deg: -210.0
+  bisect_iters: 9
+  mask_step_px: 10

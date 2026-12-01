@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="ks100e_drive">
+
+  <!-- 基础 link，用于连接世界坐标系 -->
+  <link name="base_link"/>
+
+  <!-- EtherCAT 参数 -->
+  <xacro:property name="ethercat_bus" value="0"/>
+  <xacro:property name="slave_alias" value="0"/>
+  <xacro:property name="slave_position" value="0"/>
+
+  <!-- 电机驱动 joint -->
+  <joint name="motor1_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="motor1_link"/>
+  </joint>
+
+  <!-- 电机对应的 link（必须有） -->
+  <link name="motor1_link"/>
+
+  <!-- ros2_control 硬件接口配置 -->
+  <ros2_control name="KS100E_Drive" type="system">
+    <hardware>
+      <plugin>ethercat_driver/EthercatDriver</plugin>
+      <param name="master_id">${ethercat_bus}</param>
+      <param name="slave_alias">${slave_alias}</param>
+      <param name="slave_position">${slave_position}</param>
+      <param name="pdo_mapping_override">false</param>
+
+      <!-- SDO 初始化：设置为速度模式 -->
+      <param name="sdo_config" type="yaml">
+        -
+          index: 0x6060
+          subindex: 0
+          value: 8                 # Modes of Operation: 8 = csv
+        -
+          index: 0x6040
+          subindex: 0
+          value: 0                 # 控制字初始化为0
+        -
+          index: 0x6083
+          subindex: 0
+          value: 10000             # Profile acceleration
+        -
+          index: 0x6084
+          subindex: 0
+          value: 10000             # Profile deceleration
+      </param>
+    </hardware>
+    <joint name="motor1_joint">
+      <command_interface name="velocity"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+  </ros2_control>
+
+</robot>

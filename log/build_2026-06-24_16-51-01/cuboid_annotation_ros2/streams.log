@@ -1,0 +1,31 @@
+[0.471s] Invoking command in '/home/rarebot/ros2_ws/build/cuboid_annotation_ros2': PYTHONPATH=/home/rarebot/ros2_ws/build/cuboid_annotation_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rarebot/ros2_ws/build/cuboid_annotation_ros2/build --no-deps symlink_data
+[0.686s] running develop
+[0.816s] running egg_info
+[0.816s] creating cuboid_annotation_ros2.egg-info
+[0.816s] writing cuboid_annotation_ros2.egg-info/PKG-INFO
+[0.816s] writing dependency_links to cuboid_annotation_ros2.egg-info/dependency_links.txt
+[0.817s] writing entry points to cuboid_annotation_ros2.egg-info/entry_points.txt
+[0.817s] writing requirements to cuboid_annotation_ros2.egg-info/requires.txt
+[0.817s] writing top-level names to cuboid_annotation_ros2.egg-info/top_level.txt
+[0.817s] writing manifest file 'cuboid_annotation_ros2.egg-info/SOURCES.txt'
+[0.819s] reading manifest file 'cuboid_annotation_ros2.egg-info/SOURCES.txt'
+[0.819s] writing manifest file 'cuboid_annotation_ros2.egg-info/SOURCES.txt'
+[0.821s] running build_ext
+[0.821s] Creating /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/python3.10/site-packages/cuboid-annotation-ros2.egg-link (link to .)
+[0.822s] Installing annotation_client script to /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/cuboid_annotation_ros2
+[0.822s] Installing annotation_service script to /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/cuboid_annotation_ros2
+[0.822s] 
+[0.822s] Installed /home/rarebot/ros2_ws/build/cuboid_annotation_ros2
+[0.822s] running symlink_data
+[0.823s] creating /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share
+[0.823s] creating /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/ament_index
+[0.823s] creating /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/ament_index/resource_index
+[0.823s] creating /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/ament_index/resource_index/packages
+[0.823s] symbolically linking /home/rarebot/ros2_ws/build/cuboid_annotation_ros2/resource/cuboid_annotation_ros2 -> /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/ament_index/resource_index/packages
+[0.823s] creating /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2
+[0.823s] symbolically linking /home/rarebot/ros2_ws/build/cuboid_annotation_ros2/package.xml -> /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2
+[0.823s] creating /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/config
+[0.823s] symbolically linking /home/rarebot/ros2_ws/build/cuboid_annotation_ros2/config/camera_params.yaml -> /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/config
+[0.823s] creating /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/srv
+[0.823s] symbolically linking /home/rarebot/ros2_ws/build/cuboid_annotation_ros2/srv/CuboidAnnotation.srv -> /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/srv
+[0.850s] Invoked command in '/home/rarebot/ros2_ws/build/cuboid_annotation_ros2' returned '0': PYTHONPATH=/home/rarebot/ros2_ws/build/cuboid_annotation_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rarebot/ros2_ws/build/cuboid_annotation_ros2/build --no-deps symlink_data

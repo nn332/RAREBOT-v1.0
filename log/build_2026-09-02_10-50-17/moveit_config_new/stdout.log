@@ -1,0 +1,63 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/rarebot/ros2_ws/build/moveit_config_new
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/ament_index/resource_index/package_run_dependencies/moveit_config_new
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/ament_index/resource_index/parent_prefix_path/moveit_config_new
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/environment/ament_prefix_path.sh
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/environment/ament_prefix_path.dsv
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/environment/path.sh
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/environment/path.dsv
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/local_setup.bash
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/local_setup.sh
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/local_setup.zsh
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/local_setup.dsv
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/package.dsv
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/ament_index/resource_index/packages/moveit_config_new
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/cmake/moveit_config_newConfig.cmake
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/cmake/moveit_config_newConfig-version.cmake
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/package.xml
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/launch/demo.launch.py
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/launch/demo_fixed.launch.py
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/launch/demo_with_env.launch.py
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/launch/move_group.launch.py
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/launch/moveit_demo.launch.py
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/launch/moveit_demo.launch（0805）.py
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/launch/moveit_only.launch.py
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/launch/moveit_rviz.launch.py
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/launch/rsp.launch.py
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/launch/setup_assistant.launch.py
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/launch/spawn_controllers.launch.py
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/launch/static_virtual_joint_tfs.launch.py
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/launch/warehouse_db.launch.py
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/config/controllers.yaml
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/config/initial_positions.yaml
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/config/joint_limits.yaml
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/config/kinematics.yaml
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/config/moveit.rviz
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/config/moveit_controllers.yaml
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/config/my_robot.ros2_control.xacro
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/config/my_robot.srdf
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/config/my_robot.urdf.xacro
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/config/ompl_planning.yaml
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/config/pilz_cartesian_limits.yaml
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/config/ros2_controllers.yaml
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/config/ros2_controllers（复件）.yaml
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/share/moveit_config_new/.setup_assistant
+-- Symlinking: /home/rarebot/ros2_ws/install/moveit_config_new/lib/moveit_config_new/ifk.py

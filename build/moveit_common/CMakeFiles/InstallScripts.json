@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/rarebot/ros2_ws/build/moveit_common/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

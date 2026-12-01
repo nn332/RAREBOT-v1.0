@@ -1,0 +1,3 @@
+[console_scripts]
+planner = hand_eye_planner.app:main
+

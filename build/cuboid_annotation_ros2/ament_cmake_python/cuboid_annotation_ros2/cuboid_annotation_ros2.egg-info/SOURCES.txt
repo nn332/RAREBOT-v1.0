@@ -1,0 +1,8 @@
+setup.py
+cuboid_annotation_ros2/__init__.py
+cuboid_annotation_ros2.egg-info/PKG-INFO
+cuboid_annotation_ros2.egg-info/SOURCES.txt
+cuboid_annotation_ros2.egg-info/dependency_links.txt
+cuboid_annotation_ros2.egg-info/top_level.txt
+cuboid_annotation_ros2/srv/__init__.py
+cuboid_annotation_ros2/srv/_cuboid_annotation.py

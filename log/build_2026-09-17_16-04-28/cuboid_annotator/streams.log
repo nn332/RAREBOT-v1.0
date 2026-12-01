@@ -1,0 +1,12 @@
+[0.913s] Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/colcon_core/executor/__init__.py", line 91, in __call__
+    rc = await self.task(*args, **kwargs)
+  File "/usr/lib/python3/dist-packages/colcon_core/task/__init__.py", line 93, in __call__
+    return await task_method(*args, **kwargs)
+  File "/usr/lib/python3/dist-packages/colcon_ros/task/ament_python/build.py", line 102, in build
+    return await extension.build(additional_hooks=additional_hooks)
+  File "/usr/lib/python3/dist-packages/colcon_core/task/python/build.py", line 142, in build
+    rc = self._undo_install(pkg, args, setup_py_data, python_lib)
+  File "/usr/lib/python3/dist-packages/colcon_core/task/python/build.py", line 268, in _undo_install
+    os.remove(line)
+PermissionError: [Errno 13] Permission denied: '/home/rarebot/ros2_ws/install/cuboid_annotator/lib/python3.10/site-packages/cuboid_annotator/cuboid_annotator_node（复件）.py'

@@ -1,0 +1,20 @@
+[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+[0m
+[01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K In member function ‘[01m[Kvirtual std::vector<hardware_interface::StateInterface> ks100e_hardware::KS100ESystem::export_state_interfaces()[m[K’:
+[01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:111:46:[m[K [01;31m[Kerror: [m[K‘[01m[KHW_IF_POSITION[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  111 |         joint_names_[i], hardware_interface::[01;31m[KHW_IF_POSITION[m[K, &hw_positions_[i]);
+      |                                              [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K In member function ‘[01m[Kvirtual std::vector<hardware_interface::CommandInterface> ks100e_hardware::KS100ESystem::export_command_interfaces()[m[K’:
+[01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:121:46:[m[K [01;31m[Kerror: [m[K‘[01m[KHW_IF_POSITION[m[K’ is not a member of ‘[01m[Khardware_interface[m[K’
+  121 |         joint_names_[i], hardware_interface::[01;31m[KHW_IF_POSITION[m[K, &hw_commands_[i]);
+      |                                              [01;31m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/ks100e_hardware.dir/build.make:79：CMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:153：CMakeFiles/ks100e_hardware.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

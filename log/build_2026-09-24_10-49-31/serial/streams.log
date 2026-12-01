@@ -1,0 +1,68 @@
+[0.011s] Invoking command in '/home/rarebot/ros2_ws/build/serial': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/moveit_ros_occupancy_map_monitor:/home/rarebot/ros2_ws/install/moveit_common:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/moveit_configs_utils:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake /home/rarebot/ros2_ws/serial -DCMAKE_INSTALL_PREFIX=/home/rarebot/ros2_ws/install/serial
+[0.061s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.061s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.061s]   CMake.
+[0.061s] 
+[0.061s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.061s]   to tell CMake that the project requires at least <min> but has been updated
+[0.061s]   to work with policies introduced by <max> or earlier.
+[0.061s] 
+[0.061s] [0m
+[0.186s] -- The C compiler identification is GNU 11.4.0
+[0.327s] -- The CXX compiler identification is GNU 11.4.0
+[0.343s] -- Detecting C compiler ABI info
+[0.408s] -- Detecting C compiler ABI info - done
+[0.420s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.421s] -- Detecting C compile features
+[0.421s] -- Detecting C compile features - done
+[0.436s] -- Detecting CXX compiler ABI info
+[0.489s] -- Detecting CXX compiler ABI info - done
+[0.502s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.503s] -- Detecting CXX compile features
+[0.503s] -- Detecting CXX compile features - done
+[0.521s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.634s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.799s] -- Configuring done (0.7s)
+[0.803s] -- Generating done (0.0s)
+[0.804s] -- Build files have been written to: /home/rarebot/ros2_ws/build/serial
+[0.808s] Invoked command in '/home/rarebot/ros2_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/moveit_ros_occupancy_map_monitor:/home/rarebot/ros2_ws/install/moveit_common:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/moveit_configs_utils:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake /home/rarebot/ros2_ws/serial -DCMAKE_INSTALL_PREFIX=/home/rarebot/ros2_ws/install/serial
+[0.810s] Invoking command in '/home/rarebot/ros2_ws/build/serial': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/moveit_ros_occupancy_map_monitor:/home/rarebot/ros2_ws/install/moveit_common:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/moveit_configs_utils:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake --build /home/rarebot/ros2_ws/build/serial -- -j8 -l8
+[0.829s] [ 75%] [32mBuilding CXX object CMakeFiles/serial.dir/src/serial.cc.o[0m
+[0.829s] [ 75%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/unix.cc.o[0m
+[0.829s] [ 75%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o[0m
+[1.362s] [100%] [1m[32mLinking CXX static library libserial.a[0m
+[1.378s] [100%] Built target serial
+[1.382s] Invoked command in '/home/rarebot/ros2_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/moveit_ros_occupancy_map_monitor:/home/rarebot/ros2_ws/install/moveit_common:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/moveit_configs_utils:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake --build /home/rarebot/ros2_ws/build/serial -- -j8 -l8
+[1.386s] Invoking command in '/home/rarebot/ros2_ws/build/serial': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/moveit_ros_occupancy_map_monitor:/home/rarebot/ros2_ws/install/moveit_common:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/moveit_configs_utils:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake --install /home/rarebot/ros2_ws/build/serial
+[1.389s] -- Install configuration: ""
+[1.389s] -- Installing: /home/rarebot/ros2_ws/install/serial/lib/libserial.a
+[1.389s] -- Installing: /home/rarebot/ros2_ws/install/serial/include
+[1.389s] -- Installing: /home/rarebot/ros2_ws/install/serial/include/serial
+[1.389s] -- Installing: /home/rarebot/ros2_ws/install/serial/include/serial/serial.h
+[1.389s] -- Installing: /home/rarebot/ros2_ws/install/serial/include/serial/v8stdint.h
+[1.389s] -- Installing: /home/rarebot/ros2_ws/install/serial/include/serial/impl
+[1.389s] -- Installing: /home/rarebot/ros2_ws/install/serial/include/serial/impl/unix.h
+[1.390s] -- Installing: /home/rarebot/ros2_ws/install/serial/include/serial/impl/win.h
+[1.390s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/environment/library_path.sh
+[1.390s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/environment/library_path.dsv
+[1.390s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/ament_index/resource_index/package_run_dependencies/serial
+[1.390s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/ament_index/resource_index/parent_prefix_path/serial
+[1.390s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/environment/ament_prefix_path.sh
+[1.390s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/environment/ament_prefix_path.dsv
+[1.390s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/environment/path.sh
+[1.390s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/environment/path.dsv
+[1.390s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/local_setup.bash
+[1.391s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/local_setup.sh
+[1.391s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/local_setup.zsh
+[1.391s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/local_setup.dsv
+[1.391s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/package.dsv
+[1.391s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/ament_index/resource_index/packages/serial
+[1.391s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/cmake/export_serialExport.cmake
+[1.391s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/cmake/export_serialExport-noconfig.cmake
+[1.391s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.391s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake
+[1.391s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/cmake/ament_cmake_export_targets-extras.cmake
+[1.392s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/cmake/serialConfig.cmake
+[1.392s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/cmake/serialConfig-version.cmake
+[1.392s] -- Installing: /home/rarebot/ros2_ws/install/serial/share/serial/package.xml
+[1.393s] Invoked command in '/home/rarebot/ros2_ws/build/serial' returned '0': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/moveit_ros_occupancy_map_monitor:/home/rarebot/ros2_ws/install/moveit_common:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/moveit_configs_utils:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake --install /home/rarebot/ros2_ws/build/serial

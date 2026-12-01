@@ -1,0 +1,3 @@
+[console_scripts]
+cuboid_annotator_node = cuboid_annotator.cuboid_annotator_node:main
+

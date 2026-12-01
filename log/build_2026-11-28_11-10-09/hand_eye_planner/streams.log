@@ -1,0 +1,27 @@
+[1.002s] Invoking command in '/home/rarebot/ros2_ws/src/hand_eye_planner': PYTHONPATH=/home/rarebot/ros2_ws/build/hand_eye_planner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hand_eye_planner build --build-base /home/rarebot/ros2_ws/build/hand_eye_planner/build install --record /home/rarebot/ros2_ws/build/hand_eye_planner/install.log --single-version-externally-managed install_data
+[1.407s] running egg_info
+[1.408s] writing ../../build/hand_eye_planner/hand_eye_planner.egg-info/PKG-INFO
+[1.408s] writing dependency_links to ../../build/hand_eye_planner/hand_eye_planner.egg-info/dependency_links.txt
+[1.409s] writing entry points to ../../build/hand_eye_planner/hand_eye_planner.egg-info/entry_points.txt
+[1.409s] writing requirements to ../../build/hand_eye_planner/hand_eye_planner.egg-info/requires.txt
+[1.409s] writing top-level names to ../../build/hand_eye_planner/hand_eye_planner.egg-info/top_level.txt
+[1.411s] reading manifest file '../../build/hand_eye_planner/hand_eye_planner.egg-info/SOURCES.txt'
+[1.412s] writing manifest file '../../build/hand_eye_planner/hand_eye_planner.egg-info/SOURCES.txt'
+[1.412s] running build
+[1.413s] running build_py
+[1.413s] copying hand_eye_planner/gui/panels.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/gui
+[1.413s] copying hand_eye_planner/gui/sequence_runner.py -> /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/gui
+[1.415s] running install
+[1.415s] running install_lib
+[1.416s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/gui/panels.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/gui
+[1.416s] copying /home/rarebot/ros2_ws/build/hand_eye_planner/build/lib/hand_eye_planner/gui/sequence_runner.py -> /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/gui
+[1.419s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/gui/panels.py to panels.cpython-310.pyc
+[1.422s] byte-compiling /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner/gui/sequence_runner.py to sequence_runner.cpython-310.pyc
+[1.426s] running install_data
+[1.427s] running install_egg_info
+[1.431s] removing '/home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner-0.1.0-py3.10.egg-info' (and everything under it)
+[1.432s] Copying ../../build/hand_eye_planner/hand_eye_planner.egg-info to /home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages/hand_eye_planner-0.1.0-py3.10.egg-info
+[1.434s] running install_scripts
+[1.460s] Installing planner script to /home/rarebot/ros2_ws/install/hand_eye_planner/lib/hand_eye_planner
+[1.461s] writing list of installed files to '/home/rarebot/ros2_ws/build/hand_eye_planner/install.log'
+[1.503s] Invoked command in '/home/rarebot/ros2_ws/src/hand_eye_planner' returned '0': PYTHONPATH=/home/rarebot/ros2_ws/build/hand_eye_planner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rarebot/ros2_ws/install/hand_eye_planner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/hand_eye_planner build --build-base /home/rarebot/ros2_ws/build/hand_eye_planner/build install --record /home/rarebot/ros2_ws/build/hand_eye_planner/install.log --single-version-externally-managed install_data

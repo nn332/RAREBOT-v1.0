@@ -1,0 +1,1 @@
+/home/rarebot/ros2_ws/build/cuboid_annotation_ros2/rosidl_typesupport_introspection_c/cuboid_annotation_ros2/msg/rosidl_typesupport_introspection_c__visibility_control.h

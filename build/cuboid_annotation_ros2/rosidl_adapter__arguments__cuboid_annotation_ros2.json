@@ -1,0 +1,6 @@
+{
+  "package_name": "cuboid_annotation_ros2",
+  "non_idl_tuples": [
+    "/home/rarebot/ros2_ws/src/cuboid_annotation_ros2:srv/CuboidAnnotation.srv"
+  ]
+}

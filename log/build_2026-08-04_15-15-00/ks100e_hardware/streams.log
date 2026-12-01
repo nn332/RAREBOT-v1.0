@@ -1,0 +1,27 @@
+[0.797s] Invoking command in '/home/rarebot/ros2_ws/build/ks100e_hardware': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake --build /home/rarebot/ros2_ws/build/ks100e_hardware -- -j8 -l8
+[0.878s] [ 50%] [32mBuilding CXX object CMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o[0m
+[4.566s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[4.566s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[4.566s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[4.566s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[4.566s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[4.566s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[4.566s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[4.566s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.566s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.566s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.567s]                  from [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/include/ks100e_hardware/ks100e_system.hpp:14[m[K,
+[4.567s]                  from [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:1[m[K:
+[4.567s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type ks100e_hardware::KS100ESystem::write(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[4.567s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:192:69:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass ks100e_hardware::KS100ESystem[m[K’ has no member named ‘[01m[Kget_clock[m[K’
+[4.567s]   192 | PP_INFO_THROTTLE(rclcpp::get_logger("KS100ESystem"), *this->[01;31m[Kget_clock[m[K(), 1000,
+[4.567s]       |                                                             [01;31m[K^~~~~~~~~[m[K
+[4.567s] 
+[4.570s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:[m[K In lambda function:
+[4.570s] [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:192:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kc[m[K’ was not declared in this scope
+[4.570s]   192 |     [01;31m[KRCLCPP_INFO_THROTTLE[m[K(rclcpp::get_logger("KS100ESystem"), *this->get_clock(), 1000,
+[4.570s]       |     [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[5.365s] gmake[2]: *** [CMakeFiles/ks100e_hardware.dir/build.make:79：CMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o] 错误 1
+[5.365s] gmake[1]: *** [CMakeFiles/Makefile2:153：CMakeFiles/ks100e_hardware.dir/all] 错误 2
+[5.365s] gmake: *** [Makefile:146：all] 错误 2
+[5.367s] Invoked command in '/home/rarebot/ros2_ws/build/ks100e_hardware' returned '2': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake --build /home/rarebot/ros2_ws/build/ks100e_hardware -- -j8 -l8

@@ -1,0 +1,4 @@
+source;share/ks100e_hardware/local_setup.bash
+source;share/ks100e_hardware/local_setup.dsv
+source;share/ks100e_hardware/local_setup.sh
+source;share/ks100e_hardware/local_setup.zsh

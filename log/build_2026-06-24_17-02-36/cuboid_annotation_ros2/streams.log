@@ -1,0 +1,85 @@
+[0.010s] Invoking command in '/home/rarebot/ros2_ws/build/cuboid_annotation_ros2': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake /home/rarebot/ros2_ws/src/cuboid_annotation_ros2 -DCMAKE_INSTALL_PREFIX=/home/rarebot/ros2_ws/install/cuboid_annotation_ros2
+[0.015s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.015s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.015s]   CMake.
+[0.015s] 
+[0.015s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.015s]   to tell CMake that the project requires at least <min> but has been updated
+[0.015s]   to work with policies introduced by <max> or earlier.
+[0.015s] 
+[0.015s] [0m
+[0.020s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.177s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.180s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.182s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.207s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.230s] -- Found rclpy: 3.3.21 (/opt/ros/humble/share/rclpy/cmake)
+[0.231s] -- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+[0.583s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.928s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.377s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.378s] [33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):
+[1.378s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[1.378s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[1.379s]   the cmake_policy command to set the policy and suppress this warning.
+[1.379s] 
+[1.379s] Call Stack (most recent call first):
+[1.379s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[1.379s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[1.379s]   CMakeLists.txt:20 (rosidl_generate_interfaces)
+[1.379s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.379s] [0m
+[1.394s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.395s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+[1.395s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[1.395s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[1.395s]   the cmake_policy command to set the policy and suppress this warning.
+[1.395s] 
+[1.395s] Call Stack (most recent call first):
+[1.395s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[1.395s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[1.395s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[1.395s]   CMakeLists.txt:20 (rosidl_generate_interfaces)
+[1.395s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.395s] [0m
+[1.411s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+[1.411s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[1.411s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[1.411s]   the cmake_policy command to set the policy and suppress this warning.
+[1.411s] 
+[1.411s] Call Stack (most recent call first):
+[1.411s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[1.411s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[1.411s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[1.411s]   CMakeLists.txt:20 (rosidl_generate_interfaces)
+[1.411s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.411s] [0m
+[1.412s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.412s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.412s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.555s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_python/cmake/ament_python_install_package.cmake:122 (add_custom_target):
+[1.555s]   add_custom_target cannot create target
+[1.555s]   "ament_cmake_python_copy_cuboid_annotation_ros2" because another target
+[1.555s]   with the same name already exists.  The existing target is a custom target
+[1.556s]   created in source directory
+[1.556s]   "/home/rarebot/ros2_ws/src/cuboid_annotation_ros2".  See documentation for
+[1.556s]   policy CMP0002 for more details.
+[1.556s] Call Stack (most recent call first):
+[1.556s]   /opt/ros/humble/share/ament_cmake_python/cmake/ament_python_install_package.cmake:39 (_ament_cmake_python_install_package)
+[1.556s]   CMakeLists.txt:26 (ament_python_install_package)
+[1.556s] 
+[1.556s] [0m
+[1.556s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_python/cmake/ament_python_install_package.cmake:141 (add_custom_target):
+[1.556s]   add_custom_target cannot create target
+[1.556s]   "ament_cmake_python_build_cuboid_annotation_ros2_egg" because another
+[1.556s]   target with the same name already exists.  The existing target is a custom
+[1.556s]   target created in source directory
+[1.556s]   "/home/rarebot/ros2_ws/src/cuboid_annotation_ros2".  See documentation for
+[1.556s]   policy CMP0002 for more details.
+[1.556s] Call Stack (most recent call first):
+[1.556s]   /opt/ros/humble/share/ament_cmake_python/cmake/ament_python_install_package.cmake:39 (_ament_cmake_python_install_package)
+[1.556s]   CMakeLists.txt:26 (ament_python_install_package)
+[1.556s] 
+[1.556s] [0m
+[1.560s] -- Configuring incomplete, errors occurred!
+[1.565s] Invoked command in '/home/rarebot/ros2_ws/build/cuboid_annotation_ros2' returned '1': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake /home/rarebot/ros2_ws/src/cuboid_annotation_ros2 -DCMAKE_INSTALL_PREFIX=/home/rarebot/ros2_ws/install/cuboid_annotation_ros2

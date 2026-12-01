@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/rarebot/ros2_ws/build/robot_kinematics/cmake_install.cmake",
+		"/home/rarebot/ros2_ws/build/robot_kinematics/robot_kinematics__py/cmake_install.cmake",
+		"/home/rarebot/ros2_ws/build/robot_kinematics/robot_kinematics__rs/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

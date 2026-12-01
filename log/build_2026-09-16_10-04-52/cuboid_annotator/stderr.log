@@ -1,0 +1,5 @@
+  File "/home/rarebot/ros2_ws/install/cuboid_annotator/lib/python3.10/site-packages/cuboid_annotator/cuboid_annotator_node.py", line 1054
+    print("▶ 实际执行（机器人将运动））——仅第 1 个动作【测试模式】")")
+                                            ^
+SyntaxError: unterminated string literal (detected at line 1054)
+

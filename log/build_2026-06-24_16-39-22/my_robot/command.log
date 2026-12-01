@@ -1,0 +1,1 @@
+Invoking command in '/home/rarebot/ros2_ws/build/my_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rarebot/ros2_ws/src/my_robot -DCMAKE_INSTALL_PREFIX=/home/rarebot/ros2_ws/install/my_robot

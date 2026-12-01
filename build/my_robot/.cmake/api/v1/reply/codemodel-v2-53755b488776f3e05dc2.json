@@ -1,0 +1,232 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Python3::Interpreter::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Python3__Interpreter-f89573a61ed900c22bed.json",
+					"name" : "Python3::Interpreter",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Python3::InterpreterMultiConfig::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Python3__InterpreterMultiConfig-0fb2a527dd99945440c9.json",
+					"name" : "Python3::InterpreterMultiConfig",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_index_cpp::ament_index_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_index_cpp__ament_index_cpp-5fb56d9528e4a0f5c932.json",
+					"name" : "ament_index_cpp::ament_index_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "class_loader::class_loader::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-class_loader__class_loader-c969e27d02239978d071.json",
+					"name" : "class_loader::class_loader",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "console_bridge::console_bridge::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-console_bridge__console_bridge-998050ffed7096ce4b6a.json",
+					"name" : "console_bridge::console_bridge",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pluginlib::pluginlib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pluginlib__pluginlib-be7668fe82d5be14c81c.json",
+					"name" : "pluginlib::pluginlib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rcpputils::rcpputils::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rcpputils__rcpputils-642bde1e2995c40aed62.json",
+					"name" : "rcpputils::rcpputils",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rcutils::rcutils::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rcutils__rcutils-55a936a3230c43786174.json",
+					"name" : "rcutils::rcutils",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tinyxml2::tinyxml2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tinyxml2__tinyxml2-701e7c4a700e04c5299a.json",
+					"name" : "tinyxml2::tinyxml2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "urdf::urdf::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-urdf__urdf-5eaa51b978ea7bd4070a.json",
+					"name" : "urdf::urdf",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "urdf_parser_plugin::urdf_parser_plugin::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-urdf_parser_plugin__urdf_parser_plugin-6150c4627cb5c6bad3e6.json",
+					"name" : "urdf_parser_plugin::urdf_parser_plugin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "urdfdom::urdf_parser::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-urdfdom__urdf_parser-e172161b74a30fa4734e.json",
+					"name" : "urdfdom::urdf_parser",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "urdfdom::urdfdom_model::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-urdfdom__urdfdom_model-933ae8ccf15259d3cc00.json",
+					"name" : "urdfdom::urdfdom_model",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "urdfdom::urdfdom_model_state::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-urdfdom__urdfdom_model_state-4fba27b3cf7bbc79bbbd.json",
+					"name" : "urdfdom::urdfdom_model_state",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "urdfdom::urdfdom_sensor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-urdfdom__urdfdom_sensor-df5847ab35db9d4c29e3.json",
+					"name" : "urdfdom::urdfdom_sensor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "urdfdom::urdfdom_world::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-urdfdom__urdfdom_world-45f71d313b01f79694c0.json",
+					"name" : "urdfdom::urdfdom_world",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "urdfdom_headers::urdfdom_headers::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-urdfdom_headers__urdfdom_headers-59b7ea953964dda01d8a.json",
+					"name" : "urdfdom_headers::urdfdom_headers",
+					"projectIndex" : 0
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					],
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-b11bb06b76768a7ef290.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "my_robot",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "my_robot_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-my_robot_uninstall-339559875bd30580c090.json",
+					"name" : "my_robot_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-3c6b6b172793fe50dc49.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rarebot/ros2_ws/build/my_robot",
+		"source" : "/home/rarebot/ros2_ws/src/my_robot"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	}
+}

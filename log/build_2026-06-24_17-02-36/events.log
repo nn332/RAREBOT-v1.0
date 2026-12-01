@@ -1,0 +1,113 @@
+[0.000000] (-) TimerEvent: {}
+[0.000102] (-) JobUnselected: {'identifier': 'kdl_parser_py'}
+[0.000124] (-) JobUnselected: {'identifier': 'ks100e_drive_description'}
+[0.000159] (-) JobUnselected: {'identifier': 'ks100e_hardware'}
+[0.000207] (-) JobUnselected: {'identifier': 'moveit_config_new'}
+[0.000223] (-) JobUnselected: {'identifier': 'moveit_kinematics_plugin'}
+[0.000239] (-) JobUnselected: {'identifier': 'my_robot'}
+[0.000266] (-) JobUnselected: {'identifier': 'robot_kinematics'}
+[0.000309] (cuboid_annotation_ros2) JobQueued: {'identifier': 'cuboid_annotation_ros2', 'dependencies': OrderedDict()}
+[0.000325] (cuboid_annotation_ros2) JobStarted: {'identifier': 'cuboid_annotation_ros2'}
+[0.007495] (cuboid_annotation_ros2) JobProgress: {'identifier': 'cuboid_annotation_ros2', 'progress': 'cmake'}
+[0.008499] (cuboid_annotation_ros2) Command: {'cmd': ['/usr/bin/cmake', '/home/rarebot/ros2_ws/src/cuboid_annotation_ros2', '-DCMAKE_INSTALL_PREFIX=/home/rarebot/ros2_ws/install/cuboid_annotation_ros2'], 'cwd': '/home/rarebot/ros2_ws/build/cuboid_annotation_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'rarebot'), ('LC_TIME', 'zh_CN.UTF-8'), ('ROS_PACKAGE_PATH', '/home/rarebot/ros2_ws/install/kdl_parser_py/share'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('HOME', '/home/rarebot'), ('OLDPWD', '/home/rarebot/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '925'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=708e0a103ad00bc4fec0623d6a38f6bf'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/rarebot/ros2_ws/install:/home/rarebot/rviz2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'rarebot'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/rarebot/ros2_ws/install/kdl_parser_py/lib/x86_64-linux-gnu/pkgconfig:/home/rarebot/ros2_ws/install/kdl_parser_py/lib/pkgconfig:/home/rarebot/rviz2_ws/install/OGRE/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rarebot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/rarebot/rviz2_ws/install/rviz2/bin:/home/rarebot/rviz2_ws/install/OGRE/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rarebot-brain:@/tmp/.ICE-unix/925,unix/rarebot-brain:/tmp/.ICE-unix/925'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/96477894_f919_48b4_8f4b_9fcc878e14a8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.IK43Q3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.119'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_MODULE_PATH', '/home/rarebot/rviz2_ws/install/OGRE/lib/OGRE/cmake'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/rarebot/ros2_ws/build/cuboid_annotation_ros2'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'xim'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=708e0a103ad00bc4fec0623d6a38f6bf'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages:/home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages:/home/rarebot/ros2_ws/build/cuboid_annotation_ros2:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE')]), 'shell': False}
+[0.014994] (cuboid_annotation_ros2) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):\n'}
+[0.015138] (cuboid_annotation_ros2) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[0.015197] (cuboid_annotation_ros2) StderrLine: {'line': b'  CMake.\n'}
+[0.015249] (cuboid_annotation_ros2) StderrLine: {'line': b'\n'}
+[0.015299] (cuboid_annotation_ros2) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[0.015353] (cuboid_annotation_ros2) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[0.015403] (cuboid_annotation_ros2) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[0.015452] (cuboid_annotation_ros2) StderrLine: {'line': b'\n'}
+[0.015499] (cuboid_annotation_ros2) StderrLine: {'line': b'\x1b[0m\n'}
+[0.019973] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099300] (-) TimerEvent: {}
+[0.177236] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.180005] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.182355] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.199400] (-) TimerEvent: {}
+[0.206880] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.230550] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Found rclpy: 3.3.21 (/opt/ros/humble/share/rclpy/cmake)\n'}
+[0.230852] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[0.299527] (-) TimerEvent: {}
+[0.399854] (-) TimerEvent: {}
+[0.500137] (-) TimerEvent: {}
+[0.582841] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[0.600236] (-) TimerEvent: {}
+[0.700474] (-) TimerEvent: {}
+[0.800770] (-) TimerEvent: {}
+[0.901065] (-) TimerEvent: {}
+[0.927953] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.001193] (-) TimerEvent: {}
+[1.101475] (-) TimerEvent: {}
+[1.201851] (-) TimerEvent: {}
+[1.302128] (-) TimerEvent: {}
+[1.376902] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.378527] (cuboid_annotation_ros2) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):\n'}
+[1.378693] (cuboid_annotation_ros2) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[1.378751] (cuboid_annotation_ros2) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[1.378802] (cuboid_annotation_ros2) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[1.378852] (cuboid_annotation_ros2) StderrLine: {'line': b'\n'}
+[1.378901] (cuboid_annotation_ros2) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.378950] (cuboid_annotation_ros2) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[1.378998] (cuboid_annotation_ros2) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[1.379046] (cuboid_annotation_ros2) StderrLine: {'line': b'  CMakeLists.txt:20 (rosidl_generate_interfaces)\n'}
+[1.379128] (cuboid_annotation_ros2) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.379175] (cuboid_annotation_ros2) StderrLine: {'line': b'\x1b[0m\n'}
+[1.394361] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.394884] (cuboid_annotation_ros2) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):\n'}
+[1.394987] (cuboid_annotation_ros2) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[1.395045] (cuboid_annotation_ros2) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[1.395097] (cuboid_annotation_ros2) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[1.395146] (cuboid_annotation_ros2) StderrLine: {'line': b'\n'}
+[1.395196] (cuboid_annotation_ros2) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.395245] (cuboid_annotation_ros2) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)\n'}
+[1.395329] (cuboid_annotation_ros2) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[1.395386] (cuboid_annotation_ros2) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[1.395436] (cuboid_annotation_ros2) StderrLine: {'line': b'  CMakeLists.txt:20 (rosidl_generate_interfaces)\n'}
+[1.395486] (cuboid_annotation_ros2) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.395540] (cuboid_annotation_ros2) StderrLine: {'line': b'\x1b[0m\n'}
+[1.402231] (-) TimerEvent: {}
+[1.410812] (cuboid_annotation_ros2) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):\n'}
+[1.410939] (cuboid_annotation_ros2) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[1.410999] (cuboid_annotation_ros2) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[1.411051] (cuboid_annotation_ros2) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[1.411100] (cuboid_annotation_ros2) StderrLine: {'line': b'\n'}
+[1.411148] (cuboid_annotation_ros2) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.411196] (cuboid_annotation_ros2) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)\n'}
+[1.411245] (cuboid_annotation_ros2) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[1.411293] (cuboid_annotation_ros2) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[1.411341] (cuboid_annotation_ros2) StderrLine: {'line': b'  CMakeLists.txt:20 (rosidl_generate_interfaces)\n'}
+[1.411389] (cuboid_annotation_ros2) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.411436] (cuboid_annotation_ros2) StderrLine: {'line': b'\x1b[0m\n'}
+[1.412481] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.412626] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.412691] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.502362] (-) TimerEvent: {}
+[1.555376] (cuboid_annotation_ros2) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/humble/share/ament_cmake_python/cmake/ament_python_install_package.cmake:122 (add_custom_target):\n'}
+[1.555613] (cuboid_annotation_ros2) StderrLine: {'line': b'  add_custom_target cannot create target\n'}
+[1.555675] (cuboid_annotation_ros2) StderrLine: {'line': b'  "ament_cmake_python_copy_cuboid_annotation_ros2" because another target\n'}
+[1.555755] (cuboid_annotation_ros2) StderrLine: {'line': b'  with the same name already exists.  The existing target is a custom target\n'}
+[1.555805] (cuboid_annotation_ros2) StderrLine: {'line': b'  created in source directory\n'}
+[1.555858] (cuboid_annotation_ros2) StderrLine: {'line': b'  "/home/rarebot/ros2_ws/src/cuboid_annotation_ros2".  See documentation for\n'}
+[1.555906] (cuboid_annotation_ros2) StderrLine: {'line': b'  policy CMP0002 for more details.\n'}
+[1.555954] (cuboid_annotation_ros2) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.556002] (cuboid_annotation_ros2) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_python/cmake/ament_python_install_package.cmake:39 (_ament_cmake_python_install_package)\n'}
+[1.556052] (cuboid_annotation_ros2) StderrLine: {'line': b'  CMakeLists.txt:26 (ament_python_install_package)\n'}
+[1.556099] (cuboid_annotation_ros2) StderrLine: {'line': b'\n'}
+[1.556147] (cuboid_annotation_ros2) StderrLine: {'line': b'\x1b[0m\n'}
+[1.556194] (cuboid_annotation_ros2) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/humble/share/ament_cmake_python/cmake/ament_python_install_package.cmake:141 (add_custom_target):\n'}
+[1.556242] (cuboid_annotation_ros2) StderrLine: {'line': b'  add_custom_target cannot create target\n'}
+[1.556289] (cuboid_annotation_ros2) StderrLine: {'line': b'  "ament_cmake_python_build_cuboid_annotation_ros2_egg" because another\n'}
+[1.556336] (cuboid_annotation_ros2) StderrLine: {'line': b'  target with the same name already exists.  The existing target is a custom\n'}
+[1.556383] (cuboid_annotation_ros2) StderrLine: {'line': b'  target created in source directory\n'}
+[1.556430] (cuboid_annotation_ros2) StderrLine: {'line': b'  "/home/rarebot/ros2_ws/src/cuboid_annotation_ros2".  See documentation for\n'}
+[1.556477] (cuboid_annotation_ros2) StderrLine: {'line': b'  policy CMP0002 for more details.\n'}
+[1.556523] (cuboid_annotation_ros2) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.556601] (cuboid_annotation_ros2) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_python/cmake/ament_python_install_package.cmake:39 (_ament_cmake_python_install_package)\n'}
+[1.556667] (cuboid_annotation_ros2) StderrLine: {'line': b'  CMakeLists.txt:26 (ament_python_install_package)\n'}
+[1.556719] (cuboid_annotation_ros2) StderrLine: {'line': b'\n'}
+[1.556765] (cuboid_annotation_ros2) StderrLine: {'line': b'\x1b[0m\n'}
+[1.560281] (cuboid_annotation_ros2) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.565664] (cuboid_annotation_ros2) CommandEnded: {'returncode': 1}
+[1.577691] (cuboid_annotation_ros2) JobEnded: {'identifier': 'cuboid_annotation_ros2', 'rc': 1}
+[1.588037] (-) EventReactorShutdown: {}

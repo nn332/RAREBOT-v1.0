@@ -1,0 +1,53 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from cuboid_annotation_ros2/srv/CuboidAnnotation.srv
+// generated code does not contain a copyright notice
+
+
+module cuboid_annotation_ros2 {
+  module srv {
+    @verbatim (language="comment", text=
+      "请求")
+    struct CuboidAnnotation_Request {
+      string image_path;
+
+      @verbatim (language="comment", text=
+        "9个元素 (3x3)")
+      sequence<double> camera_matrix;
+
+      @verbatim (language="comment", text=
+        "5个元素")
+      sequence<double> dist_coeffs;
+
+      @verbatim (language="comment", text=
+        "单位: 米")
+      double object_width;
+
+      @verbatim (language="comment", text=
+        "单位: 米")
+      double object_height;
+
+      @verbatim (language="comment", text=
+        "单位: 米")
+      double object_depth;
+    };
+    @verbatim (language="comment", text=
+      "响应")
+    struct CuboidAnnotation_Response {
+      @verbatim (language="comment", text=
+        "24个浮点数 (8个点 * XYZ)")
+      sequence<double> object_points;
+
+      @verbatim (language="comment", text=
+        "3个浮点数 (旋转向量)")
+      sequence<double> rvec;
+
+      @verbatim (language="comment", text=
+        "3个浮点数 (平移向量)")
+      sequence<double> tvec;
+
+      boolean success;
+
+      string message;
+    };
+  };
+};

@@ -1,0 +1,21 @@
+[1.134s] Invoking command in '/home/rarebot/ros2_ws/src/cuboid_annotator': PYTHONPATH=/home/rarebot/ros2_ws/build/cuboid_annotator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rarebot/ros2_ws/install/cuboid_annotator/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/cuboid_annotator build --build-base /home/rarebot/ros2_ws/build/cuboid_annotator/build install --record /home/rarebot/ros2_ws/build/cuboid_annotator/install.log --single-version-externally-managed install_data
+[1.404s] running egg_info
+[1.405s] writing ../../build/cuboid_annotator/cuboid_annotator.egg-info/PKG-INFO
+[1.405s] writing dependency_links to ../../build/cuboid_annotator/cuboid_annotator.egg-info/dependency_links.txt
+[1.405s] writing entry points to ../../build/cuboid_annotator/cuboid_annotator.egg-info/entry_points.txt
+[1.406s] writing requirements to ../../build/cuboid_annotator/cuboid_annotator.egg-info/requires.txt
+[1.406s] writing top-level names to ../../build/cuboid_annotator/cuboid_annotator.egg-info/top_level.txt
+[1.408s] reading manifest file '../../build/cuboid_annotator/cuboid_annotator.egg-info/SOURCES.txt'
+[1.409s] writing manifest file '../../build/cuboid_annotator/cuboid_annotator.egg-info/SOURCES.txt'
+[1.409s] running build
+[1.409s] running build_py
+[1.409s] running install
+[1.410s] running install_lib
+[1.411s] running install_data
+[1.412s] running install_egg_info
+[1.415s] removing '/home/rarebot/ros2_ws/install/cuboid_annotator/lib/python3.10/site-packages/cuboid_annotator-1.0.0-py3.10.egg-info' (and everything under it)
+[1.416s] Copying ../../build/cuboid_annotator/cuboid_annotator.egg-info to /home/rarebot/ros2_ws/install/cuboid_annotator/lib/python3.10/site-packages/cuboid_annotator-1.0.0-py3.10.egg-info
+[1.416s] running install_scripts
+[1.438s] Installing cuboid_annotator script to /home/rarebot/ros2_ws/install/cuboid_annotator/bin
+[1.438s] writing list of installed files to '/home/rarebot/ros2_ws/build/cuboid_annotator/install.log'
+[1.462s] Invoked command in '/home/rarebot/ros2_ws/src/cuboid_annotator' returned '0': PYTHONPATH=/home/rarebot/ros2_ws/build/cuboid_annotator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rarebot/ros2_ws/install/cuboid_annotator/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/cuboid_annotator build --build-base /home/rarebot/ros2_ws/build/cuboid_annotator/build install --record /home/rarebot/ros2_ws/build/cuboid_annotator/install.log --single-version-externally-managed install_data

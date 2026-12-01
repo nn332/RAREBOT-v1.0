@@ -1,0 +1,52 @@
+[0.000000] (-) TimerEvent: {}
+[0.000876] (-) JobUnselected: {'identifier': 'chomp_motion_planner'}
+[0.000937] (-) JobUnselected: {'identifier': 'cuboid_annotator'}
+[0.000957] (-) JobUnselected: {'identifier': 'handeye_calibration'}
+[0.000973] (-) JobUnselected: {'identifier': 'kdl_parser_py'}
+[0.000989] (-) JobUnselected: {'identifier': 'ks100e_drive_description'}
+[0.001005] (-) JobUnselected: {'identifier': 'ks100e_hardware'}
+[0.001020] (-) JobUnselected: {'identifier': 'moveit'}
+[0.001035] (-) JobUnselected: {'identifier': 'moveit_chomp_optimizer_adapter'}
+[0.001050] (-) JobUnselected: {'identifier': 'moveit_common'}
+[0.001065] (-) JobUnselected: {'identifier': 'moveit_configs_utils'}
+[0.001080] (-) JobUnselected: {'identifier': 'moveit_core'}
+[0.001095] (-) JobUnselected: {'identifier': 'moveit_hybrid_planning'}
+[0.001110] (-) JobUnselected: {'identifier': 'moveit_kinematics'}
+[0.001125] (-) JobUnselected: {'identifier': 'moveit_kinematics_plugin'}
+[0.001140] (-) JobUnselected: {'identifier': 'moveit_planners'}
+[0.001155] (-) JobUnselected: {'identifier': 'moveit_planners_chomp'}
+[0.001169] (-) JobUnselected: {'identifier': 'moveit_planners_ompl'}
+[0.001184] (-) JobUnselected: {'identifier': 'moveit_plugins'}
+[0.001199] (-) JobUnselected: {'identifier': 'moveit_py'}
+[0.001214] (-) JobUnselected: {'identifier': 'moveit_resources_prbt_ikfast_manipulator_plugin'}
+[0.001229] (-) JobUnselected: {'identifier': 'moveit_resources_prbt_moveit_config'}
+[0.001244] (-) JobUnselected: {'identifier': 'moveit_resources_prbt_pg70_support'}
+[0.001259] (-) JobUnselected: {'identifier': 'moveit_resources_prbt_support'}
+[0.001273] (-) JobUnselected: {'identifier': 'moveit_ros'}
+[0.001288] (-) JobUnselected: {'identifier': 'moveit_ros_benchmarks'}
+[0.001302] (-) JobUnselected: {'identifier': 'moveit_ros_control_interface'}
+[0.001317] (-) JobUnselected: {'identifier': 'moveit_ros_move_group'}
+[0.001331] (-) JobUnselected: {'identifier': 'moveit_ros_occupancy_map_monitor'}
+[0.001346] (-) JobUnselected: {'identifier': 'moveit_ros_perception'}
+[0.001361] (-) JobUnselected: {'identifier': 'moveit_ros_planning'}
+[0.001376] (-) JobUnselected: {'identifier': 'moveit_ros_planning_interface'}
+[0.001390] (-) JobUnselected: {'identifier': 'moveit_ros_robot_interaction'}
+[0.001405] (-) JobUnselected: {'identifier': 'moveit_ros_visualization'}
+[0.001419] (-) JobUnselected: {'identifier': 'moveit_ros_warehouse'}
+[0.001434] (-) JobUnselected: {'identifier': 'moveit_runtime'}
+[0.001448] (-) JobUnselected: {'identifier': 'moveit_servo'}
+[0.001463] (-) JobUnselected: {'identifier': 'moveit_setup_app_plugins'}
+[0.001481] (-) JobUnselected: {'identifier': 'moveit_setup_assistant'}
+[0.001519] (-) JobUnselected: {'identifier': 'moveit_setup_controllers'}
+[0.001537] (-) JobUnselected: {'identifier': 'moveit_setup_core_plugins'}
+[0.001567] (-) JobUnselected: {'identifier': 'moveit_setup_framework'}
+[0.001582] (-) JobUnselected: {'identifier': 'moveit_setup_srdf_plugins'}
+[0.001596] (-) JobUnselected: {'identifier': 'moveit_simple_controller_manager'}
+[0.001610] (-) JobUnselected: {'identifier': 'my_robot'}
+[0.001625] (-) JobUnselected: {'identifier': 'pilz_industrial_motion_planner'}
+[0.001639] (-) JobUnselected: {'identifier': 'pilz_industrial_motion_planner_testutils'}
+[0.001653] (-) JobUnselected: {'identifier': 'robot_kinematics'}
+[0.001670] (moveit_config_new) JobQueued: {'identifier': 'moveit_config_new', 'dependencies': OrderedDict([('moveit_common', '/home/rarebot/ros2_ws/install/moveit_common'), ('moveit_configs_utils', '/home/rarebot/ros2_ws/install/moveit_configs_utils'), ('moveit_resources_prbt_support', '/home/rarebot/ros2_ws/install/moveit_resources_prbt_support'), ('my_robot', '/home/rarebot/ros2_ws/install/my_robot'), ('moveit_core', '/home/rarebot/ros2_ws/install/moveit_core'), ('chomp_motion_planner', '/home/rarebot/ros2_ws/install/chomp_motion_planner'), ('moveit_resources_prbt_ikfast_manipulator_plugin', '/home/rarebot/ros2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin'), ('moveit_ros_occupancy_map_monitor', '/home/rarebot/ros2_ws/install/moveit_ros_occupancy_map_monitor'), ('moveit_simple_controller_manager', '/home/rarebot/ros2_ws/install/moveit_simple_controller_manager'), ('pilz_industrial_motion_planner_testutils', '/home/rarebot/ros2_ws/install/pilz_industrial_motion_planner_testutils'), ('moveit_planners_chomp', '/home/rarebot/ros2_ws/install/moveit_planners_chomp'), ('moveit_ros_planning', '/home/rarebot/ros2_ws/install/moveit_ros_planning'), ('moveit_kinematics', '/home/rarebot/ros2_ws/install/moveit_kinematics'), ('moveit_planners_ompl', '/home/rarebot/ros2_ws/install/moveit_planners_ompl'), ('moveit_ros_robot_interaction', '/home/rarebot/ros2_ws/install/moveit_ros_robot_interaction'), ('moveit_ros_warehouse', '/home/rarebot/ros2_ws/install/moveit_ros_warehouse'), ('moveit_ros_move_group', '/home/rarebot/ros2_ws/install/moveit_ros_move_group'), ('moveit_resources_prbt_moveit_config', '/home/rarebot/ros2_ws/install/moveit_resources_prbt_moveit_config'), ('moveit_ros_planning_interface', '/home/rarebot/ros2_ws/install/moveit_ros_planning_interface'), ('moveit_resources_prbt_pg70_support', '/home/rarebot/ros2_ws/install/moveit_resources_prbt_pg70_support'), ('moveit_ros_visualization', '/home/rarebot/ros2_ws/install/moveit_ros_visualization'), ('moveit_setup_framework', '/home/rarebot/ros2_ws/install/moveit_setup_framework'), ('pilz_industrial_motion_planner', '/home/rarebot/ros2_ws/install/pilz_industrial_motion_planner'), ('moveit_planners', '/home/rarebot/ros2_ws/install/moveit_planners'), ('moveit_setup_app_plugins', '/home/rarebot/ros2_ws/install/moveit_setup_app_plugins'), ('moveit_setup_controllers', '/home/rarebot/ros2_ws/install/moveit_setup_controllers'), ('moveit_setup_core_plugins', '/home/rarebot/ros2_ws/install/moveit_setup_core_plugins'), ('moveit_setup_srdf_plugins', '/home/rarebot/ros2_ws/install/moveit_setup_srdf_plugins'), ('moveit_setup_assistant', '/home/rarebot/ros2_ws/install/moveit_setup_assistant')])}
+[0.001748] (moveit_config_new) JobStarted: {'identifier': 'moveit_config_new'}
+[0.020415] (moveit_config_new) JobEnded: {'identifier': 'moveit_config_new', 'rc': 1}
+[0.021263] (-) EventReactorShutdown: {}

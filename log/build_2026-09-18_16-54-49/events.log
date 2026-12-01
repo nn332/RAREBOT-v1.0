@@ -1,0 +1,22 @@
+[0.000000] (-) TimerEvent: {}
+[0.001010] (-) JobUnselected: {'identifier': 'handeye_calibration'}
+[0.001077] (-) JobUnselected: {'identifier': 'kdl_parser_py'}
+[0.001098] (-) JobUnselected: {'identifier': 'ks100e_drive_description'}
+[0.001116] (-) JobUnselected: {'identifier': 'ks100e_hardware'}
+[0.001132] (-) JobUnselected: {'identifier': 'moveit_config_new'}
+[0.001148] (-) JobUnselected: {'identifier': 'my_robot'}
+[0.001163] (-) JobUnselected: {'identifier': 'robot_kinematics'}
+[0.001181] (cuboid_annotator) JobQueued: {'identifier': 'cuboid_annotator', 'dependencies': OrderedDict()}
+[0.001200] (cuboid_annotator) JobStarted: {'identifier': 'cuboid_annotator'}
+[0.099856] (-) TimerEvent: {}
+[0.200236] (-) TimerEvent: {}
+[0.301151] (-) TimerEvent: {}
+[0.401702] (-) TimerEvent: {}
+[0.502396] (-) TimerEvent: {}
+[0.602729] (-) TimerEvent: {}
+[0.703034] (-) TimerEvent: {}
+[0.803307] (-) TimerEvent: {}
+[0.893295] (cuboid_annotator) StderrLine: {'line': b'Traceback (most recent call last):\n  File "/usr/lib/python3/dist-packages/colcon_core/executor/__init__.py", line 91, in __call__\n    rc = await self.task(*args, **kwargs)\n  File "/usr/lib/python3/dist-packages/colcon_core/task/__init__.py", line 93, in __call__\n    return await task_method(*args, **kwargs)\n  File "/usr/lib/python3/dist-packages/colcon_ros/task/ament_python/build.py", line 102, in build\n    return await extension.build(additional_hooks=additional_hooks)\n  File "/usr/lib/python3/dist-packages/colcon_core/task/python/build.py", line 142, in build\n    rc = self._undo_install(pkg, args, setup_py_data, python_lib)\n  File "/usr/lib/python3/dist-packages/colcon_core/task/python/build.py", line 268, in _undo_install\n    os.remove(line)\nPermissionError: [Errno 13] Permission denied: \'/home/rarebot/ros2_ws/install/cuboid_annotator/lib/python3.10/site-packages/cuboid_annotator/cuboid_annotator_node\xef\xbc\x88\xe5\xa4\x8d\xe4\xbb\xb6\xef\xbc\x89.py\'\n'}
+[0.893591] (cuboid_annotator) JobEnded: {'identifier': 'cuboid_annotator', 'rc': 1}
+[0.903798] (-) TimerEvent: {}
+[0.904701] (-) EventReactorShutdown: {}

@@ -1,0 +1,4 @@
+source;share/cuboid_annotation_ros2/local_setup.bash
+source;share/cuboid_annotation_ros2/local_setup.dsv
+source;share/cuboid_annotation_ros2/local_setup.sh
+source;share/cuboid_annotation_ros2/local_setup.zsh

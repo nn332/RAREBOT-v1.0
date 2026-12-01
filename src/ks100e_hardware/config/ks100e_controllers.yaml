@@ -1,0 +1,55 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+    arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+arm_controller:
+  ros__parameters:
+      
+    joints:
+      - j1
+      - j2
+      - j3
+      - j4
+      - j5
+      - j6
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+    open_loop_control: true
+    allow_integration_in_goal_trajectories: true
+    constraints:
+      stopped_velocity_tolerance: 0.01
+      j1:
+        velocity: 0.05      # rad/s
+        acceleration: 0.05  # rad/s²
+      j2:
+        velocity: 0.02
+        acceleration: 0.02
+      j3:
+        velocity: 0.02
+        acceleration: 0.02
+      j4:
+        velocity: 0.1
+        acceleration: 0.1
+      j5:
+        velocity: 0.1
+        acceleration: 0.1
+      j6:
+        velocity: 1.0
+        acceleration: 1.0
+
+joint_state_broadcaster:
+  ros__parameters:
+    joints:
+      - j1
+      - j2
+      - j3
+      - j4
+      - j5
+      - j6      
+      
+ 

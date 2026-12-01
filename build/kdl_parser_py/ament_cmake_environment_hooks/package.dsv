@@ -1,0 +1,4 @@
+source;share/kdl_parser_py/local_setup.bash
+source;share/kdl_parser_py/local_setup.dsv
+source;share/kdl_parser_py/local_setup.sh
+source;share/kdl_parser_py/local_setup.zsh

@@ -1,0 +1,19 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "cuboid_annotation_ros2__rs",
+		"source" : "/home/rarebot/ros2_ws/build/cuboid_annotation_ros2/cuboid_annotation_ros2__rs"
+	}
+}

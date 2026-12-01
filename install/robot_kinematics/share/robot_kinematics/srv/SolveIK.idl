@@ -1,0 +1,40 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from robot_kinematics/srv/SolveIK.srv
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Pose.idl"
+
+module robot_kinematics {
+  module srv {
+    @verbatim (language="comment", text=
+      "Request")
+    struct SolveIK_Request {
+      @verbatim (language="comment", text=
+        "目标位姿")
+      geometry_msgs::msg::Pose target_pose;
+
+      @verbatim (language="comment", text=
+        "关节名称列表")
+      sequence<string> joint_names;
+
+      @verbatim (language="comment", text=
+        "初始关节状态")
+      sequence<double> seed_state;
+    };
+    @verbatim (language="comment", text=
+      "Response")
+    struct SolveIK_Response {
+      @verbatim (language="comment", text=
+        "求解结果")
+      sequence<double> solution;
+
+      @verbatim (language="comment", text=
+        "错误码 (0=成功)")
+      int32 error_code;
+
+      @verbatim (language="comment", text=
+        "错误信息")
+      string error_msg;
+    };
+  };
+};

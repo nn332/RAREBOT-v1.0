@@ -1,0 +1,1 @@
+/home/rarebot/ros2_ws/build/cuboid_annotation_ros2/rosidl_generator_py/cuboid_annotation_ros2/__init__.py

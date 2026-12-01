@@ -1,0 +1,4 @@
+srv/CuboidAnnotation.idl
+srv/CuboidAnnotation.srv
+srv/CuboidAnnotation_Request.msg
+srv/CuboidAnnotation_Response.msg

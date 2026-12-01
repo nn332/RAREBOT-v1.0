@@ -1,0 +1,1 @@
+Invoking command in '/home/rarebot/ros2_ws/build/kdl_parser_py': /usr/bin/cmake /home/rarebot/ros2_ws/src/kdl_parser/kdl_parser_py -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/rarebot/ros2_ws/install/kdl_parser_py

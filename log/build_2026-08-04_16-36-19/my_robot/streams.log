@@ -1,0 +1,42 @@
+[0.061s] Invoking command in '/home/rarebot/ros2_ws/build/my_robot': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake --build /home/rarebot/ros2_ws/build/my_robot -- -j8 -l8
+[0.976s] Invoked command in '/home/rarebot/ros2_ws/build/my_robot' returned '0': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake --build /home/rarebot/ros2_ws/build/my_robot -- -j8 -l8
+[0.986s] Invoking command in '/home/rarebot/ros2_ws/build/my_robot': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake --install /home/rarebot/ros2_ws/build/my_robot
+[1.005s] -- Install configuration: ""
+[1.006s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes
+[1.006s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes/link4.STL
+[1.006s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes/link6.STL
+[1.006s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes/link2.STL
+[1.006s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes/base_link.STL
+[1.006s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes/link5.STL
+[1.007s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes/link3.STL
+[1.007s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes/link1.STL
+[1.007s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/urdf
+[1.008s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/urdf/my_robot.csv
+[1.008s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/urdf/my_robot（budaiethercat）.urdf
+[1.008s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/urdf/my_robot.urdf
+[1.008s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/urdf/my_robot0804.urdf
+[1.008s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/urdf/my_robot（yuan件）.urdf
+[1.008s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes
+[1.008s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes/link4.STL
+[1.008s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes/link6.STL
+[1.008s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes/link2.STL
+[1.009s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes/base_link.STL
+[1.009s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes/link5.STL
+[1.009s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes/link3.STL
+[1.009s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/meshes/link1.STL
+[1.009s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/ament_index/resource_index/package_run_dependencies/my_robot
+[1.009s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/ament_index/resource_index/parent_prefix_path/my_robot
+[1.009s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/environment/ament_prefix_path.sh
+[1.009s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/environment/ament_prefix_path.dsv
+[1.010s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/environment/path.sh
+[1.010s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/environment/path.dsv
+[1.010s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/local_setup.bash
+[1.010s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/local_setup.sh
+[1.010s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/local_setup.zsh
+[1.011s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/local_setup.dsv
+[1.011s] -- Installing: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/package.dsv
+[1.011s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/ament_index/resource_index/packages/my_robot
+[1.011s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/cmake/my_robotConfig.cmake
+[1.011s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/cmake/my_robotConfig-version.cmake
+[1.011s] -- Up-to-date: /home/rarebot/ros2_ws/install/my_robot/share/my_robot/package.xml
+[1.083s] Invoked command in '/home/rarebot/ros2_ws/build/my_robot' returned '0': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/handeye_calibration:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE /usr/bin/cmake --install /home/rarebot/ros2_ws/build/my_robot

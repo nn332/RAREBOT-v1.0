@@ -1,0 +1,17 @@
+package.xml
+setup.py
+cuboid_annotator/__init__.py
+cuboid_annotator/cuboid_annotator_node.py
+cuboid_annotator/cuboid_annotator_node（复件）.py
+cuboid_annotator.egg-info/PKG-INFO
+cuboid_annotator.egg-info/SOURCES.txt
+cuboid_annotator.egg-info/dependency_links.txt
+cuboid_annotator.egg-info/entry_points.txt
+cuboid_annotator.egg-info/requires.txt
+cuboid_annotator.egg-info/top_level.txt
+cuboid_annotator.egg-info/zip-safe
+launch/annotate.launch.py
+resource/cuboid_annotator
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

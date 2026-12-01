@@ -1,0 +1,1 @@
+/home/rarebot/ros2_ws/src/moveit_config_new/launch/moveit_demo.launch（0805）.py

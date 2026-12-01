@@ -1,0 +1,13 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/moveit_kinematics_plugin.dir/src/ik_solver_plugin.cpp.o[0m
+[100%] [1m[32mLinking CXX shared library libmoveit_kinematics_plugin.so[0m
+/usr/bin/ld: 找不到 -lrandom_numbers::random_numbers: 没有那个文件或目录
+/usr/bin/ld: 找不到 -lrandom_numbers::random_numbers: 没有那个文件或目录
+/usr/bin/ld: 找不到 -lrandom_numbers::random_numbers: 没有那个文件或目录
+/usr/bin/ld: 找不到 -lrandom_numbers::random_numbers: 没有那个文件或目录
+/usr/bin/ld: 找不到 -lrandom_numbers::random_numbers: 没有那个文件或目录
+/usr/bin/ld: 找不到 -lrandom_numbers::random_numbers: 没有那个文件或目录
+/usr/bin/ld: 找不到 -lrandom_numbers::random_numbers: 没有那个文件或目录
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/moveit_kinematics_plugin.dir/build.make:3259：libmoveit_kinematics_plugin.so] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:153：CMakeFiles/moveit_kinematics_plugin.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

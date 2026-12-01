@@ -1,0 +1,11 @@
+[0.010s] Invoking command in '/home/rarebot/ros2_ws/src/build/ks100e_hardware': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotator:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py /usr/bin/cmake --build /home/rarebot/ros2_ws/src/build/ks100e_hardware -- -j8 -l8
+[0.039s] [ 50%] [32mBuilding CXX object CMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o[0m
+[2.737s] [100%] [1m[32mLinking CXX shared library libks100e_hardware.so[0m
+[2.845s] /usr/bin/ld: /usr/local/lib/libsoem.a(ec_config.o): warning: relocation against `ecx_mapt' in read-only section `.text'
+[2.855s] /usr/bin/ld: /usr/local/lib/libsoem.a(ec_config.o): relocation R_X86_64_PC32 against symbol `ecx_mapt' can not be used when making a shared object; recompile with -fPIC
+[2.855s] /usr/bin/ld: final link failed: bad value
+[2.857s] collect2: error: ld returned 1 exit status
+[2.858s] gmake[2]: *** [CMakeFiles/ks100e_hardware.dir/build.make:228：libks100e_hardware.so] 错误 1
+[2.858s] gmake[1]: *** [CMakeFiles/Makefile2:153：CMakeFiles/ks100e_hardware.dir/all] 错误 2
+[2.859s] gmake: *** [Makefile:146：all] 错误 2
+[2.860s] Invoked command in '/home/rarebot/ros2_ws/src/build/ks100e_hardware' returned '2': CMAKE_PREFIX_PATH=/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotator:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py /usr/bin/cmake --build /home/rarebot/ros2_ws/src/build/ks100e_hardware -- -j8 -l8

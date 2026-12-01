@@ -1,0 +1,11 @@
+# ComputeIK.srv
+# 请求: 目标位姿
+geometry_msgs/Pose target_pose
+
+# 请求: 初始关节状态（种子）
+sensor_msgs/JointState seed_state
+
+---
+# 响应: 解算出的关节状态
+sensor_msgs/JointState solution
+bool success

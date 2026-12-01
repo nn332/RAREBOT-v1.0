@@ -1,0 +1,16 @@
+/home/rarebot/ros2_ws/install/imu_im948/lib/imu_im948/imu_node
+/home/rarebot/ros2_ws/install/imu_im948/share/ament_index/resource_index/package_run_dependencies/imu_im948
+/home/rarebot/ros2_ws/install/imu_im948/share/ament_index/resource_index/parent_prefix_path/imu_im948
+/home/rarebot/ros2_ws/install/imu_im948/share/imu_im948/environment/ament_prefix_path.sh
+/home/rarebot/ros2_ws/install/imu_im948/share/imu_im948/environment/ament_prefix_path.dsv
+/home/rarebot/ros2_ws/install/imu_im948/share/imu_im948/environment/path.sh
+/home/rarebot/ros2_ws/install/imu_im948/share/imu_im948/environment/path.dsv
+/home/rarebot/ros2_ws/install/imu_im948/share/imu_im948/local_setup.bash
+/home/rarebot/ros2_ws/install/imu_im948/share/imu_im948/local_setup.sh
+/home/rarebot/ros2_ws/install/imu_im948/share/imu_im948/local_setup.zsh
+/home/rarebot/ros2_ws/install/imu_im948/share/imu_im948/local_setup.dsv
+/home/rarebot/ros2_ws/install/imu_im948/share/imu_im948/package.dsv
+/home/rarebot/ros2_ws/install/imu_im948/share/ament_index/resource_index/packages/imu_im948
+/home/rarebot/ros2_ws/install/imu_im948/share/imu_im948/cmake/imu_im948Config.cmake
+/home/rarebot/ros2_ws/install/imu_im948/share/imu_im948/cmake/imu_im948Config-version.cmake
+/home/rarebot/ros2_ws/install/imu_im948/share/imu_im948/package.xml

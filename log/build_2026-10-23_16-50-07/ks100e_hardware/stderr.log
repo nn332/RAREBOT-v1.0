@@ -1,0 +1,10 @@
+In file included from [01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:1[m[K:
+[01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/include/ks100e_hardware/ks100e_system.hpp:101:45:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kstd::atomic<long long int> ks100e_hardware::KS100ESystem::last_imu_rx_ms_[m[K’
+  101 |     std::atomic<long long> last_imu_rx_ms_{0[01;31m[K}[m[K;
+      |                                             [01;31m[K^[m[K
+[01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/include/ks100e_hardware/ks100e_system.hpp:82:28:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kstd::atomic<long long int> ks100e_hardware::KS100ESystem::last_imu_rx_ms_[m[K’
+   82 |     std::atomic<long long> [01;36m[Klast_imu_rx_ms_[m[K{0};
+      |                            [01;36m[K^~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/ks100e_hardware.dir/build.make:79：CMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:153：CMakeFiles/ks100e_hardware.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

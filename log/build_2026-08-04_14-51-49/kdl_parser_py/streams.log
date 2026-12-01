@@ -1,0 +1,48 @@
+[0.737s] Invoking command in '/home/rarebot/ros2_ws/build/kdl_parser_py': /usr/bin/cmake --build /home/rarebot/ros2_ws/build/kdl_parser_py -- -j8 -l8
+[0.774s] Built target ament_cmake_python_copy_kdl_parser_py
+[1.263s] running egg_info
+[1.265s] writing kdl_parser_py.egg-info/PKG-INFO
+[1.265s] writing dependency_links to kdl_parser_py.egg-info/dependency_links.txt
+[1.265s] writing top-level names to kdl_parser_py.egg-info/top_level.txt
+[1.270s] reading manifest file 'kdl_parser_py.egg-info/SOURCES.txt'
+[1.272s] writing manifest file 'kdl_parser_py.egg-info/SOURCES.txt'
+[1.316s] Built target ament_cmake_python_build_kdl_parser_py_egg
+[1.321s] Invoked command in '/home/rarebot/ros2_ws/build/kdl_parser_py' returned '0': /usr/bin/cmake --build /home/rarebot/ros2_ws/build/kdl_parser_py -- -j8 -l8
+[1.325s] Invoking command in '/home/rarebot/ros2_ws/build/kdl_parser_py': /usr/bin/cmake --install /home/rarebot/ros2_ws/build/kdl_parser_py
+[1.333s] -- Install configuration: ""
+[1.333s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/kdl_parser_py/environment/pythonpath.sh
+[1.333s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/kdl_parser_py/environment/pythonpath.dsv
+[1.333s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages/kdl_parser_py-2.6.4-py3.10.egg-info
+[1.334s] -- Installing: /home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages/kdl_parser_py-2.6.4-py3.10.egg-info/dependency_links.txt
+[1.334s] -- Installing: /home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages/kdl_parser_py-2.6.4-py3.10.egg-info/top_level.txt
+[1.334s] -- Installing: /home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages/kdl_parser_py-2.6.4-py3.10.egg-info/PKG-INFO
+[1.334s] -- Installing: /home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages/kdl_parser_py-2.6.4-py3.10.egg-info/SOURCES.txt
+[1.335s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages/kdl_parser_py
+[1.335s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages/kdl_parser_py/__init__.py
+[1.335s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages/kdl_parser_py/urdf.py
+[1.385s] Listing '/home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages/kdl_parser_py'...
+[1.385s] Compiling '/home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages/kdl_parser_py/urdf.py'...
+[1.385s] ***   File "/home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages/kdl_parser_py/urdf.py", line 53
+[1.385s]     fixed = lambda j,F: kdl.Joint(j.name, kdl.Joint.None)
+[1.385s]                                                     ^^^^
+[1.385s] SyntaxError: invalid syntax
+[1.385s] 
+[1.402s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages/kdl_parser_py
+[1.402s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages/kdl_parser_py/__init__.py
+[1.403s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages/kdl_parser_py/urdf.py
+[1.403s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/ament_index/resource_index/package_run_dependencies/kdl_parser_py
+[1.403s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/ament_index/resource_index/parent_prefix_path/kdl_parser_py
+[1.403s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/kdl_parser_py/environment/ament_prefix_path.sh
+[1.403s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/kdl_parser_py/environment/ament_prefix_path.dsv
+[1.403s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/kdl_parser_py/environment/path.sh
+[1.403s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/kdl_parser_py/environment/path.dsv
+[1.404s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/kdl_parser_py/local_setup.bash
+[1.404s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/kdl_parser_py/local_setup.sh
+[1.404s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/kdl_parser_py/local_setup.zsh
+[1.404s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/kdl_parser_py/local_setup.dsv
+[1.404s] -- Installing: /home/rarebot/ros2_ws/install/kdl_parser_py/share/kdl_parser_py/package.dsv
+[1.404s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/ament_index/resource_index/packages/kdl_parser_py
+[1.404s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/kdl_parser_py/cmake/kdl_parser_pyConfig.cmake
+[1.404s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/kdl_parser_py/cmake/kdl_parser_pyConfig-version.cmake
+[1.405s] -- Up-to-date: /home/rarebot/ros2_ws/install/kdl_parser_py/share/kdl_parser_py/package.xml
+[1.405s] Invoked command in '/home/rarebot/ros2_ws/build/kdl_parser_py' returned '0': /usr/bin/cmake --install /home/rarebot/ros2_ws/build/kdl_parser_py

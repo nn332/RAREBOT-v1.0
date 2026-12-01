@@ -1,0 +1,18 @@
+[0.474s] Invoking command in '/home/rarebot/ros2_ws/build/handeye_calibration': PYTHONPATH=/home/rarebot/ros2_ws/build/handeye_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rarebot/ros2_ws/install/handeye_calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rarebot/ros2_ws/build/handeye_calibration/build --no-deps symlink_data
+[0.669s] running develop
+[0.788s] running egg_info
+[0.789s] writing handeye_calibration.egg-info/PKG-INFO
+[0.789s] writing dependency_links to handeye_calibration.egg-info/dependency_links.txt
+[0.789s] writing entry points to handeye_calibration.egg-info/entry_points.txt
+[0.789s] writing requirements to handeye_calibration.egg-info/requires.txt
+[0.789s] writing top-level names to handeye_calibration.egg-info/top_level.txt
+[0.791s] reading manifest file 'handeye_calibration.egg-info/SOURCES.txt'
+[0.791s] writing manifest file 'handeye_calibration.egg-info/SOURCES.txt'
+[0.792s] running build_ext
+[0.793s] Creating /home/rarebot/ros2_ws/install/handeye_calibration/lib/python3.10/site-packages/handeye-calibration.egg-link (link to .)
+[0.793s] Installing collect_data script to /home/rarebot/ros2_ws/install/handeye_calibration/lib/handeye_calibration
+[0.794s] Installing compute_calib script to /home/rarebot/ros2_ws/install/handeye_calibration/lib/handeye_calibration
+[0.794s] 
+[0.794s] Installed /home/rarebot/ros2_ws/build/handeye_calibration
+[0.794s] running symlink_data
+[0.814s] Invoked command in '/home/rarebot/ros2_ws/build/handeye_calibration' returned '0': PYTHONPATH=/home/rarebot/ros2_ws/build/handeye_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rarebot/ros2_ws/install/handeye_calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rarebot/ros2_ws/build/handeye_calibration/build --no-deps symlink_data

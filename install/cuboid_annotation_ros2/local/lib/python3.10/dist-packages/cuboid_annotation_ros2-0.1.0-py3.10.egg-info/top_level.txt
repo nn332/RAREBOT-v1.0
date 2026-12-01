@@ -1,0 +1,1 @@
+/home/rarebot/ros2_ws/build/cuboid_annotation_ros2/ament_cmake_python/cuboid_annotation_ros2/cuboid_annotation_ros2.egg-info/top_level.txt

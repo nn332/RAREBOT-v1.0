@@ -1,0 +1,9 @@
+[0.000000] (-) TimerEvent: {}
+[0.001015] (-) JobUnselected: {'identifier': 'cuboid_annotation_ros2'}
+[0.001516] (-) JobUnselected: {'identifier': 'cuboid_annotator'}
+[0.001561] (-) JobUnselected: {'identifier': 'learning_interface'}
+[0.001587] (-) JobUnselected: {'identifier': 'moveit_config'}
+[0.001611] (-) JobUnselected: {'identifier': 'moveit_kinematics_plugin'}
+[0.001634] (-) JobUnselected: {'identifier': 'my_robot'}
+[0.001656] (-) JobUnselected: {'identifier': 'robot_kinematics'}
+[0.002323] (-) EventReactorShutdown: {}

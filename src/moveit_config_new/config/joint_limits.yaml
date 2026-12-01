@@ -1,0 +1,48 @@
+# joint_limits.yaml allows the dynamics properties specified in the URDF to be overwritten or augmented as needed
+
+default_velocity_scaling_factor: 0.1
+default_acceleration_scaling_factor: 0.1
+
+joint_limits:
+  j1:
+    has_velocity_limits: true
+    max_velocity: 0.3
+    has_acceleration_limits: true
+    max_acceleration: 0.1
+    has_jerk_limits: true
+    max_jerk: 0.1
+  j2:
+    has_velocity_limits: true
+    max_velocity: 0.3
+    has_acceleration_limits: true
+    max_acceleration: 0.1
+    has_jerk_limits: true
+    max_jerk: 0.1
+  j3:
+    has_velocity_limits: true
+    max_velocity: 0.3
+    has_acceleration_limits: true
+    max_acceleration: 0.1
+    has_jerk_limits: true
+    max_jerk: 0.1
+  j4:
+    has_velocity_limits: true
+    max_velocity: 0.5
+    has_acceleration_limits: true
+    max_acceleration: 0.1
+    has_jerk_limits: true
+    max_jerk: 0.1
+  j5:
+    has_velocity_limits: true
+    max_velocity: 0.5
+    has_acceleration_limits: true
+    max_acceleration: 0.1
+    has_jerk_limits: true
+    max_jerk: 0.1
+  j6:
+    has_velocity_limits: true
+    max_velocity: 10.0
+    has_acceleration_limits: true
+    max_acceleration: 0.1
+    has_jerk_limits: true
+    max_jerk: 0.1

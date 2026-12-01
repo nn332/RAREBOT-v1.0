@@ -1,0 +1,7 @@
+<library path="robot_kinematics_plugin">
+  <class name="my_robot_kinematics/MyRobotKinematicsPlugin" 
+         type="MyRobotKinematicsPlugin" 
+         base_class_type="kinematics::KinematicsBase">
+    <description>My custom kinematics solver</description>
+  </class>
+</library>

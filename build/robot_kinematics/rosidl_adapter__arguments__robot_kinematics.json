@@ -1,0 +1,8 @@
+{
+  "package_name": "robot_kinematics",
+  "non_idl_tuples": [
+    "/home/rarebot/ros2_ws/src/robot_kinematics:srv/SolveIK.srv",
+    "/home/rarebot/ros2_ws/src/robot_kinematics:msg/FKSolution.msg",
+    "/home/rarebot/ros2_ws/src/robot_kinematics:msg/FKSolutionArray.msg"
+  ]
+}

@@ -1,0 +1,50 @@
+[0mmoveit_ros_planning: You did not request a specific build type: Choosing 'Release' for maximum performance[0m
+[33mCMake Warning (dev) at /home/rarebot/ros2_ws/install/moveit_core/share/moveit_core/cmake/ConfigExtras.cmake:3 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  /home/rarebot/ros2_ws/install/moveit_core/share/moveit_core/cmake/moveit_coreConfig.cmake:41 (include)
+  CMakeLists.txt:22 (find_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+[33mCMake Warning (dev) at /opt/ros/humble/share/geometric_shapes/cmake/ConfigExtras.cmake:31 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  /opt/ros/humble/share/geometric_shapes/cmake/geometric_shapesConfig.cmake:41 (include)
+  /home/rarebot/ros2_ws/install/moveit_core/share/moveit_core/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+  /home/rarebot/ros2_ws/install/moveit_core/share/moveit_core/cmake/moveit_coreConfig.cmake:41 (include)
+  CMakeLists.txt:22 (find_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+[33mCMake Warning (dev) at ConfigExtras.cmake:3 (find_package):
+  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+  --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+  set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  CMakeLists.txt:27 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+[31mCMake Error at planning_scene_monitor/CMakeLists.txt:49 (find_package):
+  By not providing "Findros_testing.cmake" in CMAKE_MODULE_PATH this project
+  has asked CMake to find a package configuration file provided by
+  "ros_testing", but CMake did not find one.
+
+  Could not find a package configuration file provided by "ros_testing" with
+  any of the following names:
+
+    ros_testing.cps
+    ros_testingConfig.cmake
+    ros_testing-config.cmake
+
+  Add the installation prefix of "ros_testing" to CMAKE_PREFIX_PATH or set
+  "ros_testing_DIR" to a directory containing one of the above files.  If
+  "ros_testing" provides a separate development package or SDK, be sure it
+  has been installed.
+
+[0m

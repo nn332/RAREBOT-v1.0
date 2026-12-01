@@ -1,0 +1,8 @@
+msg/FKSolution.idl
+msg/FKSolution.msg
+msg/FKSolutionArray.idl
+msg/FKSolutionArray.msg
+srv/SolveIK.idl
+srv/SolveIK.srv
+srv/SolveIK_Request.msg
+srv/SolveIK_Response.msg

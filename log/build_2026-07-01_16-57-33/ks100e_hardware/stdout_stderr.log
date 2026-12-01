@@ -1,0 +1,10 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o[0m
+[01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:151:6:[m[K [01;31m[Kerror: [m[Kinvalid preprocessing directive #RCLCPP_INFO
+  151 |     #[01;31m[KRCLCPP_INFO[m[K(rclcpp::get_logger("KS100ESystem"), "=== READ: NEW CODE VERSION 2 ===");
+      |      [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:214:6:[m[K [01;31m[Kerror: [m[Kinvalid preprocessing directive #RCLCPP_INFO
+  214 |     #[01;31m[KRCLCPP_INFO[m[K(rclcpp::get_logger("KS100ESystem"), "=== WRITE: NEW CODE VERSION 2 ===");
+      |      [01;31m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/ks100e_hardware.dir/build.make:79：CMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:153：CMakeFiles/ks100e_hardware.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

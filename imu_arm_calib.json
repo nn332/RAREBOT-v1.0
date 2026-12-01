@@ -1,0 +1,7 @@
+{
+  "model": "zero_sign",
+  "imu_zero": -2.4417685444460386,
+  "sign": -1.0,
+  "zero_phys": 0.0,
+  "note": "\u7269\u7406\u89d2 = zero_phys + sign * (imu_raw - imu_zero)\uff0c\u6bd4\u4f8b\u56fa\u5b9a 1"
+}

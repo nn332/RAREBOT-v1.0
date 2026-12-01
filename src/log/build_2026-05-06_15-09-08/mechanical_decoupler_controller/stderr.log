@@ -1,0 +1,8 @@
+In file included from [01m[K/home/rarebot/ros2_ws/src/mechanical_decoupler_controller/src/mechanical_decoupler_controller.cpp:1[m[K:
+[01m[K/home/rarebot/ros2_ws/src/mechanical_decoupler_controller/include/mechanical_decoupler_controller/mechanical_decoupler_controller.hpp:8:10:[m[K [01;31m[Kfatal error: [m[Kcontroller_interface/chainable_controller.hpp: 没有那个文件或目录
+    8 | #include [01;31m[K"controller_interface/chainable_controller.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/mechanical_decoupler_controller.dir/build.make:76：CMakeFiles/mechanical_decoupler_controller.dir/src/mechanical_decoupler_controller.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/mechanical_decoupler_controller.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

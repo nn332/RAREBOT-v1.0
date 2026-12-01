@@ -1,0 +1,37 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/simple_driver.dir/src/simple_driver.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o[0m
+[ 75%] [1m[32mLinking CXX shared library libks100e_hardware.so[0m
+[ 75%] Built target ks100e_hardware
+[100%] [1m[32mLinking CXX executable simple_driver[0m
+[100%] Built target simple_driver
+-- Install configuration: ""
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/ks100e_hardware.xml
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/lib/ks100e_hardware/libks100e_hardware.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/ks100e_hardware/lib/ks100e_hardware/libks100e_hardware.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/include
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/include/ks100e_hardware
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/include/ks100e_hardware/ks100e_system.hpp
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/config
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/config/ks100e_controllers.yaml
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/config/ks100e_controllers（yuan件）.yaml
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/launch
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/launch/ks100e_bringup.launch（复件）.py
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/launch/ks100e_bringup.launch.py
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/lib/ks100e_hardware/simple_driver
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/ks100e_hardware/lib/ks100e_hardware/simple_driver" to ""
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ament_index/resource_index/package_run_dependencies/ks100e_hardware
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ament_index/resource_index/parent_prefix_path/ks100e_hardware
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/environment/ament_prefix_path.sh
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/environment/ament_prefix_path.dsv
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/environment/path.sh
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/environment/path.dsv
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/local_setup.bash
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/local_setup.sh
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/local_setup.zsh
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/local_setup.dsv
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/package.dsv
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ament_index/resource_index/packages/ks100e_hardware
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/ks100e_hardware
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/cmake/ks100e_hardwareConfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/cmake/ks100e_hardwareConfig-version.cmake
+-- Installing: /home/rarebot/ros2_ws/install/ks100e_hardware/share/ks100e_hardware/package.xml

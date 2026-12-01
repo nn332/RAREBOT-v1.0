@@ -1,0 +1,228 @@
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rclpy: 3.3.21 (/opt/ros/humble/share/rclpy/cmake)
+-- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+-- Configuring done (1.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/rarebot/ros2_ws/build/cuboid_annotation_ros2
+[  3%] [1m[34mGenerating C code for ROS interfaces[0m
+[  6%] [1m[34mGenerating C++ code for ROS interfaces[0m
+[  9%] [1m[34mGenerating Rust code for ROS interfaces[0m
+[  9%] Built target ament_cmake_python_copy_cuboid_annotation_ros2
+running egg_info
+creating cuboid_annotation_ros2.egg-info
+writing cuboid_annotation_ros2.egg-info/PKG-INFO
+writing dependency_links to cuboid_annotation_ros2.egg-info/dependency_links.txt
+writing top-level names to cuboid_annotation_ros2.egg-info/top_level.txt
+writing manifest file 'cuboid_annotation_ros2.egg-info/SOURCES.txt'
+reading manifest file 'cuboid_annotation_ros2.egg-info/SOURCES.txt'
+writing manifest file 'cuboid_annotation_ros2.egg-info/SOURCES.txt'
+[  9%] Built target ament_cmake_python_build_cuboid_annotation_ros2_egg
+[  9%] Built target cuboid_annotation_ros2__rs
+[ 12%] [32mBuilding C object CMakeFiles/cuboid_annotation_ros2__rosidl_generator_c.dir/rosidl_generator_c/cuboid_annotation_ros2/srv/detail/cuboid_annotation__functions.c.o[0m
+[ 12%] Built target cuboid_annotation_ros2__cpp
+[ 15%] [1m[34mGenerating C++ type support dispatch for ROS interfaces[0m
+[ 18%] [1m[34mGenerating C++ type support for eProsima Fast-RTPS[0m
+[ 21%] [1m[34mGenerating C++ introspection for ROS interfaces[0m
+[ 25%] [1m[32mLinking C shared library libcuboid_annotation_ros2__rosidl_generator_c.so[0m
+[ 25%] Built target cuboid_annotation_ros2__rosidl_generator_c
+[ 28%] [1m[34mGenerating C type support for eProsima Fast-RTPS[0m
+[ 34%] [1m[34mGenerating C type support dispatch for ROS interfaces[0m
+[ 34%] [1m[34mGenerating C introspection for ROS interfaces[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/cuboid_annotation_ros2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/cuboid_annotation_ros2/srv/cuboid_annotation__type_support.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/cuboid_annotation_ros2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/cuboid_annotation_ros2/srv/detail/cuboid_annotation__type_support.cpp.o[0m
+[ 43%] [1m[32mLinking CXX shared library libcuboid_annotation_ros2__rosidl_typesupport_cpp.so[0m
+[ 46%] [32mBuilding CXX object CMakeFiles/cuboid_annotation_ros2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/cuboid_annotation_ros2/srv/detail/dds_fastrtps/cuboid_annotation__type_support.cpp.o[0m
+[ 46%] Built target cuboid_annotation_ros2__rosidl_typesupport_cpp
+[ 50%] [32mBuilding CXX object CMakeFiles/cuboid_annotation_ros2__rosidl_typesupport_c.dir/rosidl_typesupport_c/cuboid_annotation_ros2/srv/cuboid_annotation__type_support.cpp.o[0m
+[ 53%] [32mBuilding C object CMakeFiles/cuboid_annotation_ros2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/cuboid_annotation_ros2/srv/detail/cuboid_annotation__type_support.c.o[0m
+[ 56%] [1m[32mLinking CXX shared library libcuboid_annotation_ros2__rosidl_typesupport_c.so[0m
+[ 59%] [32mBuilding CXX object CMakeFiles/cuboid_annotation_ros2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/cuboid_annotation_ros2/srv/detail/cuboid_annotation__type_support_c.cpp.o[0m
+[ 62%] [1m[32mLinking C shared library libcuboid_annotation_ros2__rosidl_typesupport_introspection_c.so[0m
+[ 62%] Built target cuboid_annotation_ros2__rosidl_typesupport_introspection_c
+[ 62%] Built target cuboid_annotation_ros2__rosidl_typesupport_c
+[ 65%] [1m[32mLinking CXX shared library libcuboid_annotation_ros2__rosidl_typesupport_introspection_cpp.so[0m
+[ 65%] Built target cuboid_annotation_ros2__rosidl_typesupport_introspection_cpp
+[ 68%] [1m[32mLinking CXX shared library libcuboid_annotation_ros2__rosidl_typesupport_fastrtps_c.so[0m
+[ 71%] [1m[32mLinking CXX shared library libcuboid_annotation_ros2__rosidl_typesupport_fastrtps_cpp.so[0m
+[ 71%] Built target cuboid_annotation_ros2__rosidl_typesupport_fastrtps_c
+[ 71%] Built target cuboid_annotation_ros2__rosidl_typesupport_fastrtps_cpp
+[ 71%] Built target cuboid_annotation_ros2
+[ 75%] [1m[34mGenerating Python code for ROS interfaces[0m
+[ 75%] Built target cuboid_annotation_ros2__py
+[ 78%] [32mBuilding C object CMakeFiles/cuboid_annotation_ros2__rosidl_generator_py.dir/rosidl_generator_py/cuboid_annotation_ros2/srv/_cuboid_annotation_s.c.o[0m
+[ 81%] [1m[32mLinking C shared library rosidl_generator_py/cuboid_annotation_ros2/libcuboid_annotation_ros2__rosidl_generator_py.so[0m
+[ 81%] Built target cuboid_annotation_ros2__rosidl_generator_py
+[ 90%] [32mBuilding C object CMakeFiles/cuboid_annotation_ros2__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/cuboid_annotation_ros2/_cuboid_annotation_ros2_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 90%] [32mBuilding C object CMakeFiles/cuboid_annotation_ros2__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/cuboid_annotation_ros2/_cuboid_annotation_ros2_s.ep.rosidl_typesupport_c.c.o[0m
+[ 90%] [32mBuilding C object CMakeFiles/cuboid_annotation_ros2__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/cuboid_annotation_ros2/_cuboid_annotation_ros2_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[100%] [1m[32mLinking C shared library rosidl_generator_py/cuboid_annotation_ros2/cuboid_annotation_ros2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[100%] [1m[32mLinking C shared library rosidl_generator_py/cuboid_annotation_ros2/cuboid_annotation_ros2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[100%] [1m[32mLinking C shared library rosidl_generator_py/cuboid_annotation_ros2/cuboid_annotation_ros2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[100%] Built target cuboid_annotation_ros2__rosidl_typesupport_c__pyext
+[100%] Built target cuboid_annotation_ros2__rosidl_typesupport_fastrtps_c__pyext
+[100%] Built target cuboid_annotation_ros2__rosidl_typesupport_introspection_c__pyext
+-- Install configuration: ""
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/ament_index/resource_index/rosidl_interfaces/cuboid_annotation_ros2
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/cuboid_annotation__type_support.h
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/cuboid_annotation__functions.c
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/cuboid_annotation__struct.h
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/cuboid_annotation__functions.h
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/cuboid_annotation.h
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/msg
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/environment/library_path.sh
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/environment/library_path.dsv
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_generator_c.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_generator_c.so" to ""
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/cuboid_annotation__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/msg
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/cuboid_annotation__type_support.c
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/cuboid_annotation__rosidl_typesupport_introspection_c.h
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/msg
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/cuboid_annotation.hpp
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/cuboid_annotation__type_support.hpp
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/cuboid_annotation__traits.hpp
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/cuboid_annotation__builder.hpp
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/cuboid_annotation__struct.hpp
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/msg
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/dds_fastrtps
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/cuboid_annotation__rosidl_typesupport_fastrtps_cpp.hpp
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/msg
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_typesupport_fastrtps_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/cuboid_annotation__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/include/cuboid_annotation_ros2/cuboid_annotation_ros2/srv/detail/cuboid_annotation__type_support.cpp
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_typesupport_introspection_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_typesupport_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_typesupport_cpp.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/environment/pythonpath.sh
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/environment/pythonpath.dsv
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2-0.1.0-py3.10.egg-info
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2-0.1.0-py3.10.egg-info/dependency_links.txt
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2-0.1.0-py3.10.egg-info/top_level.txt
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2-0.1.0-py3.10.egg-info/PKG-INFO
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2-0.1.0-py3.10.egg-info/SOURCES.txt
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/cuboid_annotation_ros2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/__init__.py
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/srv
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/srv/__init__.py
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/srv/_cuboid_annotation_s.c
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/srv/_cuboid_annotation.py
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/cuboid_annotation_ros2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/_cuboid_annotation_ros2_s.ep.rosidl_typesupport_introspection_c.c
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/libcuboid_annotation_ros2__rosidl_generator_py.so
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/cuboid_annotation_ros2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/_cuboid_annotation_ros2_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/_cuboid_annotation_ros2_s.ep.rosidl_typesupport_c.c
+Listing '/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2'...
+Compiling '/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/__init__.py'...
+Listing '/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/srv'...
+Compiling '/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/srv/__init__.py'...
+Compiling '/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/srv/_cuboid_annotation.py'...
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/cuboid_annotation_ros2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/cuboid_annotation_ros2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/cuboid_annotation_ros2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/cuboid_annotation_ros2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/cuboid_annotation_ros2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages/cuboid_annotation_ros2/cuboid_annotation_ros2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_generator_py.so
+-- Set non-toolchain portion of runtime path of "/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/libcuboid_annotation_ros2__rosidl_generator_py.so" to ""
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/ament_index/resource_index/rust_packages/cuboid_annotation_ros2
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/rust
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/rust/src
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/rust/src/srv.rs
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/rust/src/lib.rs
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/rust/src/srv
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/rust/src/srv/rmw.rs
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/rust/build.rs
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/rust/Cargo.toml
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/srv/CuboidAnnotation.idl
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/srv/CuboidAnnotation.srv
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/srv/CuboidAnnotation_Request.msg
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/srv/CuboidAnnotation_Response.msg
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/srv
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/srv/CuboidAnnotation.srv
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/config
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/config/camera_params.yaml
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/ament_index/resource_index/packages/cuboid_annotation_ros2
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/package.xml
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/ament_index/resource_index/package_run_dependencies/cuboid_annotation_ros2
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/ament_index/resource_index/parent_prefix_path/cuboid_annotation_ros2
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/environment/ament_prefix_path.sh
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/environment/ament_prefix_path.dsv
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/environment/path.sh
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/environment/path.dsv
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/local_setup.bash
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/local_setup.sh
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/local_setup.zsh
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/local_setup.dsv
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/package.dsv
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/ament_index/resource_index/packages/cuboid_annotation_ros2
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/export_cuboid_annotation_ros2__rosidl_generator_cExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/export_cuboid_annotation_ros2__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/export_cuboid_annotation_ros2__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/export_cuboid_annotation_ros2__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/cuboid_annotation_ros2__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/cuboid_annotation_ros2__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/cuboid_annotation_ros2__rosidl_typesupport_cExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/cuboid_annotation_ros2__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/export_cuboid_annotation_ros2__rosidl_generator_cppExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/export_cuboid_annotation_ros2__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/export_cuboid_annotation_ros2__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/cuboid_annotation_ros2__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/cuboid_annotation_ros2__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/cuboid_annotation_ros2__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/cuboid_annotation_ros2__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/export_cuboid_annotation_ros2__rosidl_generator_pyExport.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/export_cuboid_annotation_ros2__rosidl_generator_pyExport-noconfig.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/rosidl_cmake-extras.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/cuboid_annotation_ros2Config.cmake
+-- Installing: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/cmake/cuboid_annotation_ros2Config-version.cmake
+-- Up-to-date: /home/rarebot/ros2_ws/install/cuboid_annotation_ros2/share/cuboid_annotation_ros2/package.xml

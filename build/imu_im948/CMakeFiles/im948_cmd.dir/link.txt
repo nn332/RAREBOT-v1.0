@@ -1,0 +1,2 @@
+/usr/bin/ar qc libim948_cmd.a CMakeFiles/im948_cmd.dir/src/im948_CMD.cpp.o
+/usr/bin/ranlib libim948_cmd.a

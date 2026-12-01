@@ -1,0 +1,23 @@
+[1.070s] Invoking command in '/home/rarebot/ros2_ws/src/handeye_calibration': PYTHONPATH=/home/rarebot/ros2_ws/build/handeye_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rarebot/ros2_ws/install/handeye_calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/handeye_calibration build --build-base /home/rarebot/ros2_ws/build/handeye_calibration/build install --record /home/rarebot/ros2_ws/build/handeye_calibration/install.log --single-version-externally-managed install_data
+[1.344s] running egg_info
+[1.344s] writing ../../build/handeye_calibration/handeye_calibration.egg-info/PKG-INFO
+[1.345s] writing dependency_links to ../../build/handeye_calibration/handeye_calibration.egg-info/dependency_links.txt
+[1.345s] writing entry points to ../../build/handeye_calibration/handeye_calibration.egg-info/entry_points.txt
+[1.345s] writing requirements to ../../build/handeye_calibration/handeye_calibration.egg-info/requires.txt
+[1.345s] writing top-level names to ../../build/handeye_calibration/handeye_calibration.egg-info/top_level.txt
+[1.347s] reading manifest file '../../build/handeye_calibration/handeye_calibration.egg-info/SOURCES.txt'
+[1.347s] adding license file 'LICENSE'
+[1.348s] writing manifest file '../../build/handeye_calibration/handeye_calibration.egg-info/SOURCES.txt'
+[1.348s] running build
+[1.348s] running build_py
+[1.348s] running install
+[1.349s] running install_lib
+[1.351s] running install_data
+[1.351s] running install_egg_info
+[1.353s] removing '/home/rarebot/ros2_ws/install/handeye_calibration/lib/python3.10/site-packages/handeye_calibration-1.0.0-py3.10.egg-info' (and everything under it)
+[1.353s] Copying ../../build/handeye_calibration/handeye_calibration.egg-info to /home/rarebot/ros2_ws/install/handeye_calibration/lib/python3.10/site-packages/handeye_calibration-1.0.0-py3.10.egg-info
+[1.354s] running install_scripts
+[1.375s] Installing collect_data script to /home/rarebot/ros2_ws/install/handeye_calibration/lib/handeye_calibration
+[1.375s] Installing compute_calib script to /home/rarebot/ros2_ws/install/handeye_calibration/lib/handeye_calibration
+[1.375s] writing list of installed files to '/home/rarebot/ros2_ws/build/handeye_calibration/install.log'
+[1.405s] Invoked command in '/home/rarebot/ros2_ws/src/handeye_calibration' returned '0': PYTHONPATH=/home/rarebot/ros2_ws/build/handeye_calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rarebot/ros2_ws/install/handeye_calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/handeye_calibration build --build-base /home/rarebot/ros2_ws/build/handeye_calibration/build install --record /home/rarebot/ros2_ws/build/handeye_calibration/install.log --single-version-externally-managed install_data

@@ -1,0 +1,290 @@
+[0.000000] (-) TimerEvent: {}
+[0.000193] (-) JobUnselected: {'identifier': 'cuboid_annotator'}
+[0.000239] (-) JobUnselected: {'identifier': 'kdl_parser_py'}
+[0.000277] (-) JobUnselected: {'identifier': 'ks100e_drive_description'}
+[0.000294] (-) JobUnselected: {'identifier': 'moveit_config_new'}
+[0.000310] (-) JobUnselected: {'identifier': 'moveit_kinematics_plugin'}
+[0.000325] (-) JobUnselected: {'identifier': 'my_robot'}
+[0.000341] (-) JobUnselected: {'identifier': 'robot_kinematics'}
+[0.000358] (ks100e_hardware) JobQueued: {'identifier': 'ks100e_hardware', 'dependencies': OrderedDict()}
+[0.001069] (ks100e_hardware) JobStarted: {'identifier': 'ks100e_hardware'}
+[0.019661] (ks100e_hardware) JobProgress: {'identifier': 'ks100e_hardware', 'progress': 'cmake'}
+[0.020493] (ks100e_hardware) JobProgress: {'identifier': 'ks100e_hardware', 'progress': 'build'}
+[0.021312] (ks100e_hardware) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rarebot/ros2_ws/build/ks100e_hardware', '--', '-j8', '-l8'], 'cwd': '/home/rarebot/ros2_ws/build/ks100e_hardware', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'rarebot'), ('LC_TIME', 'zh_CN.UTF-8'), ('ROS_PACKAGE_PATH', '/home/rarebot/ros2_ws/install/kdl_parser_py/share'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('HOME', '/home/rarebot'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '942'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=2c7f34c6a8a8541d33877c956a44d8de'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/rarebot/ros2_ws/install:/home/rarebot/rviz2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'rarebot'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/rarebot/ros2_ws/install/kdl_parser_py/lib/x86_64-linux-gnu/pkgconfig:/home/rarebot/ros2_ws/install/kdl_parser_py/lib/pkgconfig:/home/rarebot/rviz2_ws/install/OGRE/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rarebot'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/rarebot/ros2_ws/install/cuboid_annotator/bin:/home/rarebot/rviz2_ws/install/rviz2/bin:/home/rarebot/rviz2_ws/install/OGRE/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/rarebot-brain:@/tmp/.ICE-unix/942,unix/rarebot-brain:/tmp/.ICE-unix/942'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/788fb959_06b8_43b9_80da_5fcfce917bac'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.P86LR3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotator:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_MODULE_PATH', '/home/rarebot/rviz2_ws/install/OGRE/lib/OGRE/cmake'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/rarebot/ros2_ws/build/ks100e_hardware'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'xim'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=2c7f34c6a8a8541d33877c956a44d8de'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/rarebot/ros2_ws/install/robot_kinematics/local/lib/python3.10/dist-packages:/home/rarebot/ros2_ws/install/kdl_parser_py/local/lib/python3.10/dist-packages:/home/rarebot/ros2_ws/build/cuboid_annotator:/home/rarebot/ros2_ws/install/cuboid_annotator/lib/python3.10/site-packages:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/local/lib/python3.10/dist-packages:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/rarebot/ros2_ws/install/moveit_kinematics_plugin:/home/rarebot/ros2_ws/install/robot_kinematics:/home/rarebot/ros2_ws/install/moveit_config_new:/home/rarebot/ros2_ws/install/my_robot:/home/rarebot/ros2_ws/install/ks100e_hardware:/home/rarebot/ros2_ws/install/ks100e_drive_description:/home/rarebot/ros2_ws/install/cuboid_annotator:/opt/ros/humble:/home/rarebot/ros2_ws/install/kdl_parser_py:/home/rarebot/ros2_ws/install/cuboid_annotation_ros2:/home/rarebot/rviz2_ws/install/rviz_visual_testing_framework:/home/rarebot/rviz2_ws/install/rviz_rendering_tests:/home/rarebot/rviz2_ws/install/rviz2:/home/rarebot/rviz2_ws/install/rviz_default_plugins:/home/rarebot/rviz2_ws/install/rviz_common:/home/rarebot/rviz2_ws/install/rviz_rendering:/home/rarebot/rviz2_ws/install/rviz_ogre_vendor:/home/rarebot/rviz2_ws/install/rviz_assimp_vendor:/home/rarebot/rviz2_ws/install/OGRE')]), 'shell': False}
+[0.069259] (ks100e_hardware) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o\x1b[0m\n'}
+[0.099987] (-) TimerEvent: {}
+[0.200639] (-) TimerEvent: {}
+[0.301112] (-) TimerEvent: {}
+[0.401723] (-) TimerEvent: {}
+[0.502208] (-) TimerEvent: {}
+[0.602494] (-) TimerEvent: {}
+[0.702822] (-) TimerEvent: {}
+[0.803275] (-) TimerEvent: {}
+[0.904115] (-) TimerEvent: {}
+[1.004857] (-) TimerEvent: {}
+[1.105588] (-) TimerEvent: {}
+[1.206322] (-) TimerEvent: {}
+[1.306606] (-) TimerEvent: {}
+[1.406853] (-) TimerEvent: {}
+[1.507280] (-) TimerEvent: {}
+[1.607850] (-) TimerEvent: {}
+[1.708296] (-) TimerEvent: {}
+[1.808936] (-) TimerEvent: {}
+[1.909225] (-) TimerEvent: {}
+[2.009514] (-) TimerEvent: {}
+[2.109883] (-) TimerEvent: {}
+[2.210341] (-) TimerEvent: {}
+[2.310946] (-) TimerEvent: {}
+[2.411320] (-) TimerEvent: {}
+[2.512043] (-) TimerEvent: {}
+[2.612835] (-) TimerEvent: {}
+[2.713186] (-) TimerEvent: {}
+[2.813558] (-) TimerEvent: {}
+[2.914006] (-) TimerEvent: {}
+[3.014694] (-) TimerEvent: {}
+[3.115261] (-) TimerEvent: {}
+[3.215993] (-) TimerEvent: {}
+[3.316653] (-) TimerEvent: {}
+[3.416932] (-) TimerEvent: {}
+[3.486246] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::return_type ks100e_hardware::KS100ESystem::read(const rclcpp::Time&, const rclcpp::Duration&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.486569] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:175:5:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kno return statement in function returning non-void [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type\x07-Wreturn-type\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[3.486658] (ks100e_hardware) StderrLine: {'line': b'  175 |     \x1b[01;35m\x1b[K}\x1b[m\x1b[K\n'}
+[3.486731] (ks100e_hardware) StderrLine: {'line': b'      |     \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[3.486804] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K At global scope:\n'}
+[3.486881] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:178:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected unqualified-id before \xe2\x80\x98\x1b[01m\x1b[Kreturn\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.486959] (ks100e_hardware) StderrLine: {'line': b'  178 |     \x1b[01;31m\x1b[Kreturn\x1b[m\x1b[K hardware_interface::return_type::OK;\n'}
+[3.487041] (ks100e_hardware) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.487105] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:181:33:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKS100ESystem\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[3.487171] (ks100e_hardware) StderrLine: {'line': b'  181 | hardware_interface::return_type \x1b[01;31m\x1b[KKS100ESystem\x1b[m\x1b[K::write(const rclcpp::Time &, const rclcpp::Duration &)\n'}
+[3.487238] (ks100e_hardware) StderrLine: {'line': b'      |                                 \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.495185] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Khardware_interface::return_type write(const rclcpp::Time&, const rclcpp::Duration&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.495394] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:183:38:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kdata_mutex_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.495493] (ks100e_hardware) StderrLine: {'line': b'  183 |     std::lock_guard<std::mutex> lock(\x1b[01;31m\x1b[Kdata_mutex_\x1b[m\x1b[K);\n'}
+[3.495596] (ks100e_hardware) StderrLine: {'line': b'      |                                      \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.509116] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:195:15:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ktarget_positions_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.509284] (ks100e_hardware) StderrLine: {'line': b'  195 |     std::fill(\x1b[01;31m\x1b[Ktarget_positions_\x1b[m\x1b[K.begin(), target_positions_.end(), 0);\n'}
+[3.509350] (ks100e_hardware) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.513638] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:201:54:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Khw_commands_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.513749] (ks100e_hardware) StderrLine: {'line': b'  201 |         urdf_target_pulses[i] = static_cast<int32_t>(\x1b[01;31m\x1b[Khw_commands_\x1b[m\x1b[K[i] * gear_ratios_phys[i]);\n'}
+[3.513858] (ks100e_hardware) StderrLine: {'line': b'      |                                                      \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.517014] (-) TimerEvent: {}
+[3.519196] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:213:28:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslave_count_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.519372] (ks100e_hardware) StderrLine: {'line': b'  213 |     for (size_t i = 0; i < \x1b[01;31m\x1b[Kslave_count_\x1b[m\x1b[K; ++i) {\n'}
+[3.519563] (ks100e_hardware) StderrLine: {'line': b'      |                            \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.519673] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K At global scope:\n'}
+[3.519738] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:235:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKS100ESystem\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[3.519820] (ks100e_hardware) StderrLine: {'line': b'  235 | bool \x1b[01;31m\x1b[KKS100ESystem\x1b[m\x1b[K::init_ethercat(const std::string & ifname)\n'}
+[3.519905] (ks100e_hardware) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.529835] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kbool init_ethercat(const string&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.530376] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:239:20:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kctx_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.530671] (ks100e_hardware) StderrLine: {'line': b'  239 |     if (!ecx_init(&\x1b[01;31m\x1b[Kctx_\x1b[m\x1b[K, ifname.c_str())) {\n'}
+[3.531032] (ks100e_hardware) StderrLine: {'line': b'      |                    \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.535261] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:244:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kctx_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.535435] (ks100e_hardware) StderrLine: {'line': b'  244 |     if (ecx_config_init(&\x1b[01;31m\x1b[Kctx_\x1b[m\x1b[K) <= 0) {\n'}
+[3.535499] (ks100e_hardware) StderrLine: {'line': b'      |                          \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.539876] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:248:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslave_count_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.540082] (ks100e_hardware) StderrLine: {'line': b'  248 |     \x1b[01;31m\x1b[Kslave_count_\x1b[m\x1b[K = ctx_.slavecount;\n'}
+[3.540163] (ks100e_hardware) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.542271] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:248:20:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kctx_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.542379] (ks100e_hardware) StderrLine: {'line': b'  248 |     slave_count_ = \x1b[01;31m\x1b[Kctx_\x1b[m\x1b[K.slavecount;\n'}
+[3.542438] (ks100e_hardware) StderrLine: {'line': b'      |                    \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.543146] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:251:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kprint_slave_state\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kks100e_hardware::print_slave_state\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.543239] (ks100e_hardware) StderrLine: {'line': b'  251 |         \x1b[01;31m\x1b[Kprint_slave_state\x1b[m\x1b[K(&ctx_, i);\n'}
+[3.543297] (ks100e_hardware) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.543375] (ks100e_hardware) StderrLine: {'line': b'      |         \x1b[32m\x1b[Kks100e_hardware::print_slave_state\x1b[m\x1b[K\n'}
+[3.543435] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:11:13:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kks100e_hardware::print_slave_state\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[3.543497] (ks100e_hardware) StderrLine: {'line': b'   11 | static void \x1b[01;36m\x1b[Kprint_slave_state\x1b[m\x1b[K(ecx_contextt *ctx, int slave)\n'}
+[3.543557] (ks100e_hardware) StderrLine: {'line': b'      |             \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.548185] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:269:33:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kio_map_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.548341] (ks100e_hardware) StderrLine: {'line': b'  269 |     ecx_config_map_group(&ctx_, \x1b[01;31m\x1b[Kio_map_\x1b[m\x1b[K, 0);\n'}
+[3.548409] (ks100e_hardware) StderrLine: {'line': b'      |                                 \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[3.553281] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:331:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kprint_slave_state\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kks100e_hardware::print_slave_state\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.553854] (ks100e_hardware) StderrLine: {'line': b'  331 |         \x1b[01;31m\x1b[Kprint_slave_state\x1b[m\x1b[K(&ctx_, i);\n'}
+[3.554237] (ks100e_hardware) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.554473] (ks100e_hardware) StderrLine: {'line': b'      |         \x1b[32m\x1b[Kks100e_hardware::print_slave_state\x1b[m\x1b[K\n'}
+[3.554701] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:11:13:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kks100e_hardware::print_slave_state\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[3.555010] (ks100e_hardware) StderrLine: {'line': b'   11 | static void \x1b[01;36m\x1b[Kprint_slave_state\x1b[m\x1b[K(ecx_contextt *ctx, int slave)\n'}
+[3.555203] (ks100e_hardware) StderrLine: {'line': b'      |             \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.559249] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K At global scope:\n'}
+[3.559459] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:348:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKS100ESystem\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[3.559586] (ks100e_hardware) StderrLine: {'line': b'  348 | bool \x1b[01;31m\x1b[KKS100ESystem\x1b[m\x1b[K::enable_drives()\n'}
+[3.559656] (ks100e_hardware) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.573150] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kbool enable_drives()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.573301] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:356:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslave_count_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.573364] (ks100e_hardware) StderrLine: {'line': b'  356 |     for (int i = 1; i <= \x1b[01;31m\x1b[Kslave_count_\x1b[m\x1b[K; i++) {\n'}
+[3.573420] (ks100e_hardware) StderrLine: {'line': b'      |                          \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.576175] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:357:16:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kctx_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.576316] (ks100e_hardware) StderrLine: {'line': b'  357 |         memset(\x1b[01;31m\x1b[Kctx_\x1b[m\x1b[K.slavelist[i].outputs, 0, ctx_.slavelist[i].Obytes);\n'}
+[3.576379] (ks100e_hardware) StderrLine: {'line': b'      |                \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.579509] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:358:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kset_target\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Ksetstate\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.579624] (ks100e_hardware) StderrLine: {'line': b'  358 |         \x1b[01;31m\x1b[Kset_target\x1b[m\x1b[K(i, 0);\n'}
+[3.579694] (ks100e_hardware) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.579755] (ks100e_hardware) StderrLine: {'line': b'      |         \x1b[32m\x1b[Ksetstate\x1b[m\x1b[K\n'}
+[3.583142] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:360:27:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kctx_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.583306] (ks100e_hardware) StderrLine: {'line': b'  360 |     ecx_send_processdata(&\x1b[01;31m\x1b[Kctx_\x1b[m\x1b[K);\n'}
+[3.583376] (ks100e_hardware) StderrLine: {'line': b'      |                           \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.592152] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:366:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslave_count_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.592413] (ks100e_hardware) StderrLine: {'line': b'  366 |         for (int i = 1; i <= \x1b[01;31m\x1b[Kslave_count_\x1b[m\x1b[K; i++) set_ctrl(i, 0x80);\n'}
+[3.592494] (ks100e_hardware) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.602855] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:366:49:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kset_ctrl\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.603149] (ks100e_hardware) StderrLine: {'line': b'  366 |         for (int i = 1; i <= slave_count_; i++) \x1b[01;31m\x1b[Kset_ctrl\x1b[m\x1b[K(i, 0x80);\n'}
+[3.603273] (ks100e_hardware) StderrLine: {'line': b'      |                                                 \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.608504] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:370:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslave_count_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.608658] (ks100e_hardware) StderrLine: {'line': b'  370 |         for (int i = 1; i <= \x1b[01;31m\x1b[Kslave_count_\x1b[m\x1b[K; i++) set_ctrl(i, 0x00);\n'}
+[3.608722] (ks100e_hardware) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.611488] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:370:49:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kset_ctrl\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.611601] (ks100e_hardware) StderrLine: {'line': b'  370 |         for (int i = 1; i <= slave_count_; i++) \x1b[01;31m\x1b[Kset_ctrl\x1b[m\x1b[K(i, 0x00);\n'}
+[3.611663] (ks100e_hardware) StderrLine: {'line': b'      |                                                 \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.617151] (-) TimerEvent: {}
+[3.619455] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:381:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslave_count_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.620001] (ks100e_hardware) StderrLine: {'line': b'  381 |         for (int i = 1; i <= \x1b[01;31m\x1b[Kslave_count_\x1b[m\x1b[K; i++) set_ctrl(i, cmds[step]);\n'}
+[3.620328] (ks100e_hardware) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.628873] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:381:49:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kset_ctrl\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.629248] (ks100e_hardware) StderrLine: {'line': b'  381 |         for (int i = 1; i <= slave_count_; i++) \x1b[01;31m\x1b[Kset_ctrl\x1b[m\x1b[K(i, cmds[step]);\n'}
+[3.629347] (ks100e_hardware) StderrLine: {'line': b'      |                                                 \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.639659] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:389:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslave_count_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.639889] (ks100e_hardware) StderrLine: {'line': b'  389 |     for (int i = 1; i <= \x1b[01;31m\x1b[Kslave_count_\x1b[m\x1b[K; i++) {\n'}
+[3.639974] (ks100e_hardware) StderrLine: {'line': b'      |                          \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.643153] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:390:27:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kget_status\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Ksi_status\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.643267] (ks100e_hardware) StderrLine: {'line': b'  390 |         uint16_t status = \x1b[01;31m\x1b[Kget_status\x1b[m\x1b[K(i);\n'}
+[3.643329] (ks100e_hardware) StderrLine: {'line': b'      |                           \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.643386] (ks100e_hardware) StderrLine: {'line': b'      |                           \x1b[32m\x1b[Ksi_status\x1b[m\x1b[K\n'}
+[3.645742] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K At global scope:\n'}
+[3.645963] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:413:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKS100ESystem\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[3.646053] (ks100e_hardware) StderrLine: {'line': b'  413 | void \x1b[01;31m\x1b[KKS100ESystem\x1b[m\x1b[K::ethercat_thread_func()\n'}
+[3.646116] (ks100e_hardware) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.654832] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid ethercat_thread_func()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.655101] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:415:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KCYCLE_TIME_US\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.655207] (ks100e_hardware) StderrLine: {'line': b'  415 |     const auto cycle_time = std::chrono::microseconds(\x1b[01;31m\x1b[KCYCLE_TIME_US\x1b[m\x1b[K);\n'}
+[3.655289] (ks100e_hardware) StderrLine: {'line': b'      |                                                       \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.664541] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:416:28:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krunning_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.664916] (ks100e_hardware) StderrLine: {'line': b'  416 |     while (rclcpp::ok() && \x1b[01;31m\x1b[Krunning_\x1b[m\x1b[K) {\n'}
+[3.665122] (ks100e_hardware) StderrLine: {'line': b'      |                            \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.672134] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:419:46:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kdata_mutex_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.672297] (ks100e_hardware) StderrLine: {'line': b'  419 |             std::lock_guard<std::mutex> lock(\x1b[01;31m\x1b[Kdata_mutex_\x1b[m\x1b[K);\n'}
+[3.672374] (ks100e_hardware) StderrLine: {'line': b'      |                                              \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.676735] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:420:34:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslave_count_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.676905] (ks100e_hardware) StderrLine: {'line': b'  420 |             for (int i = 1; i <= \x1b[01;31m\x1b[Kslave_count_\x1b[m\x1b[K; i++) {\n'}
+[3.676976] (ks100e_hardware) StderrLine: {'line': b'      |                                  \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.681216] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:421:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kset_ctrl\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.681492] (ks100e_hardware) StderrLine: {'line': b'  421 |                 \x1b[01;31m\x1b[Kset_ctrl\x1b[m\x1b[K(i, 0x0F);\n'}
+[3.681596] (ks100e_hardware) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.697283] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:422:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ktarget_positions_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.697751] (ks100e_hardware) StderrLine: {'line': b'  422 |                 if (i <= (int)\x1b[01;31m\x1b[Ktarget_positions_\x1b[m\x1b[K.size())\n'}
+[3.697919] (ks100e_hardware) StderrLine: {'line': b'      |                               \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.702688] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:423:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kset_target\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Ksetstate\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.702929] (ks100e_hardware) StderrLine: {'line': b'  423 |                     \x1b[01;31m\x1b[Kset_target\x1b[m\x1b[K(i, target_positions_[i-1]);\n'}
+[3.702998] (ks100e_hardware) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.703056] (ks100e_hardware) StderrLine: {'line': b'      |                     \x1b[32m\x1b[Ksetstate\x1b[m\x1b[K\n'}
+[3.705312] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:426:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kctx_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.705415] (ks100e_hardware) StderrLine: {'line': b'  426 |         ecx_send_processdata(&\x1b[01;31m\x1b[Kctx_\x1b[m\x1b[K);\n'}
+[3.705478] (ks100e_hardware) StderrLine: {'line': b'      |                               \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.709399] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:429:46:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kdata_mutex_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.709559] (ks100e_hardware) StderrLine: {'line': b'  429 |             std::lock_guard<std::mutex> lock(\x1b[01;31m\x1b[Kdata_mutex_\x1b[m\x1b[K);\n'}
+[3.709633] (ks100e_hardware) StderrLine: {'line': b'      |                                              \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.717395] (-) TimerEvent: {}
+[3.718448] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:430:34:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslave_count_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.718641] (ks100e_hardware) StderrLine: {'line': b'  430 |             for (int i = 1; i <= \x1b[01;31m\x1b[Kslave_count_\x1b[m\x1b[K; i++) {\n'}
+[3.718725] (ks100e_hardware) StderrLine: {'line': b'      |                                  \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.731533] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:431:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kactual_positions_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.731685] (ks100e_hardware) StderrLine: {'line': b'  431 |                 if (i <= (int)\x1b[01;31m\x1b[Kactual_positions_\x1b[m\x1b[K.size())\n'}
+[3.731750] (ks100e_hardware) StderrLine: {'line': b'      |                               \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.737024] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:432:46:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kget_position_pdo\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.737187] (ks100e_hardware) StderrLine: {'line': b'  432 |                     actual_positions_[i-1] = \x1b[01;31m\x1b[Kget_position_pdo\x1b[m\x1b[K(i);\n'}
+[3.737265] (ks100e_hardware) StderrLine: {'line': b'      |                                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.738436] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K At global scope:\n'}
+[3.738534] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:442:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKS100ESystem\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[3.738599] (ks100e_hardware) StderrLine: {'line': b'  442 | void \x1b[01;31m\x1b[KKS100ESystem\x1b[m\x1b[K::set_ctrl(int slave, uint16_t val)\n'}
+[3.738668] (ks100e_hardware) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.743980] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid set_ctrl(int, uint16_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.744241] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:444:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslave_count_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.744329] (ks100e_hardware) StderrLine: {'line': b'  444 |     if (slave < 1 || slave > \x1b[01;31m\x1b[Kslave_count_\x1b[m\x1b[K || offsets_[slave].ctrl_off < 0) return;\n'}
+[3.744405] (ks100e_hardware) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.754750] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:444:46:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Koffsets_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Koffsetof\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.755222] (ks100e_hardware) StderrLine: {'line': b'  444 |     if (slave < 1 || slave > slave_count_ || \x1b[01;31m\x1b[Koffsets_\x1b[m\x1b[K[slave].ctrl_off < 0) return;\n'}
+[3.755389] (ks100e_hardware) StderrLine: {'line': b'      |                                              \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.755507] (ks100e_hardware) StderrLine: {'line': b'      |                                              \x1b[32m\x1b[Koffsetof\x1b[m\x1b[K\n'}
+[3.764939] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:445:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kctx_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.765101] (ks100e_hardware) StderrLine: {'line': b'  445 |     uint8_t * out = \x1b[01;31m\x1b[Kctx_\x1b[m\x1b[K.slavelist[slave].outputs;\n'}
+[3.765173] (ks100e_hardware) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.769010] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:450:24:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Koffsets_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Koffsetof\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.769141] (ks100e_hardware) StderrLine: {'line': b'  450 |     *(uint16_t*)(out + \x1b[01;31m\x1b[Koffsets_\x1b[m\x1b[K[slave].ctrl_off) = val;\n'}
+[3.769228] (ks100e_hardware) StderrLine: {'line': b'      |                        \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.769307] (ks100e_hardware) StderrLine: {'line': b'      |                        \x1b[32m\x1b[Koffsetof\x1b[m\x1b[K\n'}
+[3.769456] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K At global scope:\n'}
+[3.769522] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:453:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKS100ESystem\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[3.769578] (ks100e_hardware) StderrLine: {'line': b'  453 | void \x1b[01;31m\x1b[KKS100ESystem\x1b[m\x1b[K::set_target(int slave, int32_t val)\n'}
+[3.769630] (ks100e_hardware) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.774367] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid set_target(int, int32_t)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.774547] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:455:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslave_count_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.774659] (ks100e_hardware) StderrLine: {'line': b'  455 |     if (slave < 1 || slave > \x1b[01;31m\x1b[Kslave_count_\x1b[m\x1b[K || offsets_[slave].target_off < 0) return;\n'}
+[3.774751] (ks100e_hardware) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.781464] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:455:46:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Koffsets_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Koffsetof\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.781996] (ks100e_hardware) StderrLine: {'line': b'  455 |     if (slave < 1 || slave > slave_count_ || \x1b[01;31m\x1b[Koffsets_\x1b[m\x1b[K[slave].target_off < 0) return;\n'}
+[3.782114] (ks100e_hardware) StderrLine: {'line': b'      |                                              \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.782210] (ks100e_hardware) StderrLine: {'line': b'      |                                              \x1b[32m\x1b[Koffsetof\x1b[m\x1b[K\n'}
+[3.789905] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:456:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kctx_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.790446] (ks100e_hardware) StderrLine: {'line': b'  456 |     uint8_t * out = \x1b[01;31m\x1b[Kctx_\x1b[m\x1b[K.slavelist[slave].outputs;\n'}
+[3.790725] (ks100e_hardware) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.798009] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:461:23:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Koffsets_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Koffsetof\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.798333] (ks100e_hardware) StderrLine: {'line': b'  461 |     *(int32_t*)(out + \x1b[01;31m\x1b[Koffsets_\x1b[m\x1b[K[slave].target_off) = val;\n'}
+[3.798448] (ks100e_hardware) StderrLine: {'line': b'      |                       \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.798677] (ks100e_hardware) StderrLine: {'line': b'      |                       \x1b[32m\x1b[Koffsetof\x1b[m\x1b[K\n'}
+[3.798753] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K At global scope:\n'}
+[3.798880] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:464:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKS100ESystem\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[3.798948] (ks100e_hardware) StderrLine: {'line': b'  464 | uint16_t \x1b[01;31m\x1b[KKS100ESystem\x1b[m\x1b[K::get_status(int slave)\n'}
+[3.799006] (ks100e_hardware) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.803224] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kuint16_t get_status(int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.803331] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:466:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslave_count_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.803400] (ks100e_hardware) StderrLine: {'line': b'  466 |     if (slave < 1 || slave > \x1b[01;31m\x1b[Kslave_count_\x1b[m\x1b[K || offsets_[slave].status_off < 0) return 0;\n'}
+[3.803463] (ks100e_hardware) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.807331] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:466:46:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Koffsets_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Koffsetof\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.807499] (ks100e_hardware) StderrLine: {'line': b'  466 |     if (slave < 1 || slave > slave_count_ || \x1b[01;31m\x1b[Koffsets_\x1b[m\x1b[K[slave].status_off < 0) return 0;\n'}
+[3.807574] (ks100e_hardware) StderrLine: {'line': b'      |                                              \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.807634] (ks100e_hardware) StderrLine: {'line': b'      |                                              \x1b[32m\x1b[Koffsetof\x1b[m\x1b[K\n'}
+[3.816914] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:467:20:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kctx_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.817221] (ks100e_hardware) StderrLine: {'line': b'  467 |     uint8_t * in = \x1b[01;31m\x1b[Kctx_\x1b[m\x1b[K.slavelist[slave].inputs;\n'}
+[3.817461] (-) TimerEvent: {}
+[3.817872] (ks100e_hardware) StderrLine: {'line': b'      |                    \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.822932] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:472:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Koffsets_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Koffsetof\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.823364] (ks100e_hardware) StderrLine: {'line': b'  472 |     return *(uint16_t*)(in + \x1b[01;31m\x1b[Koffsets_\x1b[m\x1b[K[slave].status_off);\n'}
+[3.823448] (ks100e_hardware) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.823510] (ks100e_hardware) StderrLine: {'line': b'      |                              \x1b[32m\x1b[Koffsetof\x1b[m\x1b[K\n'}
+[3.823566] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K At global scope:\n'}
+[3.823622] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:475:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KKS100ESystem\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[3.823686] (ks100e_hardware) StderrLine: {'line': b'  475 | int32_t \x1b[01;31m\x1b[KKS100ESystem\x1b[m\x1b[K::get_position_pdo(int slave)\n'}
+[3.823741] (ks100e_hardware) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.827381] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint32_t get_position_pdo(int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.827495] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:477:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kslave_count_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.827560] (ks100e_hardware) StderrLine: {'line': b'  477 |     if (slave < 1 || slave > \x1b[01;31m\x1b[Kslave_count_\x1b[m\x1b[K || offsets_[slave].pos_off < 0) return 0;\n'}
+[3.827619] (ks100e_hardware) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.830448] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:477:46:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Koffsets_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Koffsetof\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.830568] (ks100e_hardware) StderrLine: {'line': b'  477 |     if (slave < 1 || slave > slave_count_ || \x1b[01;31m\x1b[Koffsets_\x1b[m\x1b[K[slave].pos_off < 0) return 0;\n'}
+[3.830630] (ks100e_hardware) StderrLine: {'line': b'      |                                              \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.830686] (ks100e_hardware) StderrLine: {'line': b'      |                                              \x1b[32m\x1b[Koffsetof\x1b[m\x1b[K\n'}
+[3.832700] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:478:20:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kctx_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[3.832842] (ks100e_hardware) StderrLine: {'line': b'  478 |     uint8_t * in = \x1b[01;31m\x1b[Kctx_\x1b[m\x1b[K.slavelist[slave].inputs;\n'}
+[3.832925] (ks100e_hardware) StderrLine: {'line': b'      |                    \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.836233] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:483:29:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Koffsets_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Koffsetof\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.836377] (ks100e_hardware) StderrLine: {'line': b'  483 |     return *(int32_t*)(in + \x1b[01;31m\x1b[Koffsets_\x1b[m\x1b[K[slave].pos_off);\n'}
+[3.836450] (ks100e_hardware) StderrLine: {'line': b'      |                             \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[3.836515] (ks100e_hardware) StderrLine: {'line': b'      |                             \x1b[32m\x1b[Koffsetof\x1b[m\x1b[K\n'}
+[3.836674] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:\x1b[m\x1b[K At global scope:\n'}
+[3.836796] (ks100e_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/rarebot/ros2_ws/src/ks100e_hardware/src/ks100e_system.cpp:486:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected declaration before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[3.836888] (ks100e_hardware) StderrLine: {'line': b'  486 | \x1b[01;31m\x1b[K}\x1b[m\x1b[K  // namespace ks100e_hardware\n'}
+[3.836966] (ks100e_hardware) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[3.917664] (-) TimerEvent: {}
+[4.018469] (-) TimerEvent: {}
+[4.118765] (-) TimerEvent: {}
+[4.219006] (-) TimerEvent: {}
+[4.319316] (-) TimerEvent: {}
+[4.419869] (-) TimerEvent: {}
+[4.520340] (-) TimerEvent: {}
+[4.620765] (-) TimerEvent: {}
+[4.721129] (-) TimerEvent: {}
+[4.722622] (ks100e_hardware) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ks100e_hardware.dir/build.make:79\xef\xbc\x9aCMakeFiles/ks100e_hardware.dir/src/ks100e_system.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[4.723016] (ks100e_hardware) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:153\xef\xbc\x9aCMakeFiles/ks100e_hardware.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[4.723297] (ks100e_hardware) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[4.724964] (ks100e_hardware) CommandEnded: {'returncode': 2}
+[4.735943] (ks100e_hardware) JobEnded: {'identifier': 'ks100e_hardware', 'rc': 2}
+[4.747565] (-) EventReactorShutdown: {}

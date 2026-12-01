@@ -1,0 +1,1 @@
+/home/rarebot/ros2_ws/build/moveit_config_new/ament_cmake_core/moveit_config_newConfig-version.cmake
